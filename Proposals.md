@@ -15,7 +15,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
-* [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
 
@@ -30,6 +29,7 @@ public release.
 GeoServer 2.19
 
 * [GSIP 196 - Promote WMTS multidim to extension](GSIP-196)
+* [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
 * [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
 
