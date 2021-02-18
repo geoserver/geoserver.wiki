@@ -16,7 +16,7 @@ This proposal is for GeoServer 2.19.0
 
 * [x] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
