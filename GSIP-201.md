@@ -47,6 +47,9 @@ Note though, that doesn't mean *Cloud Native GeoServer* is production-ready for 
 - Set up a `geoserver-cloud` organization in Docker Hub, and a CI build to push the docker images there.
 - Set up the new repository's GitHub pages site to host the project's documentation, and update it accordingly.
 
+Additionally, and for the record, albeit quite independently of this proposal's acceptance, a number of software components developed for the *Cloud Native GeoServer* project can/will be donated to the mainline GeoServer codebase, which will be subject of their own requests to be accepted as community modules or provide their own GSIP's. For instance:
+
+
 ### Backwards Compatibility
 
 N/A
