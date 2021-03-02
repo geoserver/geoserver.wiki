@@ -37,6 +37,8 @@ As it currently stands, version `0.2.1` has been released, and out-of-the-box al
 
 The project is being used in production since version `0.1.0`. Past that prototyping phase, the project has been deemed feasible and hence the donation to the community gets the go-ahead from the original authors.
 
+Note though, that doesn't mean *Cloud Native GeoServer* is production-ready for general availability just yet. It does mean, though, we're confident enough that further development will get it there and strengthen *GeoServer* codebase itself.
+
 ## Proposal
 
 
