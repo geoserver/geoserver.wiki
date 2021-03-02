@@ -42,7 +42,7 @@ Project Steering Committee:
 
 ## Links
 
-<!--
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
--->
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Cloud-native-dockerized-geoserver-microservices-project-td5445191.html)
+* [GeoTools / GeoServer PMC meeting - 2020-08-04](http://osgeo-org.1560.x6.nabble.com/PSC-meeting-notes-August-18th-2020-td5444082.html)
+* [GeoTools / GeoServer PMC meeting - 2021-02-16](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-PMC-meeting-2021-02-16-td5457474.html)
+
