@@ -49,6 +49,9 @@ Note though, that doesn't mean *Cloud Native GeoServer* is production-ready for 
 
 Additionally, and for the record, albeit quite independently of this proposal's acceptance, a number of software components developed for the *Cloud Native GeoServer* project can/will be donated to the mainline GeoServer codebase, which will be subject of their own requests to be accepted as community modules or provide their own GSIP's. For instance:
 
+- Improvements to the Catalog/Config subsystem that simplifies the implementation of alternative configuration back-ends.
+- GeoServer and GeoTools Jackson bindings providing JSON representations of all GeoServer configuration objects.
+- Catalog and Config caching through String-Cache decorators.
 
 ### Backwards Compatibility
 
