@@ -28,7 +28,8 @@ N/A
 
 ### Motivation
 
-The project was intended to be donated to the community from its inception. 
+The project was intended to be donated to the community from its inception.
+
 Camptocamp is going to keep using for the current and other customers, which in the short term will provide resourcing both for maintenance and continued development.
 
 The donation comes in the spirit that it'll be useful to other parties and in the hope of establishing a healthy relationship with the community, feeding on GeoServer, and contributing back to the upstream project.
@@ -41,9 +42,14 @@ Note though, that doesn't mean *Cloud Native GeoServer* is production-ready for 
 
 ## Proposal
 
-
+- Transfer ownership to OsGeo, via a [Sofrware Grand and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/)
+- Transfer ownership of the GitHub repository to the GeoServer GitHub organization
+- Set up a `geoserver-cloud` organization in Docker Hub, and a CI build to push the docker images there.
+- Set up the new repository's GitHub pages site to host the project's documentation, and update it accordingly.
 
 ### Backwards Compatibility
+
+N/A
 
 ## Feedback
 
