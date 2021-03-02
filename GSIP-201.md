@@ -7,7 +7,18 @@
 The project was intended to be donated to the community from its inception. 
 Camptocamp is going to keep using for the current and other customers, which in the short term will provide resourcing both for maintenance and continued development.
 
-The donation comes in the spirit that it'll be useful to other parties and in the hope of establishing a healthy relationship with the community, feeding on GeoServer, and contributing back to the upstream project. 
+The donation comes in the spirit that it'll be useful to other parties and in the hope of establishing a healthy relationship with the community, feeding on GeoServer, and contributing back to the upstream project.
+
+Current project links:
+
+- Github project: https://github.com/camptocamp/geoserver-cloud
+- Documentation site: https://camptocamp.github.io/geoserver-cloud
+- Releases: https://github.com/camptocamp/geoserver-cloud/releases
+
+As it currently stands, version `0.2.1` has been released, and out-of-the-box allows to launch a local cluster with docker-compose as a simple way to get started up.
+
+The project is being used in production since version `0.1.0`. Past that prototype phase, the project has been deemed feasible and hence the donation to the community gets the go ahead.
+
 
 ### Proposed By
 
