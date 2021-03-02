@@ -7,8 +7,10 @@
 Current project links:
 
 - Github project: https://github.com/camptocamp/geoserver-cloud
-- Documentation site: https://camptocamp.github.io/geoserver-cloud
 - Releases: https://github.com/camptocamp/geoserver-cloud/releases
+- Documentation site: https://camptocamp.github.io/geoserver-cloud
+
+> Note: The developer's guide is a work in progress. Once finished it will provide enough documentation for a new developer with previous GeoServer experience to get started.
 
 ### Proposed By
 
