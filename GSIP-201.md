@@ -44,10 +44,10 @@ Note though, that doesn't mean *Cloud Native GeoServer* is production-ready for 
 
 ## Proposal
 
-- Transfer ownership to OsGeo, via a [Sofrware Grand and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/)
-- Transfer ownership of the GitHub repository to the GeoServer GitHub organization
-- Set up a `geoserver-cloud` organization in Docker Hub, and a CI build to push the docker images there.
-- Set up the new repository's GitHub pages site to host the project's documentation, and update it accordingly.
+1. Transfer ownership to OsGeo, via a [Sofrware Grand and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/)
+2. Transfer ownership of the GitHub repository to the GeoServer GitHub organization
+3. Set up a `geoserver-cloud` organization in Docker Hub, and a CI build to push the docker images there.
+4. Set up the new repository's GitHub pages site to host the project's documentation, and update it accordingly.
 
 Additionally, and for the record, albeit quite independently of this proposal's acceptance, a number of software components developed for the *Cloud Native GeoServer* project can/will be donated to the mainline GeoServer codebase, which will be subject of their own requests to be accepted as community modules or provide their own GSIP's. For instance:
 
@@ -68,7 +68,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
