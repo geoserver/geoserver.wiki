@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201)
-* [GSIP 200 - Promote MapML to extension status](GSIP-200)
 * [GSIP 199 - Update commercial support categories](GISP-199)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 
@@ -18,7 +17,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
-* [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -34,12 +32,13 @@ GeoServer 2.19
 * [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
 * [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
+* [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
+* [GSIP 200 - Promote MapML to extension status](GSIP-200)
 
 GeoServer 2.18
 
 * [GSIP 190 - Revise GSIP voting limit to 10 days](GSIP-190)
 * [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
-
 
 GeoServer 2.17
 
