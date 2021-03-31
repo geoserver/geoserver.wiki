@@ -118,7 +118,7 @@ Project Steering Committee:
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
 * Nuno Oliveira:
 
