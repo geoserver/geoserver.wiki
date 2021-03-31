@@ -79,7 +79,7 @@ This introduction, and the description of the *core-contributor*, *experienced-p
    > core-contributors:
    > * `core` demonstrating an ongoing responsibility: security email list, releases, supported extension
    > * `committer` active development: geoserver-devel, review of pull-requests, assigned jira tickets, development activities such bug-stomps and sprint participation
-   > * `community` sustained community participation: geoserver-user, review of jira, gis.stackexchange.com, foss4g presentations
+   > * `community` sustained community participation: geoserver-user, review of jira, gis.stackexchange.com, something!
    >
    > experienced providers: work on GeoServer when hired by customers but are not always active
    > * `development` feature development: examples GISP proposal, community module
@@ -87,14 +87,14 @@ This introduction, and the description of the *core-contributor*, *experienced-p
    > * `documentation` contributions to user guide or similar
    > * `translation` helped out translation of application or user guide
    > * `outreach` public presentations of geoserver at foss4g and regional events, public writing such as blog posts etc...
-   > * `training` give us a geoserver training page to link to 
+   > * `training` give us a geoserver training page to link to
    > * `services` give us a geoserver consulting or service page to link to
    > * `product` give us a product page that uses geoserver
    >
    > service provider:
    > * ask to be listed
    > * provide a text description and icon
-   > * Please write description of services offered in third-person (as it part of the GeoServer website)
+   > * Please write description of services offered in third-person (as this text is part of the GeoServer website describing you)
 
    Tags used to help service providers show off their GeoServer experience to potential customers.
 
