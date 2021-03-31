@@ -48,7 +48,7 @@ This introduction, and the description of the *core-contributor*, *experienced-p
    >
    > * Planet Federal
    > * GeoSolutions
-   > * Astun Technologies
+   > * Astun Technology
    > * GeoCat
    > 
    > h2. Experienced Providers
