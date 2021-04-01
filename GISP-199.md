@@ -113,8 +113,8 @@ The existing breakdown of service providers is pretty good, we should also compa
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton: +
+* Andrea Aime:+1
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith:
