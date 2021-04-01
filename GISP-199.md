@@ -8,7 +8,7 @@ Jody Garnett (GeoCat)
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.19.0.
+This proposal is for GeoServer 2.19.x.
 
 ### State
 
