@@ -128,11 +128,12 @@ Community Support:
 
 ## Links
 
-* [#103](https://github.com/geoserver/geoserver.github.io/pull/103) website pull request
 * [commercial support](http://geoserver.org/support/)
 * [service provider clarifications
 ](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CAOhbgAmq%2BqBw6NKXPZoubkhK%2BGODu-4ANH1jEF49%3DoXH_rHiLg%40mail.gmail.com/#msg37211294)
 * [PSC meeting notes, Feb 2nd 2021](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CA%2BnxMTsBDXshDTzd_y2LPNX3UWaMEaTLdRfx7M8QCfCcH13R_A%40mail.gmail.com/#msg37211279)
+* [#103](https://github.com/geoserver/geoserver.github.io/pull/103) website pull request
+* [#4927](https://github.com/geoserver/geoserver/pull/4927) developers guide pull request
 
 ## Demo
 
