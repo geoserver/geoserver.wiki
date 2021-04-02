@@ -79,7 +79,7 @@ This introduction, and the description of the *core-contributor*, *experienced-p
    > core-contributors:
    > * `core` demonstrating an ongoing responsibility: security email list, releases, supported extension
    > * `committer` active development: geoserver-devel, review of pull-requests, assigned jira tickets, development activities such bug-stomps and sprint participation
-   > * `community` sustained community participation: geoserver-user, review of jira, gis.stackexchange.com, something!
+   > * `support` sustained community support: geoserver-user, review of jira, gis.stackexchange.com, something!
    >
    > experienced providers: work on GeoServer when hired by customers but are not always active
    > * `development` feature development: examples GISP proposal, community module
