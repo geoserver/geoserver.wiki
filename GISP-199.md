@@ -13,7 +13,7 @@ This proposal is for the GeoServer website and developers guide and not associat
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
