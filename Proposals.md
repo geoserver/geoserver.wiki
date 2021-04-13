@@ -12,7 +12,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 199 - Update commercial support categories](GISP-199)
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
@@ -28,6 +27,7 @@ public release.
 GeoServer 2.20
 
 * [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201)
+* [GSIP 199 - Update commercial support categories](GISP-199)
 
 GeoServer 2.19
 
