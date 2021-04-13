@@ -14,7 +14,7 @@ This proposal is for the GeoServer website and developers guide and not associat
 
 * [x] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
