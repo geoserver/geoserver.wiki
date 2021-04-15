@@ -36,11 +36,16 @@ Highlights:
    - Features: Use wfs title and abstract, provide links to WMS and ogc-api-features (when available)
    - Coverage: Use wcs title and abstract, provide links to WCS and ...
    - Tiles: Use wmts title and abstract, provide links to WMTS, TMS, and ogc-api-tiles (when available)
-   - Process: use wps title and abstract, provide links to WPS, ogc-api-process (when available) 
+   - Process: use wps title and abstract, provide links to WPS, ogc-api-process (when available)
 
-4. Welcome page for each workspace, showing only the services activated.
+3. Welcome page for each workspace, some ability to navigate required.
 
-5. Default `welcome` template can be overriden in data directory, and per workspace, just like for ogc-api-serices.
+4. Headings are only shown when services are enabled
+  
+   * If we turn off global services none will be listed on the global welcome page.
+   * Welcome page for a workspace only the services activated for that workspace.
+
+5. Default `welcome` template can be in data directory, and per workspace (just like for ogc-api-services).
 
 Discussion handling of clients like "layer preview", "demo page", "seeder":
 
