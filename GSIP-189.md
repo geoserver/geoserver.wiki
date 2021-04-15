@@ -23,9 +23,9 @@ This proposal is for GeoServer 2.18-RC, 2.17.1 and 2.16.4
 
 There is several situations were GeoServer \ GeoTools will perform HTTP requests against a remote site, e.g. when parsing a XLM document or a WPS proceed doing an arbitrary HTTP GET or POST request.
 
-We need to be able to whitelist the remote sites against which GeoTools \ GeoServer will perform HTTP requests. Roughly described this will require:
+We need to be able to allowlist the remote sites against which GeoTools \ GeoServer will perform HTTP requests. Roughly described this will require:
 
-Create wrapper for the HTTP client that will take into account the sites whitelist, what already exists in GeoTools should be taken into account.
+Create wrapper for the HTTP client that will take into account the sites allowlist, what already exists in GeoTools should be taken into account.
 Create new security menu to white list sites on GeoServer UI, this will require a mockup.
 Make the wrapper being used by the code that will issue the HTTP requests
 
