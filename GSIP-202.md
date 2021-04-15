@@ -1,4 +1,4 @@
-# GSIP 202 - Welcome Page Improvements
+# GSIP 202 - Welcome Page Layout
 
 ## Overview
 
@@ -12,7 +12,7 @@ This proposal is for GeoServer 2.20.
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
@@ -25,6 +25,10 @@ The addition of ogcapi-services is a good opportunity to update the layout with 
 ## Proposal
 
 The proposal is presented visually on sketch cloud for your feedback:
+
+* Pending
+
+The proposal looks at the experience of end-user (not logged in).
 
 Highlights:
 
@@ -40,18 +44,20 @@ Highlights:
 
 3. Welcome page for each workspace, some ability to navigate required.
 
-4. Headings are only shown when services are enabled
+4. Headings are only shown for enabled services
   
    * If we turn off global services none will be listed on the global welcome page.
    * Welcome page for a workspace only the services activated for that workspace.
 
-5. Default `welcome` template can be in data directory, and per workspace (just like for ogc-api-services).
+5. Default `welcome` template customized in data directory, and per workspace (just like for ogc-api-services or GetFeatureInfo).
 
-Discussion handling of clients like "layer preview", "demo page", "seeder":
+Discussion:
 
-* Can we list layer preview alongside the other services?
-* Can we list demo pages along side the other services?
-* How much visual integration ogc-api service html landing pages?
+* Handling of clients like "layer preview", "demo page", "seeder":
+  * Consider listing ``Layer Preview`` alongside the other services?
+  * Consider linking to demo pages like ``WCS Builder`` along side the other services?
+* How much visual integration with ogc-api service html landing pages?
+  * Is each ogc-api service a standalone page and presentation, or do we want breadcrumbs? 
 
 ### Backwards Compatibility
 
