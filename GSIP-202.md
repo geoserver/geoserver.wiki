@@ -51,6 +51,7 @@ Discussion handling of clients like "layer preview", "demo page", "seeder":
 
 * Can we list layer preview alongside the other services?
 * Can we list demo pages along side the other services?
+* How much visual integration ogc-api service html landing pages?
 
 ### Backwards Compatibility
 
