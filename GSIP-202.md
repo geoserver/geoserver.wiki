@@ -24,9 +24,7 @@ The addition of ogcapi-services is a good opportunity to update the layout with 
 
 ## Proposal
 
-The proposal is presented visually on sketch cloud for your feedback: * [Sketch](https://sketch.cloud/s/9e30a85b-afdb-4ce8-b7ff-636237684fa9) 
-
-* Pending
+The proposal is presented visually on sketch cloud for your feedback: [Sketch](https://sketch.cloud/s/9e30a85b-afdb-4ce8-b7ff-636237684fa9) 
 
 The proposal looks at the experience of end-user (not logged in).
 
@@ -42,11 +40,12 @@ Highlights:
    - Tiles: Use wmts title and abstract, provide links to WMTS, TMS, and ogc-api-tiles (when available)
    - Process: use wps title and abstract, provide links to WPS, ogc-api-process (when available)
 
-3. Welcome page for each workspace, some ability to navigate required.
+3. Welcome page for each workspace, some ability to navigate to the workspaces is required.
 
 4. Headings are only shown for enabled services
   
    * If we turn off global services none will be listed on the global welcome page.
+
    * Welcome page for a workspace only the services activated for that workspace.
 
 5. Default `welcome` template customized in data directory, and per workspace (just like for ogc-api-services or GetFeatureInfo).
