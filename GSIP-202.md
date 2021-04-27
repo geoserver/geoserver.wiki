@@ -24,7 +24,7 @@ The addition of ogcapi-services is a good opportunity to update the layout with 
 
 ## Proposal
 
-The proposal is presented visually on sketch cloud for your feedback:
+The proposal is presented visually on sketch cloud for your feedback: * [Sketch](https://sketch.cloud/s/9e30a85b-afdb-4ce8-b7ff-636237684fa9) 
 
 * Pending
 
@@ -54,10 +54,30 @@ Highlights:
 Discussion:
 
 * Handling of clients like "layer preview", "demo page", "seeder":
+
   * Consider listing ``Layer Preview`` alongside the other services?
+
   * Consider linking to demo pages like ``WCS Builder`` along side the other services?
+
 * How much visual integration with ogc-api service html landing pages?
-  * Is each ogc-api service a standalone page and presentation, or do we want breadcrumbs? 
+
+  * Is each ogc-api service a standalone page and presentation, or do we want breadcrumbs?
+ 
+* How to handle listing / searching of available workspaces?
+  
+  * No good idea yet, perhaps as a heading at the bottom of the page?
+
+  * It would be the only heading shown if global services are turned off!
+
+* Do we use the word "workspace" (admin focused) or "virtual service" (publication focused)?
+  
+  * Not sure ... ask the user list when proposal is further along.
+
+* What about the welcome page extension points (for admin warnings and so forth)? 
+  
+  * That is mostly shown to administrators at the top of the page
+
+  * This proposal does not change this functionality, will add to the sketch
 
 ### Backwards Compatibility
 
