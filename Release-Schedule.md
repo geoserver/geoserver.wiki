@@ -4,6 +4,7 @@ each release.
 ## 2021
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
+2021-06-18  | 24.4            | 2.18.4           | 1.18.4        |                        | 8, 11 | maintenance release
 2021-05-18  | 25.1            | 2.19.1           | 1.19.1        |                        | 8, 11 | stable release
 2021-04-20  | 24.3            | 2.18.3           | 1.18.3        | Ian Turton             | 8, 11 | maintenance release
 2021-03-18  | 25.0            | 2.19.0           | 1.19.0        | Alessandro & Andrea    | 8, 11 | stable release
