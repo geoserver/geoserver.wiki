@@ -12,7 +12,7 @@ This proposal is for GeoServer 2.20.
 
 ### State
 
-* [ ] Under Discussion
+* [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
@@ -98,5 +98,6 @@ Project Steering Committee:
 
 ## Links
 
+* [GEOS-10058](https://osgeo-org.atlassian.net/browse/GEOS-10058)
 * [Sketch](https://sketch.cloud/s/9e30a85b-afdb-4ce8-b7ff-636237684fa9) 
 * [OGC API Extension](https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html)
