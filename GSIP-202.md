@@ -50,7 +50,12 @@ Highlights:
 
 5. Default `welcome` template customized in data directory, and per workspace (just like for ogc-api-services or GetFeatureInfo).
 
-Discussion:
+### Backwards Compatibility
+
+This proposal is additive in nature and works with the service title and abstracts defined in an existing data directory. This is shown in the sketch.
+
+## Feedback
+
 
 * Handling of clients like "layer preview", "demo page", "seeder":
 
@@ -76,14 +81,36 @@ Discussion:
 
   * This proposal does not change this functionality, will add to the sketch
 
-### Backwards Compatibility
+* Prefer if you propose a very complete data model and a demo layout to start.
 
-This proposal is additive in nature and works with the service title and abstracts defined in an existing data directory. This is shown in the sketch.
+  Considering how to do this (based on [user guide](https://docs.geoserver.org/stable/en/user/tutorials/freemarker.html) ):
+  
+  * templates:
+    
+    * `welcome.ftl` - welcome page backed by contact information (which may be workspace specific). Workspace configuration with `prefix`, `namespace`, `default`, `isolated`, `global`, etc ...
+      
+      ```
+      <#if contact.organization??>GeoServer,<#else>This GeoServer belongs to ${contact.organization},</#if>
+      <#if contact.contact??>for more information visit <a href="http://geoserver.org">geoserver.org</a>.<#else>for more information please contact <a href="mailto:${contact.email}">${contact.contact}</a>.</#if>
+      ```
 
-## Feedback
+    * `service.ftl` - service block backed by service configuration with `title`, `abstract`, `keywords` etc ...
+      
+      ```
+      <h2><#if service.title??>${service.name}<#else>${service.title}</#if></h2>
+      <p>${service.abstract}</h2>
+      ```
 
-* Request for information on the data model provided to free-marker templates.
+    * data model documented in the user guide with *environment*, *Math*, ...
 
+  * template location (using `welcome.ftl` as an example):
+    
+    * `GEOSERVER_DATA_DIR/workspaces/<workspace>/<datastore>/<featuretype>/welcome.ftl` - feature type specific template
+    * `GEOSERVER_DATA_DIR/workspaces/<workspace>/<datastore>/welcome.ftl` - data store specific override
+    * `GEOSERVER_DATA_DIR/workspaces/<workspace>/welcome.ftl` - workspace specific override primary use
+    * `GEOSERVER_DATA_DIR/workspaces/welcome.ftl` - global override
+    * `GEOSERVER_DATA_DIR/templates/welcome.ftl` - global override
+  
 ## Voting
 
 Project Steering Committee:
