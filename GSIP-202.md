@@ -62,15 +62,13 @@ Discussion:
 
   * Is each ogc-api service a standalone page and presentation, or do we want breadcrumbs?
  
-* How to handle listing / searching of available workspaces?
+* How to handle listing / searching of available virtual services?
   
-  * No good idea yet, perhaps as a heading at the bottom of the page?
-
-  * It would be the only heading shown if global services are turned off!
+  * Settled on a searchable text field at the top of the page
 
 * Do we use the word "workspace" (admin focused) or "virtual service" (publication focused)?
   
-  * Not sure ... ask the user list when proposal is further along.
+  * Recommending "virtual service" as these pages are for visitors
 
 * What about the welcome page extension points (for admin warnings and so forth)? 
   
@@ -80,7 +78,11 @@ Discussion:
 
 ### Backwards Compatibility
 
+This proposal is additive in nature and works with the service title and abstracts defined in an existing data directory. This is shown in the sketch.
+
 ## Feedback
+
+* Request for information on the data model provided to free-marker templates.
 
 ## Voting
 
