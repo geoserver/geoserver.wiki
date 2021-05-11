@@ -101,6 +101,17 @@ This proposal is additive in nature and works with the service title and abstrac
       <p>${service.abstract}</h2>
       ```
 
+    * `about.ftl` - no data model provided
+      
+      ```
+      <p>GeoServer is an open source server for sharing geospatial maps and data using open standards.</p>
+      <p><a href="http://geoserver.org">GeoServer Home Page</a>
+      <p><a href="https://docs.geoserver.org/latest/en/user/">GeoServer User Manual</a>
+      
+      <h2>Service Use</h2>
+      ... 
+      ```
+
     * data model documented in the user guide with *environment*, *Math*, ...
 
   * template location (using `welcome.ftl` as an example):
