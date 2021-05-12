@@ -144,4 +144,6 @@ Project Steering Committee:
 
 ## Design
 
+### Initial Design
+
 ![screen snap](GSIP-202/gsip-202.png)
