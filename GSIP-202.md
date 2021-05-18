@@ -130,15 +130,19 @@ This proposal is additive in nature and works with the service title and abstrac
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +0
+* Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe: +1
 * Nuno Oliveira: +1
+
+Community support:
+
+* Carlo Cancellieri
 
 ## Links
 
