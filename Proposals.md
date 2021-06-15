@@ -12,6 +12,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
+* [GSIP 203 - Internationalization of title/description](GSIP-203)
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
