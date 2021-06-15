@@ -45,14 +45,22 @@ The international properties would do the same in the symmetric situation.
   <it>Il mio titolo</it>
 </internationalTitle>
 ```
-
 GUI wise, the layer, layer group and service pages will get a new international string capable editor, which the interested users will opt-in into.
 
 ![](https://github.com/aaime/images/blob/master/i18n%20editor.png)
 
+The drop-down will be populated using Java own Locale language dictionary (it should also contain country specific variations, such as, for example,  ``en`` vs ``en-US`` and ``en-CA``).
+
+``GrowableInternationalString`` will be modified slightly, to use internally a ``LinkedHashMap``, in order not to change the order of languages entered by the user (as that might have a meaning/importance to them). This will also allow to choose the first entry as the "default language" one.
+
 ### Service changes
 
-The capabilities generator of major OGC esrvi
+The capabilities generator of WMS 1.1, 1.3, WFS 2.0 and WCS 2.0 will be modified, so that they respond to the standard OWS "AcceptLanguages" parameter of the ``GetCapabilities`` request, and encode the response using that specific language (or, according to the specs, the server preferred language in case there is no match). See also the [OGC Web Service Common Implementation Specification](https://portal.ogc.org/files/?artifact_id=38867) for details.
+
+### INSPIRE compatibility
+
+The INSPIRE directive demands for usage of a ``LANGUAGE`` parameter, in order to choose the service specific language. Also, the list of language names does not follow the ISO prefixes, e..g, ``ger`` is used in place of ``de``.
+A ``DispatcherCallback`` implementation will take care of turning the languages back into ISO prefixes and amend the paameter name difference.
 
 ### Backwards Compatibility
 
