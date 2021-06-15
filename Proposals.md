@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 203 - Internationalization of title and abstract](GSIP-203)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 
@@ -12,7 +13,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 203 - Internationalization of title and abstract](GSIP-203)
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
