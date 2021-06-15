@@ -25,15 +25,15 @@ This proposal funding is bound to backport ability on GeoServer 2.19 and 2.18.
 
 Several services need multi-language support, be it because they are meant for an international audience, or because the target users are from a country speaking multiple languages. 
 Currently GeoServer is able to generate legends in multiple languages, this proposal expands it to capabilities documents. 
-Further work will also extend GetMap support, but that does not require a API change, so it's not dicussed here.
+Further work will also extend GetMap support, but that does not require a API change, so it's not discussed here.
 
 ## Proposal
 
 ### Configuration changes
 
-We want to add multi-language support to GeoServer without breaking users that do not need this capability, and retain ability to backport the changes. As a result, a direct change to the data type returned by the ``title``, ``abstract`` and ``description`` properties is un-advisable, as it would be an API break and change the representation of resources in the REST API.
+We want to add multi-language support to GeoServer without breaking users that do not need this capability, and retain ability to backport the changes. As a result, a direct change to the data type returned by the ``title``, ``abstract`` and ``description`` properties is not advisable, as it would be an API break and change the representation of resources in the REST API.
 
-We are poposing instead to add parallel properties, ``internationalTitle``, ``internationalAbstract`` and ``internationalDescription``, all of ``InternationalString`` type, that would be populated only when using i18n support. In case only the internationalized property is available, ``getTitle``/``getAbstract`` properties would return the internationalized default language value.
+We are proposing instead to add parallel properties, ``internationalTitle``, ``internationalAbstract`` and ``internationalDescription``, all of ``InternationalString`` type, that would be populated only when using i18n support. In case only the internationalized property is available, ``getTitle``/``getAbstract`` properties would return the internationalized default language value.
 The international properties would do the same in the symmetric situation.
 
 ``GrowableInternationalString`` will be used as the actual implementation, with a dedicated XStream converter producing a representation like the following one, using the ISO ``lang`` as the key.
@@ -60,7 +60,7 @@ The capabilities generator of WMS 1.1, 1.3, WFS 2.0 and WCS 2.0 will be modified
 ### INSPIRE compatibility
 
 The INSPIRE directive demands for usage of a ``LANGUAGE`` parameter, in order to choose the service specific language. Also, the list of language names does not follow the ISO prefixes, e..g, ``ger`` is used in place of ``de``.
-A ``DispatcherCallback`` implementation will take care of turning the languages back into ISO prefixes and amend the paameter name difference.
+A ``DispatcherCallback`` implementation will take care of turning the languages back into ISO prefixes and amend the parameter name difference.
 
 ### Backwards Compatibility
 
