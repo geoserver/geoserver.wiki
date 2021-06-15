@@ -11,7 +11,7 @@ Andrea Aime
 
 ### Assigned to Release
 
-This proposal funding is bound to backport ability on GeoServer 2.19 and 2.18.
+This proposal funding is bound to backport ability on GeoServer 2.19.
 
 ### State
 
