@@ -73,14 +73,14 @@ As all the new properties are optional, there should not be any backwards compat
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini: +1
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
 
