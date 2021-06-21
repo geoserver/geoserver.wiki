@@ -64,7 +64,7 @@ A ``DispatcherCallback`` implementation will take care of turning the languages 
 
 ### Backwards Compatibility
 
-As the properties have been added as sidecars, there should not be any backwards compatibility concern, nor should they concern users not using this capability.
+As all the new properties are optional, there should not be any backwards compatibility concern.
 
 ## Feedback
 
