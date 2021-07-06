@@ -5,7 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 203 - Internationalization of title and abstract](GSIP-203)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 
@@ -27,6 +26,7 @@ public release.
 
 GeoServer 2.20
 
+* [GSIP 203 - Internationalization of title and abstract](GSIP-203)
 * [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201)
 * [GSIP 199 - Update commercial support categories](GISP-199)
 
