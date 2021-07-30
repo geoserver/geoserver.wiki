@@ -64,7 +64,8 @@ A ``DispatcherCallback`` implementation will take care of turning the languages 
 
 ### ContactInfo changes
 
-We want to add multi language support also to Contact Informations. As for title and abstract, a direct change of the data type of existing getters and setters will be avoided using parallel properties for InternationalString types. Again GrowableInternationalString will be used as the actual implementation.
+We want to add multi language support also to Contact Informations. As for title and abstract, a direct change of the data type of existing getters and setters in the [ContactInfo interface](https://github.com/geoserver/geoserver/blob/9e40cbbccb9626b8d08516c8eacaf5a8f168189b/src/main/src/main/java/org/geoserver/config/ContactInfo.java#L15) will be avoided using parallel properties of InternationalString types for all the fields (
+with the exception of id). Again GrowableInternationalString will be used as the actual implementation.
 
 UI wise, the [ui component](https://github.com/geoserver/geoserver/blob/3ea0b9817a4f1264c815d874ae612bf5e6d6fea4/src/web/core/src/main/java/org/geoserver/web/data/resource/InternationalStringPanel.java#L45) used for title and abstract in Services and Resources configuration will be reused. 
 The Capabilities generators of WMS 1.1 and 1.3, WFS 2.0 and WCS 2.0.1 will be modified to handle the new i18n content, as has already been done for title and abstracts, to correctly encode values according to the AcceptLanguages parameter.
