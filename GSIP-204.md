@@ -58,7 +58,8 @@ GeoServer will implement ```MarkFactoriesProcessor``` interface with a class nam
 This SPI registered implementation will take care of the workspace level configured allowed Mark Factories and their execution order in base to the per-workspace configuration.  
 This Mark Factories order configuration will be stored on the workspace-level WMS settings.  The UI component to handle it (the include-exclude list panels) will work in the WMS main configuration page, allowing to store the per-workspace configuration.
 
-
+Mark factories selection UI component example:
+![](https://raw.githubusercontent.com/fernandor777/files/master/markfactories.png)
 
 ### Backwards Compatibility
 This extension will maintain backward compatibility with previous versions GeoServer setups, since if no custom configuration is found, the mark factories will be returned as found.
