@@ -8,7 +8,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2021-10-18  | 25.3            | 2.19.3           | 1.19.3        |                        | 8, 11 | maintenance release
 2021-09-18  | 26.0            | 2.20.0           | 1.20.0        |                        | 8, 11 | stable release
 2021-09-04  | 26-RC           | 2.20-RC          | 1.20-RC       | Jody                   | 8, 11 | release candidate
-2021-08-18  | 24.5            | 2.18.5           | 1.18.5        |                        | 8, 11 | maintenance release
+2021-08-18  | 24.5            | 2.18.5           | 1.18.5        | Alessandro & Andrea    | 8, 11 | maintenance release
 2021-07-18  | 25.2            | 2.19.2           | 1.19.2        | Jody                   | 8, 11 | stable release
 2021-06-18  | 24.4            | 2.18.4           | 1.18.4        | Alessandro & Andrea    | 8, 11 | maintenance release
 2021-05-18  | 25.1            | 2.19.1           | 1.19.1        | Jody                   | 8, 11 | stable release
