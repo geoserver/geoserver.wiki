@@ -1,4 +1,4 @@
-# GSIP 205 - Add Style to LayerGroup
+# GSIP 205 - Add Styles support to LayerGroup
 
 ## Overview
 
