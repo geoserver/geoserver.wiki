@@ -4,7 +4,7 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
-
+* [GSIP 205 - Add Style to LayerGroup](GSIP-205)
 * [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
