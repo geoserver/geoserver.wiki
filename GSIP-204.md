@@ -60,7 +60,7 @@ public interface MarkFactoryProcessorProvider {
 
 ### GeoServer implementation
 
-GeoServer will implement ```MarkFactoryProcessorProvider``` and pass this hint into the StreamingRenderer rendering hints map on every GetMap request. 
+GeoServer will implement ```MarkFactoryProcessorProvider``` and pass this hint into the StreamingRenderer rendering hints map on every GetMap request. Also GeoServer will cache the per-feature-namespace result during the current rendering task in progress for performance optimization.
 This Mark Factories order configuration will be stored on the workspace-level WMS settings.  The UI component to handle it (the include-exclude list panels) will work in the WMS main configuration page, allowing to store the per-workspace configuration.
 
 Mark factories selection UI component example:
