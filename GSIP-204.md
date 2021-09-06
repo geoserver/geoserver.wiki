@@ -1,4 +1,4 @@
-# GSIP 204 - Rendering pre-process Mark Factories extension point
+# GSIP 204 - Mark Factories pre-process rendering hint
 
 ## Overview
 
@@ -35,27 +35,32 @@ We did a performance improvement before for URL converter code, but anyway SVG W
 We don't have, currently, a way to handle the factories order or execution allow rules in GeoServer.  That's why we are proposing this configuration enhacement.
 
 ## Proposal
-### GeoTools Rendering extension point.
+### GeoTools Rendering hint.
 This is on discussion stage at GeoTools community.
-We want to create a Geotools extension point to process, order and filter MarkFactory extension [in the code line where the Mark Factories are loaded](https://github.com/geotools/geotools/blob/2c0f22f0a5a13885aa1d85faa6f715ea87f3c90e/modules/library/render/src/main/java/org/geotools/renderer/style/SLDStyleFactory.java#L1362).
+## GeoTools Rendering Hints processor.
 
-The extension point on Geotools side will use the Java Service Provider Interface and will load registered implementation of the ```MarkFactoriesProcessor``` interface and execute them in the ```priority()``` order.
+Make Geotools rendering for Mark factories search for an optional MarkFactoryProcessorProvider instance and use it to pre-process MarkFactory iterator obtained from the ```DynamicSymbolFactoryFinder.getMarkFactories()``` method [in the code line where the Mark Factories are loaded](https://github.com/geotools/geotools/blob/2c0f22f0a5a13885aa1d85faa6f715ea87f3c90e/modules/library/render/src/main/java/org/geotools/renderer/style/SLDStyleFactory.java#L1362).
 
-The MarkFactoriesProcessor interface will be coded in this example:
+The MarkFactoryProcessorProvider interface will be coded in this example:
 ```java
-public interface MarkFactoriesProcessor {
+public interface MarkFactoryProcessorProvider {
 
-    Iterator<MarkFactory> processFactories(Iterator<MarkFactory> factories);
+    public static final Hints.Key MARK_FACTORY_PROCESSOR_PROVIDER_KEY =
+            new Hints.Key(MarkFactoryProcessorProvider.class);
 
-    int priority();
-
+    /**
+     * Return the {@link MarkFactoryProcessor} corresponding to the provided feature.
+     *
+     * @param feature the feature to process or null if not needed.
+     * @return the {@link MarkFactoryProcessor} instance.
+     */
+    MarkFactoryProcessor get(Feature feature);
 }
 ```
 
 ### GeoServer implementation
 
-GeoServer will implement ```MarkFactoriesProcessor``` interface with a class named ```AllowedMarkFactoriesProcessor```.
-This SPI registered implementation will take care of the workspace level configured allowed Mark Factories and their execution order in base to the per-workspace configuration.  
+GeoServer will implement ```MarkFactoryProcessorProvider``` and pass this hint into the StreamingRenderer rendering hints map on every GetMap request. 
 This Mark Factories order configuration will be stored on the workspace-level WMS settings.  The UI component to handle it (the include-exclude list panels) will work in the WMS main configuration page, allowing to store the per-workspace configuration.
 
 Mark factories selection UI component example:
