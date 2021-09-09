@@ -57,6 +57,13 @@ public interface MarkFactoryProcessorProvider {
     MarkFactoryProcessor get(Feature feature);
 }
 ```
+The MarkFactoryProcessor interface:
+```java
+interface MarkFactoryProcessor {
+    /** Used to filter and sort available factories */
+    Iterator<MarkFactory> process( Iterator<MarkFactory> factories );
+}
+```
 
 ### GeoServer implementation
 
