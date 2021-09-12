@@ -39,30 +39,54 @@ We don't have, currently, a way to handle the factories order or execution allow
 This is on discussion stage at GeoTools community.
 ## GeoTools Rendering Hints processor.
 
-Make Geotools rendering for Mark factories search for an optional MarkFactoryProcessorProvider instance and use it to pre-process MarkFactory iterator obtained from the ```DynamicSymbolFactoryFinder.getMarkFactories()``` method [in the code line where the Mark Factories are loaded](https://github.com/geotools/geotools/blob/2c0f22f0a5a13885aa1d85faa6f715ea87f3c90e/modules/library/render/src/main/java/org/geotools/renderer/style/SLDStyleFactory.java#L1362).
+Update *DynamicSymbolFactoryFinder* with the missing *getMarkFactories( Hints )* method (one already existed for *getExternalGraphicFactories(Hints)* and provide hints for both sorting and filtering.
 
-The MarkFactoryProcessorProvider interface will be coded in this example:
 ```java
-public interface MarkFactoryProcessorProvider {
+class DynamicSymbolFactoryFinder {
+  
+  public static final Hints.Key MARK_FACTORY_ORDER = new Hints.Key(Comparator.class);
+  public static final Hints.Key MARK_FACTORY_FILTER = new Hints.Key(Predicate.class);
 
-    public static final Hints.Key MARK_FACTORY_PROCESSOR_PROVIDER_KEY =
-            new Hints.Key(MarkFactoryProcessorProvider.class);
-
-    /**
-     * Return the {@link MarkFactoryProcessor} corresponding to the provided feature.
-     *
-     * @param feature the feature to process or null if not needed.
-     * @return the {@link MarkFactoryProcessor} instance.
-     */
-    MarkFactoryProcessor get(Feature feature);
+  Iterator<MarkFactory> getMarkFactories()
+  Iterator<MarkFactory> getMarkFactories( Hints )
+  Iterator<ExternalGraphicFactory> getExternalGraphicFactories()
+  Iterator<ExternalGraphicFactory> getExternalGraphicFactories(Hints hints)
 }
 ```
-The MarkFactoryProcessor interface:
+
+The *SLDStyleFactory* change is minimal. The *getIcon(ExternalGraphic eg, Object feature, double size)* method already shows how to use hints to control factory lookup:
 ```java
-interface MarkFactoryProcessor {
-    /** Used to filter and sort available factories */
-    Iterator<MarkFactory> process( Iterator<MarkFactory> factories );
-}
+        // scan the external graphic factories and see which one can be used
+        Iterator<ExternalGraphicFactory> it =
+                DynamicSymbolFactoryFinder.getExternalGraphicFactories(new Hints(renderingHints));
+```
+
+Applying the same approach to *getShape(Mark mark, Object feature)*:
+```java
+    private Shape getShape(Mark mark, Object feature) {
+        ....   
+        Iterator<MarkFactory> it = DynamicSymbolFactoryFinder.getMarkFactories(new Hints(renderingHints));
+        while (it.hasNext()) {
+            MarkFactory factory = it.next();
+            ...
+        }
+        ... 
+    }
+```
+
+For this to work *DynamicSymbolFactoryFinder* must respect the provided hints:
+```java
+    public static synchronized Iterator<MarkFactory> getMarkFactories() {
+        return getServiceRegistry().getFactories(MarkFactory.class, null, null).iterator();
+    }
+    public static synchronized Iterator<MarkFactory> getMarkFactories( Hints hints ) {
+        Comparator sort = hints != null ? hints.get(MARK_FACTORY_ORDER) : null;
+        Predicate filter = hints != null ? hints.get(MARK_FACTORY_FILTER) : null;
+
+        getServiceRegistry().getFactories(MarkFactory.class, filter, hints);
+        
+        return sort != null ? factories.sorted(sort).iterator() : factories:iterator();
+    }
 ```
 
 ### GeoServer implementation
