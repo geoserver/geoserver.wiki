@@ -121,14 +121,14 @@ Even if a core configuration object will be modified, the new configuration prop
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini:+0
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
