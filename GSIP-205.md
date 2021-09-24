@@ -132,3 +132,5 @@ Project Steering Committee:
 * Nuno Oliveira: +1
 
 ## Links
+* [Jira Ticket](https://osgeo-org.atlassian.net/browse/GEOS-10252)
+* [pull request](https://github.com/geoserver/geoserver/pull/5302)
