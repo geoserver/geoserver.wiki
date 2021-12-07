@@ -1,0 +1,81 @@
+# GSIP 206 - Promote GeoPackage to extension
+
+## Overview
+
+The http://www.geopackage.org standard is now a popular data format, and GeoPackage data source has been included with GeoServer as a data source for some time.
+
+The community GeoPackage module provides a number of GeoPackage output formats which we would now like to include in GeoServer.
+
+### Proposed By
+
+Jody Garnett (GeoCat)
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.21-RC.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+GeoCat customers have asked that this functionality be included in our GeoServer Enterprise distribution. To respect the community process this product is limit our support to GeoServer core and extensions.
+
+## Proposal
+
+The GeoPackage community module has a number of output formats.
+
+Ready to be included:
+
+* WFS: Migrate org.geoserver.geopkg.GeoPackageGetFeatureOutputFormat to gs-wfs module org.geoserver.wfs.response package.
+
+* WMS: Migrate org.geoserver.geopkg.GeoPackageGetMapOutputFormat.java to gs-wms module org.geoserver.wms.geopackage package.
+
+  This functionality now respects max rendering time, allowing it to be included in gs-wms module.
+
+Tentative:
+
+* WPS: Migrate org.geoserver.geopkg.wps package to gs-wps module.
+  
+  This implementation is unusual with a single parameter, defined as a large data structure in geotools (with its own schema).
+  
+  See backwards compatibility note below on handling of geopackage standard extensions (GenerlizedTables, PortrayalExtensions, SemanticAnnotations).
+
+We are also aware of:
+
+* Importer does not yet support the use of GeoPackage
+* WPS-Download contains a simple single-layer GeoPackage
+
+### Backwards Compatibility
+
+The WPS output format supports a number of experimental GeoPackage extensions where the standard is not yet established. This functionality may need to be documented with a subject to change warning, or held back as a community module.
+
+* GenerlizedTables
+* PortrayalExtensions
+* SemanticAnnotations
+
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett:
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+
+## Links
+
+* GeoTools / GeoServer PMC meeting - 2021-12-07
