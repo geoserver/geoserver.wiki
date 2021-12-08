@@ -42,7 +42,7 @@ Tentative:
 
 * WPS: Migrate org.geoserver.geopkg.wps package to gs-wps module.
   
-  This implementation is unusual with a single parameter, defined as a large data structure in geotools (with its own schema).
+  This implementation is unusual with a single parameter, defined as a large [GeoPackageProcessRequest.java](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/java/org/geotools/geopkg/wps/GeoPackageProcessRequest.java) data structure in geotools (with its own [gpkg.xsd](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/resources/org/geotools/geopkg/wps/xml/gpkg.xsd) schema).
 
   Supports geopackage extensions (to include additional information in the generated geopackage), including some extensions that are not yet formalized as part of the standard.
 
