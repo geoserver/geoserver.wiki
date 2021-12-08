@@ -67,6 +67,8 @@ The WPS output format supports a number of experimental GeoPackage extensions wh
 
   Testbed-15 and Testbed-16, once again unclear on plans for further development / completion.
 
+Ideally these would be included as optional functionality, but the codebase is not setup with that in mind quite yet.
+
 ## Feedback
 
 ## Voting
