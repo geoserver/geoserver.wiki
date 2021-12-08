@@ -43,7 +43,9 @@ Tentative:
 * WPS: Migrate org.geoserver.geopkg.wps package to gs-wps module.
   
   This implementation is unusual with a single parameter, defined as a large data structure in geotools (with its own schema).
-  
+
+  Supports geopackage extensions (to include additional information in the generated geopackage), including some extensions that are not yet formalized as part of the standard.
+
   See backwards compatibility note below on handling of geopackage standard extensions (GenerlizedTables, PortrayalExtensions, SemanticAnnotations).
 
 We are also aware of:
@@ -53,7 +55,7 @@ We are also aware of:
 
 ### Backwards Compatibility
 
-The WPS output format supports a number of experimental GeoPackage extensions where the standard is not yet established. This functionality may need to be documented with a subject to change warning, or held back as a community module.
+The WPS output format supports a number of experimental GeoPackage extensions where the standard is not yet established. This functionality at the very least needs be documented with a subject to change warning, or held back as a community module.
 
 * [GenerlizedTables](https://gitlab.com/imagemattersllc/ogc-tb-16-gpkg/-/blob/master/extensions/32-generalized-tables.adoc)
 
@@ -66,8 +68,6 @@ The WPS output format supports a number of experimental GeoPackage extensions wh
 * [SemanticAnnotations](https://gitlab.com/imagemattersllc/ogc-tb-16-gpkg/-/blob/master/extensions/13-semantic-annotations.adoc)
 
   Testbed-15 and Testbed-16, once again unclear on plans for further development / completion.
-
-Ideally these would be included as optional functionality, but the codebase is not setup with that in mind quite yet.
 
 ## Feedback
 
