@@ -55,10 +55,17 @@ We are also aware of:
 
 The WPS output format supports a number of experimental GeoPackage extensions where the standard is not yet established. This functionality may need to be documented with a subject to change warning, or held back as a community module.
 
-* GenerlizedTables
-* PortrayalExtensions
-* SemanticAnnotations
+* [GenerlizedTables](https://gitlab.com/imagemattersllc/ogc-tb-16-gpkg/-/blob/master/extensions/32-generalized-tables.adoc)
 
+  OGC indicates this was worked on in OGC Testbed-16, last changed 11 months ago. Unclear on future development / completion.
+
+* [PortrayalExtensions](https://gitlab.com/imagemattersllc/ogc-tb-16-gpkg/-/blob/master/extensions/5-portrayal.adoc) / Styling and Symbology Extension
+  
+  Participation in a number of testbed activities, unclear on future development / completion.
+
+* [SemanticAnnotations](https://gitlab.com/imagemattersllc/ogc-tb-16-gpkg/-/blob/master/extensions/13-semantic-annotations.adoc)
+
+  Testbed-15 and Testbed-16, once again unclear on plans for further development / completion.
 
 ## Feedback
 
@@ -78,4 +85,6 @@ Project Steering Committee:
 
 ## Links
 
+* https://www.geopackage.org
+* https://www.geopackage.org/extensions.html
 * GeoTools / GeoServer PMC meeting - 2021-12-07
