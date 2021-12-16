@@ -42,9 +42,9 @@ Tentative:
 
 * WPS: Migrate org.geoserver.geopkg.wps package to gs-wps module.
   
-  This implementation is unusual with a single parameter, defined as a large [GeoPackageProcessRequest.java](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/java/org/geotools/geopkg/wps/GeoPackageProcessRequest.java) data structure in geotools (with its own [gpkg.xsd](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/resources/org/geotools/geopkg/wps/xml/gpkg.xsd) schema).
+  This implementation is unusual with a single *complex* parameter, defined as a large [GeoPackageProcessRequest.java](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/java/org/geotools/geopkg/wps/GeoPackageProcessRequest.java) data structure in geotools (with its own [gpkg.xsd](https://github.com/geotools/geotools/blob/main/modules/plugin/geopkg/src/main/resources/org/geotools/geopkg/wps/xml/gpkg.xsd) schema).
 
-  Supports geopackage extensions (to include additional information in the generated geopackage), including some extensions that are not yet formalized as part of the standard.
+  Provides support for geopackage extensions (that include additional information in the generated geopackage), including some extensions that are not yet formalized as part of the standard.
 
   See backwards compatibility note below on handling of geopackage standard extensions (GenerlizedTables, PortrayalExtensions, SemanticAnnotations).
 
@@ -69,6 +69,8 @@ The WPS output format supports a number of experimental GeoPackage extensions wh
 
   Testbed-15 and Testbed-16, once again unclear on plans for further development / completion.
 
+Because of the design of GeoPackageProcessRequest as a single complex attribute this "request" will advertise the above options, unless it is broken up into smaller optional parameters.
+
 ## Feedback
 
 ## Voting
@@ -78,7 +80,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
