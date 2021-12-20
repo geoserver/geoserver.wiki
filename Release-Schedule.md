@@ -13,7 +13,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ## 2021
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
-2021-12-18  | 25.4            | 2.19.4           | 1.19.4        |                        | 8, 11 | maintenance release
+2021-12-18  | 25.4            | 2.19.4           | 1.19.4        | Andrea Aime            | 8, 11 | maintenance release
 2021-11-18  | 26.1            | 2.20.1           | 1.20.1        | Jody                   | 8, 11 | stable release
 2021-10-21  | 25.3            | 2.19.3           | 1.19.3        | Ian                    | 8, 11 | maintenance release
 2021-09-18  | 26.0            | 2.20.0           | 1.20.0        | Andrea                 | 8, 11 | stable release
