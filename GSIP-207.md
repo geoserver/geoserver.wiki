@@ -63,6 +63,26 @@ At the beginning, each attribute will have the same structure as the native type
 
 ### Implementation
 
+``FeatureTypeInfo`` already contains a list of ``AttributeTypeInfo`` objects. The list is normally empty (with the exception of legacy data directories), allowing GeoServer to compute the attributes directly from the feature type, on an as-needed basis.
+
+``AttributeTypeInfo`` already contains name, type binding, nullability, the work in this proposal will add "source" as OpenGIS Expression, which will be serialized as a CQL on disk.
+
+The mapping machinery will be provided by the Geotools ``gt-transform`` module, which can support all the requirements, and has the unique ability to retain write support when the mappings configured can be "back-mapped" to source properties.
+
+Most of GeoServer will be unaffected by the changes, as the ``FeatureSource``/``FeatureStore`` instances returned by ``ResourcePool`` will perform the required mapping automatically. Classes that will definitely need to be modified are:
+
+* ``ResourcePool``, in its code to compute the final feature type
+* ``GeoServerFeatureSource/Store/Locking``, currently doing some light mapping in type names and forcing the chosen CRS
+* ``XStreamPersister`` to handle the storage of the new properties in ``AttributeTypeInfo``
+
+### Interactions
+
+Foreseeable interactions with the rest of the systems are:
+
+* With authorization subsystems like GeoFence. GeoFence will have to work on top of the provided properties, so working above the attribute re-mapping (as it does today, when ``schema.xsd`` is used)
+* With the feature type own ``filter`` attribute, which is also going to work on top of the mapping
+* With the old ``schema.xsd`` feature type customization, mostly allowing to select attributes. This one will stop working if the feature type is being customized explicitly.
+
 ### Backwards Compatibility
 
 ## Feedback
