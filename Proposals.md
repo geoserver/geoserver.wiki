@@ -4,9 +4,9 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+* [GSIP 207 - Customize feature type attributes](GSIP-207)
 * [GSIP 206 - Promote GeoPackage to extension](GSIP-206)
 * [GSIP 205 - Add Style to LayerGroup](GSIP-205)
-* [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 
 Active Proposals
@@ -24,6 +24,10 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.21
+
+* [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 
 GeoServer 2.20
 
