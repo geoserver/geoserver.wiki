@@ -79,11 +79,17 @@ Most of GeoServer will be unaffected by the changes, as the ``FeatureSource``/``
 
 Foreseeable interactions with the rest of the systems are:
 
-* With authorization subsystems like GeoFence. GeoFence will have to work on top of the provided properties, so working above the attribute re-mapping (as it does today, when ``schema.xsd`` is used)
+* With authorization subsystems like GeoFence. GeoFence will have to work on top of the provided properties, so working above the attribute re-mapping (as it does today when ``schema.xsd`` is used)
 * With the feature type own ``filter`` attribute, which is also going to work on top of the mapping
-* With the old ``schema.xsd`` feature type customization, mostly allowing to select attributes. This one will stop working if the feature type is being customized explicitly.
+* With the old ``schema.xsd`` feature type customization, mostly allowing selection of attributes. This one will stop working if the feature type is being customized explicitly.
 
 ### Backwards Compatibility
+
+In most data directories the list of ``AttributeTypeInfo`` is empty, but older data directories have them stored, for example, [the release data directory](https://github.com/geoserver/geoserver/blob/main/data/release/workspaces/topp/states_shapefile/states/featuretype.xml#L51) does.
+
+On upgrade, the stored attributes will start doing more work than they previously did, as the nullabilty and the eventual type binding will become active (type binding is actually not present in the release data directory).
+
+While this is probably a minority of cases, and the attribute info should match anyways, we might want to consider adding a new boolean flag in ``FeatureTypeInfo`` marking the customization: the feature type transformation would be enacted only when the flag is present and raised.
 
 ## Feedback
 
