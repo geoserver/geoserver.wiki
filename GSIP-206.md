@@ -1,4 +1,4 @@
-# GSIP 206 - Promote GeoPackage to extension
+# GSIP 206 - Promote GeoPackage community module to core gs-wfs, gs-wms and gs-wps modules
 
 ## Overview
 
@@ -72,6 +72,9 @@ The WPS output format supports a number of experimental GeoPackage extensions wh
 Because of the design of GeoPackageProcessRequest as a single complex attribute this "request" will advertise the above options, unless it is broken up into smaller optional parameters.
 
 ## Feedback
+
+* Rename proposal to reflect moving functionality rather than promoting community module to extension
+* Request for assistance supporting gs-wps module
 
 ## Voting
 
