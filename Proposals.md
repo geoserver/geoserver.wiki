@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 * [GSIP 207 - Customize feature type attributes](GSIP-207)
-* [GSIP 206 - Promote GeoPackage to extension](GSIP-206)
+* [GSIP 206 - Promote GeoPackage community module to core gs-wfs, gs-wms and gs-wps modules](GSIP-206)
 * [GSIP 205 - Add Style to LayerGroup](GSIP-205)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 
