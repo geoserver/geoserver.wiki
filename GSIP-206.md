@@ -38,6 +38,9 @@ Ready to be included:
 
   This functionality now respects max rendering time, allowing it to be included in gs-wms module.
 
+* [GeoPkg.java](https://github.com/geoserver/geoserver/blob/main/src/community/geopkg/src/main/java/org/geoserver/geopkg/GeoPkg.java) utility class migrate to gs-wfs (as gs-wps core depends on gs-wfs)
+* [GeoPkgDataStoreFactoryInitializer.java](https://github.com/geoserver/geoserver/blob/main/src/community/geopkg/src/main/java/org/geoserver/geopkg/GeoPkgDataStoreFactoryInitializer.java) migrate to core (should of been done previously as part of datastore support)
+
 Tentative:
 
 * WPS: Migrate org.geoserver.geopkg.wps package to gs-wps module.
@@ -95,3 +98,4 @@ Project Steering Committee:
 * https://www.geopackage.org
 * https://www.geopackage.org/extensions.html
 * GeoTools / GeoServer PMC meeting - 2021-12-07
+* https://github.com/geocat/geoserver/tree/gsip-206
