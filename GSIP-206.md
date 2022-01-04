@@ -17,7 +17,7 @@ This proposal is for GeoServer 2.21-RC.
 ### State
 
 * [x] Under Discussion
-* [x] In Progress
+* [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -81,13 +81,13 @@ Because of the design of GeoPackageProcessRequest as a single complex attribute 
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira:
 
 ## Links
