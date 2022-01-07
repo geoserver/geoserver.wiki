@@ -71,6 +71,7 @@ Project Steering Committee:
 
 ## Links
 
+* https://osgeo-org.atlassian.net/browse/GEOS-10351
 * https://www.geopackage.org
 * https://www.geopackage.org/extensions.html
 * GeoTools / GeoServer PMC meeting - 2021-12-07
