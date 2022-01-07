@@ -13,9 +13,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
-* [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -34,6 +32,7 @@ GeoServer 2.20
 * [GSIP 203 - Internationalization of title and abstract](GSIP-203)
 * [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201)
 * [GSIP 199 - Update commercial support categories](GISP-199)
+* [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 
 GeoServer 2.19
 
@@ -48,6 +47,7 @@ GeoServer 2.18
 
 * [GSIP 190 - Revise GSIP voting limit to 10 days](GSIP-190)
 * [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
+* [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
 
 GeoServer 2.17
 
