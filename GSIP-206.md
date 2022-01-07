@@ -26,24 +26,17 @@ GeoCat customers have asked that this functionality be included in our GeoServer
 
 ## Proposal
 
-The GeoPackage community module has a number of output formats.
-
-Ready to be included in gs-geopkg-output extension:
+The GeoPackage community module has a number of output formats to be included in `gs-geopkg-output-plugin` extension:
 
 * WFS: Migrate org.geoserver.geopkg.GeoPackageGetFeatureOutputFormat to gs-wfs module org.geoserver.wfs.geopackage package.
 
 * WMS: Migrate org.geoserver.geopkg.GeoPackageGetMapOutputFormat.java to gs-wms module org.geoserver.wms.geopackage package.
 
-* [GeoPkgDataStoreFactoryInitializer.java](https://github.com/geoserver/geoserver/blob/main/src/community/geopkg/src/main/java/org/geoserver/geopkg/GeoPkgDataStoreFactoryInitializer.java) migrate to core (should of been done previously as part of adding datastore support)
+To migrate to core:
 
-Out of scope:
+* [GeoPkgDataStoreFactoryInitializer.java](https://github.com/geoserver/geoserver/blob/main/src/community/geopkg/src/main/java/org/geoserver/geopkg/GeoPkgDataStoreFactoryInitializer.java) this should of been done previously as part of adding datastore support
 
-* WPS: The WPS output format implemented in org.geoserver.geopkg.wps package
-
-Related:
-
-* Importer does not yet support the use of GeoPackage
-* WPS-Download provides for async generation of a simple single-layer GeoPackage
+Recommend renaming the community download to `gs-geopkg-wps-plugin`.
 
 ### Backwards Compatibility
 
