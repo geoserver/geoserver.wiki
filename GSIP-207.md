@@ -87,7 +87,7 @@ Foreseeable interactions with the rest of the systems are:
 
 In most data directories the list of ``AttributeTypeInfo`` is empty, but older data directories have them stored, for example, [the release data directory](https://github.com/geoserver/geoserver/blob/main/data/release/workspaces/topp/states_shapefile/states/featuretype.xml#L51) does.
 
-On upgrade, the stored attributes will start doing more work than they previously did, as the nullabilty and the eventual type binding will become active (type binding is actually not present in the release data directory).
+On upgrade, the stored attributes will start doing more work than they previously did, as the nullability and the eventual type binding will become active (type binding is actually not present in the release data directory).
 
 While this is probably a minority of cases, and the attribute info should match anyways, we might want to consider adding a new boolean flag in ``FeatureTypeInfo`` marking the customization: the feature type transformation would be enacted only when the flag is present and raised.
 
@@ -98,14 +98,14 @@ While this is probably a minority of cases, and the attribute info should match 
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett:
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
-* Nuno Oliveira:
+* Torben Barsballe: +1
+* Nuno Oliveira: +1
 
 ## Links
 
