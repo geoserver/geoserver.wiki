@@ -97,10 +97,10 @@ While this is probably a minority of cases, and the attribute info should match 
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
