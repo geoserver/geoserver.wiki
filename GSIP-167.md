@@ -2,7 +2,7 @@
 
 ## Overview
 
-Review our logging dependencies, part of updating libraries for Java 9 compatibility:
+Update log4j 1 to log4j 2 library.
 
 ### Proposed By
 
@@ -10,7 +10,7 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.14
+Proposed for 2.21.
 
 ### State
 
@@ -22,7 +22,7 @@ This proposal is for GeoServer 2.14
 
 ### Motivation
 
-We are using log4j 1 series which has ended, Log4J 2.8.2 and newer is compatible with Java jigsaw.
+We are using log4j 1 series which has ended, Log4J 2.17.2 is the latest release compatible of jigsaw module system.
 
 ## Proposal
 
@@ -30,32 +30,44 @@ Updating the following:
 
 | library        | version          | upgrade  |
 |----------------|-----------------:|----------:|
-| log4j          |       1.2.17 | 2.11.1 |
+| log4j          |       1.2.17 | 2.17.2 |
 | org.slf4j | 1.6.4 | |
 | commons-logging | 1.1.1 | |
 | "java utility logging" | built-in | |
 
-Upgrading to log4j 2 provides:
+1. Upgrading to log4j 2 provides: Supported library with active (recently very active) security patches. Use of XML, JSON, YAML, or Java properties syntax (included nested properties). Compatibility with log4j "chainsaw" GUI. For more information https://logging.apache.org/log4j/2.x/manual/configuration.html
 
-* XML, JSON, YAML, or Java properties syntax (included nested properties)
-* Compatibility with log4j 'chainsaw" GUI
-* Log4j 1.2 as a [small incompatibility](https://interviewbubble.com/log4j-1-2-is-broken-on-java-9-java-logging/) with Java 11 that may or may not affect us.
+2. Update LoggingUtils with new configuration files (DEFAULT_LOGGING, GEOSERVER_DEVELOPER_LOGGING, GEOTOOLS_DEVELOPER_LOGGING, PRODUCTION_LOGGING, QUIET_LOGGING, TEST_LOGGING, VERBOSE_LOGGING) for log4j use.
 
-For more information https://logging.apache.org/log4j/2.x/manual/configuration.html
+   Log4j properties representation is less verbose, using naming conventions to infer the list of appenders, filters and loggers used.
+
+4. Update the GlobalSettings to allow selection of log4j configuration file, taking care to allow XML, JSON, YAML or properties file.
+
+5. Related: The GeoTools log4j bridge will need to be updated to log4j 2.
 
 ### Backwards Compatibility
 
-GeoServer data directory contains named log4j configuration files, these log4j properties files are by their nature brittle and we should not expect to reuse them (they contain the class names of specific appenders which may of changed for log4j 2.x).
+GeoServer data directory contains named log4j configuration files, these log4j properties files are by their nature brittle and we should not 100% reuse (they contain the class names of specific appenders which may of changed for log4j 2.x).
 
-When configured with an empty data directory there is a series of "named" log4j property file configurations that are unpacked into the data directory folder.
+Mitigation:
 
-Using this functionality:
-* each time we can detect an old named "built-in" log4j properties file we could replace it with the one baked into the WAR.
-* If the user has a custom configuration we will will not be able to load it
+* When configured with an empty data directory there is a series of "named" log4j property file configurations that are unpacked into the data directory folder.
 
-For information on configuration migration:
+  * [DEFAULT_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/DEFAULT_LOGGING.properties)
+  * [GEOSERVER_DEVELOPER_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/GEOSERVER_DEVELOPER_LOGGING.properties)
+  * [PRODUCTION_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/GEOTOOLS_DEVELOPER_LOGGING.properties)
+  * [PRODUCTION_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/PRODUCTION_LOGGING.properties)
+  * [VERBOSE_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/VERBOSE_LOGGING.properties)
+  
+  Each time we can detect an old named "built-in" log4j properties file (same filename and content) we can replace with the log4j equivalent.
+  
+  This update in place can be done as needed, or as part of a data directory migration (DefaultGeoServerLoader) or logging configuration (LoggingUtils).
 
-* https://logging.apache.org/log4j/2.x/manual/migration.html
+* If the user has a custom configuration use the [Log4j 1.x bridge](https://logging.apache.org/log4j/2.x/manual/migration.html#Log4j1.2Bridge) should allow loading of existing configuration.
+
+* Provide information on configuration migration as part of the upgrade instructions:
+
+  https://logging.apache.org/log4j/2.x/manual/migration.html
 
 ## Feedback
 
@@ -85,7 +97,6 @@ Project Steering Committee:
 ## Reference
 
 ### Log4j 1.2 DEFAULT_LOGGING.properties
-
 
 ```
 ## This log4j configuration file needs to stay here, and is used as the default logging setup
@@ -190,4 +201,85 @@ log4j.category.org.geowebcache.seed.TruncateTask=WARN
     </Root>
   </Loggers>
 </Configuration>
+```
+
+
+XML configuration of [DEFAULT_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/DEFAULT_LOGGING.properties):
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="fatal" name="GeoServer" packages="">
+  <Filter type="ThresholdFilter" level="trace"/>
+  
+  <Appenders>
+    <Console name="stout" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{dd MMM HH:mm:ss} %p [%c{2}] - %m%n"/>
+    </Console>
+    <RollingFile name="geoserverlogfile" fileName="logs/geoserver.log" ignoreExceptions="false">
+      <PatternLayout>
+        <Pattern>"%d %p [%c{2}] - %m%n</Pattern>
+      </PatternLayout>
+      <Policies>
+        <SizeBasedTriggeringPolicy size="20 MB" />
+      </Policies>
+      <DefaultRolloverStrategy max="3"/>
+    </RollingFile>>
+  </Appenders>
+  <Loggers>
+    <Logger name="log4j.category.org.geotools" level="WARN"/>
+    <Logger name="log4j.category.org.geotools.factory" level="WARN"/>
+    <Logger name="log4j.category.org.geoserver" level="INFO"/>
+    <Logger name="log4j.category.org.vfny.geoserver" level="INFO"/>
+    <Logger name="log4j.category.org.springframework" level="WARN"/>
+    <Logger name="log4j.category.org.geowebcache" level="INFO"/>
+    <Logger name="log4j.category.org.geowebcache.seed.TruncateTask" level="WARN"/>
+    <Root level="warn">
+      <AppenderRef ref="geoserverlogfile"/>
+      <AppenderRef ref="stout"/>
+    </Root>
+  </Loggers>
+</Configuration>
+```
+
+PropertiesFile configuration of [DEFAULT_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/DEFAULT_LOGGING.properties):
+```
+## This log4j 2 configuration file needs to stay here, and is used as the default logging setup
+## during data_dir upgrades and in case the chosen logging config isn't available.
+status=FATAL
+name=GeoServerLog
+
+appender.console.type = Console
+appender.console.name = stout
+appender.console.layout.type = PatternLayout
+appender.console.layout.pattern = %d{dd MMM HH:mm:ss} %p [%c{2}] - %m%n
+
+appender.rolling.type = RolingFile
+appender.rolling.name = geoserverlogfile
+appender.rolling.fileName = geoserver.log
+appender.rolling.layout.type = PatternLayout
+appender.rolling.layout.pattern = %d %p [%c{2}] - %m%n
+appender.rolling.policies.type = Policies
+appender.rolling.policies.size.type = SizeBasedTriggeringPolicy
+appender.rolling.policies.size.size = 20MB
+appender.rolling.strategy.type = DefaultRolloverStrategy
+appender.rolling.strategy.max = 3
+
+logger.geotools.name = org.geotools
+logger.geotools.level = warn
+logger.geotools-factory.name = org.geotools.factory
+logger.geotools-factory.level = warn
+logger.geoserver.name = org.geoserver
+logger.geoserver.level = INFO
+logger.vfny.name = org.vfny.geoserver
+logger.vfny.level = info
+logger.spring.level = org.springframework
+logger.spring.name = warn
+logger.gwc.name = org.geowebcache
+logger.gwc.level = INFO
+logger.gwc-truncate.name = org.geowebcache.seed.TruncateTask
+logger.gwc-truncate.level = WARN
+
+rootLogger.level=WARN
+rootLogger.appenderRef.stout.ref = stout
+rootLogger.appenderRef.geoserverlogfile.ref = geoserverlogfile
 ```
