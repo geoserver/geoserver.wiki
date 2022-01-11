@@ -1,12 +1,17 @@
 This page is devoted to upcoming maintenance, version upgrades and cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
 
+Maintenance:
+
+* [[Move docs from S3 to OSGeo]]
+
 Technical Debt:
 
+* [[Update or replace Log4J 1 library]]
 * [[Consistent Event Notification]]
 
 Inspiration:
 
-* [[UI improvements]] - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
+* UI improvements - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
 ## GeoServer 2.19
 
