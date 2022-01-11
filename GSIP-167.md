@@ -129,7 +129,7 @@ log4j.category.org.geowebcache=INFO
 log4j.category.org.geowebcache.seed.TruncateTask=WARN
 ```
 
-### Log4j 2 DEFAULT_LOGGING.xml Migration
+### Log4j 2 DEFAULT_LOGGING Migration
 
 XML configuration of [DEFAULT_LOGGING.properties](https://github.com/geoserver/geoserver/blob/main/src/main/src/main/java/DEFAULT_LOGGING.properties):
 
