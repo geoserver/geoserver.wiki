@@ -14,6 +14,10 @@ Inspiration:
 
 * UI improvements - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
+If you have capacity to work on any of the following we welcome the assistance. The GeoServer PSC has access to a small amount of funding via OSGeo and [[sponsorship]] to work on these activities.
+
+# Completed
+
 ## GeoServer 2.19
 
 * [[CITE Test Upgrade]] - fork cite engine now that it is in github and work on certification
