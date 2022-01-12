@@ -1,8 +1,46 @@
 GeoServer presently uses the older Log4J 1 library which is no longer actively maintained. The recently reported security vulnerability for Log4J 2 (which we do not use) has brought this matter to public attention.
 
-* [[Sponsor]]: to financially supporting this activity
-* [Create a proposal](https://docs.geoserver.org/latest/en/developer/policies/gsip.html): With your recommendation on upgrading or replacing log4j 1 library.
-* Expenses and cost recovery: Include a quote as part of your proposal.
+To upgrade or replace the log4j library:
+
+* GeoTools and GeoServer use the java utility logging (JUL) [to bridge to log4j](https://docs.geotools.org/latest/developer/conventions/code/log.html) (or any other library).
+  
+  A LoggingFactory for log42, or replacement logging library, will be needed.
+
+* GeoWebCache uses commons-logging, not sure what kind of upgrade is needed here
+
+* GeoServer allows user to choose between log4j configuration files, wish to provide a smooth upgrade path, either through automatic compatibility, or through documentation.
+
+  GeoServer UI re-configures log4j api directly at runtime, rather than requiring a restart.
+
+  Note: log4j2 has a bridge that claims to adapt log4j1 configurations for use.
+
+* There may be issues with other dependencies such as NetCDF.
+
+Candidates:
+
+* [GSIP 167 - Log4j2 Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167)
+* Logback: As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL)
+
+## Sponsors
+
+Please see our [[Sponsor]] page for details on how to financially supporting this activity.
+
+Our thanks to the following organizations:
+
+* https://opengeogroep.nl/
+* https://www.terrestris.de/en/
+* http://how2map.com
+
+## Developers
+
+If you have availability to work on this activity we welcome your participation:
+
+* If you have great idea on how to update or replace the log4j library, [create a proposal](https://docs.geoserver.org/latest/en/developer/policies/gsip.html)!
+
+* Thanks to our sponsors the GeoServer PSC is in position to cover some of your time and expenses.  
+  Please include a quote as part of your proposal, we will do what we can.
+
+* Work is required across GeoServer, GeoTools and GeoWebCache codebase for this activity to be successful.
 
 Related:
 
