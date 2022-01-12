@@ -20,8 +20,13 @@ This maintenance activity is to upgrade or replace the log4j library:
 
 Candidates:
 
-* [GSIP 167 - Log4j2 Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167)
-* Logback: As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL)
+* [Logback](https://logback.qos.ch)
+  
+  As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL)
+
+* [log4j2](https://logging.apache.org/log4j/2.x/)
+
+  [GSIP 167 - Log4j2 Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167)
 
 ## Sponsors
 
