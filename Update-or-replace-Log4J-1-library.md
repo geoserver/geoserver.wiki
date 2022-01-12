@@ -2,7 +2,7 @@ GeoServer presently uses the older Log4J 1 library which is no longer actively m
 
 * [Log4J2 zero day vulnerability assessment](http://geoserver.org/announcements/2021/12/13/logj4-rce-statement.html) (GeoServer Blog)
 
-To upgrade or replace the log4j library:
+This maintenance activity is to upgrade or replace the log4j library:
 
 * GeoTools and GeoServer use the java utility logging (JUL) [to bridge to log4j](https://docs.geotools.org/latest/developer/conventions/code/log.html) (or any other library).
   
