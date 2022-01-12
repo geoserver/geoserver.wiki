@@ -6,6 +6,7 @@ Maintenance:
 
 Technical Debt:
 
+* [[Restore CITE Certification]]
 * [[Update or replace Log4J 1 library]]
 * [[Consistent Event Notification]]
 
