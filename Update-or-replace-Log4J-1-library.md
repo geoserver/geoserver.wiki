@@ -1,5 +1,7 @@
 GeoServer presently uses the older Log4J 1 library which is no longer actively maintained. The recently reported security vulnerability for Log4J 2 (which we do not use) has brought this matter to public attention.
 
+* [Log4J2 zero day vulnerability assessment](http://geoserver.org/announcements/2021/12/13/logj4-rce-statement.html) (GeoServer Blog)
+
 To upgrade or replace the log4j library:
 
 * GeoTools and GeoServer use the java utility logging (JUL) [to bridge to log4j](https://docs.geotools.org/latest/developer/conventions/code/log.html) (or any other library).
@@ -41,8 +43,3 @@ If you have availability to work on this activity we welcome your participation:
   Please include a quote as part of your proposal, we will do what we can.
 
 * Work is required across GeoServer, GeoTools and GeoWebCache codebase for this activity to be successful.
-
-Related:
-
-* [Log4J2 zero day vulnerability assessment](http://geoserver.org/announcements/2021/12/13/logj4-rce-statement.html)
-* [GSIP 167 - Log4j Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167)
