@@ -85,31 +85,5 @@ Setup a short-term contract, to set up the following:
   
 # Code Sprint on Certification
 
-In the latter part of the year set up a code sprint to work on passing the tests:
-
-* Initial focus on passing build jobs above
-
-  * WCS 1.0
-  * WCS 1.1
-  * WFS 1.0
-  * WFS 1.1
-  * WMS 1.1
-  * WMS 1.3
-
-* Add new test that we are missing
-
-  * WFS 2.0 - passed in isolation
-  * WCS 2.0
-  * CSW
-  * WMTS 1.0 - passed in isolation
-  * WPS 1.0
-  * Maybe GML and KML and GeoPackage
-
-* OGC Certification
-
-  * Submit required paperwork, and test results, update website
-
-* Reference Implementation 
-  
-  * Stand up a reference server for OGC to use (if OSGeo or OGC provide hardware) with one test per workspace/virtual service?
+See [[Restore CITE Certification]].
 
