@@ -1,5 +1,4 @@
-This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
-each release.
+This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for each release. Dates are indicative and can be moved based on the availability of people volunteering as release managers.
 
 ## 2022
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
