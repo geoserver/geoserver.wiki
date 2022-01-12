@@ -7,7 +7,7 @@ This activity requires:
    * [#2640 docs.geoserver.org website request](https://trac.osgeo.org/osgeo/ticket/2640)
    * [#2642 geowebcache.org website request](https://trac.osgeo.org/osgeo/ticket/2642)
 
-   Simple website hosting has been requested, similar to how geotools.org is managed from Jenkins.
+   Simple website hosting has been requested, similar to how geotools.org is managed from Jenkins. Services have been setup but have not been verified.
 
 3. Update Jenkins jobs to publish to docs.geoserver.org and geowebache.org to osgeo infrastructure above.
    
