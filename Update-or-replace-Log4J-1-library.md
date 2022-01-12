@@ -20,6 +20,8 @@ Candidates:
 
 * [Logback](https://logback.qos.ch)
   
+  Proposal pending.
+
   As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL).
   
   This looks to be an amazing upgrade from log4j1, even just for the *stack traces with packaging data* feature.
