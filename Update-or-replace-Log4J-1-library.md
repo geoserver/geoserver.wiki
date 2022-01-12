@@ -14,19 +14,21 @@ This maintenance activity is to upgrade or replace the log4j library:
 
   GeoServer UI re-configures log4j api directly at runtime, rather than requiring a restart.
 
-  Note: log4j2 has a bridge that claims to adapt log4j1 configurations for use.
-
 * There may be issues with other dependencies such as NetCDF.
 
 Candidates:
 
 * [Logback](https://logback.qos.ch)
   
-  As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL)
+  As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL).
+  
+  This looks to be an amazing upgrade from log4j1, even just for the *stack traces with packaging data* feature.
 
 * [log4j2](https://logging.apache.org/log4j/2.x/)
 
-  [GSIP 167 - Log4j2 Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167)
+  Proposal [GSIP 167 - Log4j2 Upgrade](https://github.com/geoserver/geoserver/wiki/GSIP-167) updated with example log4j2 configuration files.
+  
+  If the log4j2 ability to load log4j1 configuration files works this approach offers minimal disruption for our users.
 
 ## Sponsors
 
