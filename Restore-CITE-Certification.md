@@ -17,9 +17,10 @@ Given the ongoing travel restrictions we are looking at setting up a remote code
 
 We wish to avoid spending time during trouble shooting build and testing environment:
 
-* Please be sure to have a working GeoServer development environment.
+* Please be sure to have a working GeoServer development environment:
 
-  []() (GeoServer Developers Manual)
+  [GeoServer Developers Manual](https://docs.geoserver.org/latest/en/developer/index.html)
+
 * Setup Docker environment with CITE Test image for the protocol you are working
   
   [CITE Test Guide](https://docs.geoserver.org/latest/en/developer/cite-test-guide/index.html) (GeoServer Developers Manual)
@@ -28,16 +29,12 @@ If you require assistance please email geoserver-devel in the days prior to spri
 
 ## Cost Recovery
 
-As we are unable to support participants with travel costs, accommodation and lodging we are looking to try an experiment with cost-recovery.
+As we are unable to support participants with travel costs, accommodation and lodging we are looking to try an experiment with cost-recovery following the example of other OSGeo projects:
 
 * Particpants are asked to email event organizer indicating which days they particpated
-* Organizations providing staff to this activity are asked to email event organizer indicating days particpated
+* Organizations providing staff to this activity are asked to email event organizer indicating days participated
 
-
-
-
-
-
+We will work with OSGeo Treasurer distribute available sponsorship based on the participation reported.
 
 ## Activities
 
