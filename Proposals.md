@@ -4,6 +4,7 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP 207 - Customize feature type attributes](GSIP-207)
 * [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
 * [GSIP 205 - Add Style to LayerGroup](GSIP-205)
