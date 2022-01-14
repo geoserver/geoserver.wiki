@@ -20,7 +20,7 @@ Candidates:
 
 * [Logback](https://logback.qos.ch)
   
-  Proposal pending.
+  Proposal [GSIP 209 - Replace Log4j 1.x with Logback](GSIP-209) work-in-progress.
 
   As an example spring uses commons-logging, defaults to logback, with slf4j adapters to catch any dependencies using log4j1, logj2, logbook, JUL).
   
