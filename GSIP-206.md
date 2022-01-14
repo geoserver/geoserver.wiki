@@ -64,9 +64,17 @@ Project Steering Committee:
 
 ## Links
 
-* https://osgeo-org.atlassian.net/browse/GEOS-10351
 * https://www.geopackage.org
 * https://www.geopackage.org/extensions.html
 * GeoTools / GeoServer PMC meeting - 2021-12-07
+* [GEOS-10351](https://osgeo-org.atlassian.net/browse/GEOS-10351)
+
+  Addressed https://github.com/geoserver/geoserver/pull/5588
+
 * [GEOT-7011](https://osgeo-org.atlassian.net/browse/GEOT-7011) GeoPackage WKB and contents min/max axis order issue
+  
+  Addressed https://github.com/geotools/geotools/pull/3740
+
 * [GEOS-8793](https://osgeo-org.atlassian.net/browse/GEOS-8793) WFS 1.1.0/2.0.0 GeoPackage/CSV wrong Coordinate Order
+  
+  Covered by GEOT-7011 (WFS) and GEOS-10351 (WMS) above
