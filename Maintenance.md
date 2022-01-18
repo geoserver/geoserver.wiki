@@ -4,10 +4,17 @@ Maintenance:
 
 * [[Move docs from S3 to OSGeo]]
 
-Technical Debt:
+Quality assurance:
 
 * [[Restore CITE Certification]]
+
+Security:
+
 * [[Update or replace Log4J 1 library]]
+
+Technical Debt:
+
+* [[Upgrade H2 1.x to 2.x]]
 * [[Consistent Event Notification]]
 
 Inspiration:
