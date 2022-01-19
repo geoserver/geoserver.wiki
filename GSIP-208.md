@@ -78,16 +78,16 @@ Even if a core configuration object will be modified, the new configuration prop
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ian Turton:
-* Jody Garnett:
-* Jukka Rahkonen:
+* Jody Garnett: +1
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
 * Nuno Oliveira:
 
 ## Links
-* [Jira Ticket]
+* [Jira Ticket-GEOS-10361](https://osgeo-org.atlassian.net/browse/GEOS-10361)
 * [pull request]
