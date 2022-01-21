@@ -6,7 +6,11 @@ As with any open source activity the hands-on "in-kind" participation shown duri
 
 Sponsorship and associated recognition is an opportunity for the team to thank those who can contribute financially.
 
-* 2022: https://opengeogroep.nl/ https://www.terrestris.de/en/ http://how2map.com
+2022:
+
+* [opengeogroep.nl](https://opengeogroep.nl/)
+* [terrestris.de](https://www.terrestris.de/en/)
+* [how2map.com](http://how2map.com)
 
 # Sponsor via Open Source Geospatial Foundation
 
