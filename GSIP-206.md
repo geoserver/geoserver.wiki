@@ -14,9 +14,9 @@ This proposal is for GeoServer 2.21-RC.
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
@@ -52,13 +52,13 @@ No backwards compatibility issues anticipated.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe: +1
 * Nuno Oliveira: +0
 
