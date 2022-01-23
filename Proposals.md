@@ -4,17 +4,18 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
-* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
-* [GSIP 207 - Customize feature type attributes](GSIP-207)
-* [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
-* [GSIP 205 - Add Style to LayerGroup](GSIP-205)
+
+* [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
+* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
+* [GSIP 207 - Customize feature type attributes](GSIP-207)
+* [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
+* [GSIP 205 - Add Style to LayerGroup](GSIP-205)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
