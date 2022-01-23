@@ -1,4 +1,4 @@
-As a follow up to [Migrate to OSGeo Infrastructure]] we have our docs.geoserver.org website, presently hosted on S3 by www.planet.com .
+As a follow up to [[Migrate to OSGeo Infrastructure]] we have our docs.geoserver.org website, presently hosted on S3 by www.planet.com .
 
 This activity requires:
 
