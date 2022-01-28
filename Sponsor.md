@@ -11,7 +11,7 @@ Sponsorship and associated recognition is an opportunity for the team to thank t
 * [opengeogroep.nl](https://opengeogroep.nl/)
 * [terrestris.de](https://www.terrestris.de/en/)
 * [how2map.com](http://how2map.com)
-* [GeoNovation](https://www.geonovation.nl)
+* [geonovation.nl](https://www.geonovation.nl)
 
 # Sponsor via Open Source Geospatial Foundation
 
