@@ -57,7 +57,7 @@ The string passed will be validated to be a valid time or elevation value and as
 
 Moreover, changes in the following classes are foreseen:
 
-* WMS class will be modified to be able to [get the values using the fixed string if present](https://github.com/geoserver/geoserver/blob/6271215f3acd462b51eb11227e495db663f5c1d7/src/wms/src/main/java/org/geoserver/wms/WMS.java#L1766).
+* WMS class will be modified to be able to [get the values using the fixed string if present](https://github.com/geoserver/geoserver/blob/f606fd70222f1490b783d9a719b0ae9e9d6b62a3/src/wms/src/main/java/org/geoserver/wms/WMS.java#L1261).
 
 * [ReaderDimensionAccessor](https://github.com/geoserver/geoserver/blob/0360a99be35f5e68c05d8ae0ad1fdb60d8736448/src/main/src/main/java/org/geoserver/catalog/util/ReaderDimensionsAccessor.java#L125) to get time/elevation values from the fixed value class in case it is present.
 
