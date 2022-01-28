@@ -41,6 +41,7 @@ Our thanks to the following organizations:
 * https://opengeogroep.nl/
 * https://www.terrestris.de/en/
 * http://how2map.com
+* https://www.geonovation.nl
 
 ## Developers
 
