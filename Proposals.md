@@ -13,7 +13,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
-* [GSIP 207 - Customize feature type attributes](GSIP-207)
 * [GSIP 205 - Add Style to LayerGroup](GSIP-205)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
@@ -28,6 +27,7 @@ GeoServer 2.21
 
 * [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
 * [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
+* [GSIP 207 - Customize feature type attributes](GSIP-207)
 
 GeoServer 2.20
 
