@@ -75,16 +75,15 @@ Mitigation:
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
-* Ben Caradoc-Davies: 
-* Brad Hards: 
-* Christian Mueller: 
-* Ian Turton: 
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
 * Jody Garnett: +1
-* Jukka Rahkonen: 
-* Kevin Smith: 
-* Simone Giannecchini:  
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
 
 ## Links
 
