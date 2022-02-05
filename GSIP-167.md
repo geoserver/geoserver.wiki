@@ -6,7 +6,7 @@ Update log4j 1 to log4j 2 library.
 
 ### Proposed By
 
-Jody Garnett
+Jody Garnett (GeoCat)
 
 ### Assigned to Release
 
@@ -44,6 +44,10 @@ Updating the following:
 4. Update the GlobalSettings to allow selection of log4j configuration file, taking care to allow XML, JSON, YAML or properties file.
 
 5. Related: The GeoTools log4j bridge will need to be updated to log4j 2.
+
+Financial proposal provided: [geoserver-log4j-upgrade.pdf](GSIP-167/geoserver-log4j-upgrade.pdf)
+
+> 75% of funds raised to a maximum of €5000
 
 ### Backwards Compatibility
 
