@@ -38,10 +38,11 @@ Please see our [[Sponsor]] page for details on how to financially supporting thi
 
 Our thanks to the following organizations:
 
-* https://opengeogroep.nl/
-* https://www.terrestris.de/en/
+* https://opengeogroep.nl
+* https://www.terrestris.de/en
 * http://how2map.com
 * https://www.geonovation.nl
+* https://meggsimum.de
 
 ## Developers
 
