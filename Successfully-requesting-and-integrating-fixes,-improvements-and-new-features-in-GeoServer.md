@@ -14,6 +14,8 @@ If the above is a surprise to you, especially regarding bug fixing, please remem
 
 This should not stop you from [reporting bugs](https://osgeo-org.atlassian.net/projects/GEOS/summary) you've found to the project, that's actually a useful step, but it does not come with any guarantee regarding resolution and associated delivery time.
 
+That said, let's have a look at the two necessary steps, discussion, and resourcing.
+
 ### Discussion
 
 The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
