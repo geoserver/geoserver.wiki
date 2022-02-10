@@ -18,7 +18,7 @@ That said, let's have a look at the two necessary steps, discussion, and resourc
 
 ### Discussion
 
-The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+Get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
 
 Which mailing list works best depends on your background:
 * If you are a developer and will implement the change, probably go directly to the geoserver-devel list
