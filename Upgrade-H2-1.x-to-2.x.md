@@ -12,5 +12,6 @@ Consider:
 * [h2gis](http://www.h2gis.org) offers H2 2.x database with spatial index and includes a GeoTools DataStore (but it is LGPL v3.0)
 * GeoFence (uses H2 and hibernate / hibernate spatial)
 * GWC DiskQuota
+* NetCDF indexes (one per NetCDF file used by GeoServer)
 
 This activity will require careful coordination across a number of projects.
