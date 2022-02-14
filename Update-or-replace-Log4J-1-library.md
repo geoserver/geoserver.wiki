@@ -32,6 +32,10 @@ Candidates:
   
   If the log4j2 ability to load log4j1 configuration files works this approach offers minimal disruption for our users.
 
+References:
+
+* http://www.java-logging.com/comparison/
+
 ## Sponsors
 
 Please see our [[Sponsor]] page for details on how to financially supporting this activity.
