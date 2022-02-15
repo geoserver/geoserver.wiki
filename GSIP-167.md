@@ -47,7 +47,15 @@ Updating the following:
 
 Financial proposal provided: [geoserver-log4j-upgrade.pdf](GSIP-167/geoserver-log4j-upgrade.pdf)
 
+initial:
+
 > 75% of funds raised to a maximum of €5000
+> Feb 11, to allow time to complete upgrade for 2.21-RC
+
+updated:
+
+> 75% of funds raised to a maximum of €5000
+> Feb 18, may delay 2.21-RC
 
 ### Backwards Compatibility
 
