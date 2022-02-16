@@ -5,9 +5,9 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2022-03-18  | 27.0            | 2.21.0           | 1.21.0        |                        | 8, 11 | stable release
 2022-03-04  | 27-RC           | 2.21-RC          | 1.21-RC       |                        | 8, 11 | release candidate
-2022-02-18  | 25.5            | 2.19.5           | 1.19.5        |                        | 8, 11 | maintenance release
+2022-03-24  | 26.3            | 2.20.3           | 1.20.2        | Jody                   | 8, 11 | stable release
+2022-02-18  | 25.5            | 2.19.5           | 1.19.5        | Ian                    | 8, 11 | maintenance release
 2022-01-18  | 26.2            | 2.20.2           | 1.20.2        | Jody                   | 8, 11 | stable release
-
 
 ## 2021
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
