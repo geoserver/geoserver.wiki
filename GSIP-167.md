@@ -99,6 +99,7 @@ Project Steering Committee:
 
 ## Links
 
+* https://osgeo-org.atlassian.net/browse/GEOS-10426
 * https://interviewbubble.com/log4j-1-2-is-broken-on-java-9-java-logging/
 * [Log4j upgrade... like right now... yep, I mean it](http://osgeo-org.1560.x6.nabble.com/Log4j-upgrade-like-right-now-yep-I-mean-it-tp5382738.html) (geoserver-devel)
 * https://logging.apache.org/log4j/2.x/manual/layouts.html#PatternLayout
