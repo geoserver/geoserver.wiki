@@ -2,6 +2,7 @@
 
 ## Overview
 
+The KML PPIO community module adds the ability to transform between GeoTools FeatureCollection objects and KML files. In particular, it can read generic KML and generates the same flavor of KML as its sibling WFS output format, with attributes but without styling.
 
 ### Proposed By
 
@@ -21,10 +22,21 @@ This proposal is for GeoServer 2.21.0, with a possible backport to 2.20.x
 
 ### Motivation
 
+The module has been deployed along with GeoNode for a while, allowing generating KML outputs from WPS processes, for subsequent overlay in Google Earth. The module presented no particular issue and is very simple, containing just a single class and a Spring application context file.
+
+Adding the module in GeoServer WPS will improve the parallelism between WFS and WPS, allowing both protocols to generate the KML format in a consistent way.
 
 ## Proposal
 
+Given the simple nature of the module, it's tempting to simply add the PPIO to the existing ``gs-wps-core`` module. However, while natural from an end-user point of view, it presents challenges for those that want a micro-service based deploy. 
+In particular, ``kml-ppio`` depends on the core ``kml`` module, which in turn depends on the ``wms`` module in quite the significant way.
+That would pose a roadblock for those trying to deploy GeoServer in a micro-service way, as WPS would suddenly depend on the WMS module as well (an exclusion would not help, due to the PPIO declaration in the Spring context).
 
+For this reason, we propose to graduate it with a more gradual approach:
+- The module, as code, would graduate to extension as its own ``extension/kml-ppio`` module
+- Packaging wise, it would be included in the ``wps`` release zip, making it transparently available to end-users without extra hassle.
+
+Those that removed the wms or kml modules in their deploy can either avoid depending on it (if using Maven) or removing it from the WPS zip file before copying the results to ``WEB-INF/lib``.
 
 Actions needed for graduation:
 
