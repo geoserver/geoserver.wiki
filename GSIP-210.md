@@ -64,7 +64,7 @@ The developer's guide lists [several requirements](https://docs.geoserver.org/la
 
 4. The module maintains 40% test coverage
 
-   * [x] Module has 53% test coverage as reported by Jacoco. While already enough, it will be improved before a graduation PR is issued.
+   * [x] Module has 91% test coverage as reported by Jacoco (see https://github.com/geoserver/geoserver/pull/5771).
 
 5. The module has no IP violations
 
@@ -96,3 +96,4 @@ Project Steering Committee:
 ## Links
 
 * [GEOS-10443](https://osgeo-org.atlassian.net/browse/GEOS-10443)
+* https://github.com/geoserver/geoserver/pull/5771
