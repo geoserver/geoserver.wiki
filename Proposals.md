@@ -8,6 +8,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
+* [GSIP 210 - Promote KML PPIO to extension](GSIP-210)
 
 Active Proposals
 ================
