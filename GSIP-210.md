@@ -33,8 +33,8 @@ In particular, ``kml-ppio`` depends on the core ``kml`` module, which in turn de
 That would pose a roadblock for those trying to deploy GeoServer in a micro-service way, as WPS would suddenly depend on the WMS module as well (an exclusion would not help, due to the PPIO declaration in the Spring context).
 
 For this reason, we propose to graduate it with a more gradual approach:
-- The module, as code, would graduate to extension as its own ``extension/kml-ppio`` module
-- Packaging wise, it would be included in the ``wps`` release zip, making it transparently available to end-users without extra hassle.
+- The module, as code, would graduate to extension/wps/wps-kml-ppio.
+- Packaging wise, it would be included in the wps release zip, making it transparently available to end-users without extra hassle.
 
 Those that removed the wms or kml modules in their deploy can either avoid depending on it (if using Maven) or removing it from the WPS zip file before copying the results to ``WEB-INF/lib``.
 
