@@ -1,0 +1,86 @@
+# GSIP 210 - Promote kml-ppio to extension
+
+## Overview
+
+
+### Proposed By
+
+Andrea Aime
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.21.0, with a possible backport to 2.20.x
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+
+## Proposal
+
+
+
+Actions needed for graduation:
+
+* Moving the module from community to extension in the build system.
+* Cleaning up eventual QA failures
+* Updating the website template to make the extension available.
+* Updating the pom.xml contact information.
+* Updating documentation location, remove eventual warnings related to community status.
+
+### Extension status requirements
+
+The developer's guide lists [several requirements](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#id2) for community modules graduating to an extension:
+
+1. The module has at least a “handful” of users
+
+   * The module has been included in GeoNode's customized GeoServer [five years ago](https://github.com/GeoNode/geoserver-geonode-ext/commit/8322fcf94822b5dda664ceedc83cc0193428090d#diff-369989384fc877c49f53619652ffcd6798d8cd34516b2dffd9d3d3633de70c40R292).
+
+2. The module has a designated and active maintainer
+
+   * [x] Andrea Aime (GeoSolutions) is willing to act in this capacity.
+
+3. The module is considered “stable” by the majority of the PSC
+
+   * [x] The module has been unchanged and working for several releases.
+
+4. The module maintains 40% test coverage
+
+   * [x] Module has 53% test coverage as reported by Jacoco. While already enough, it will be improved before a graduation PR is issued.
+
+5. The module has no IP violations
+
+   * [x] Module was fully written and maintained by GeoSolutions personnel.
+
+6. The module has a page in the user manual
+
+   * [ ] The module has no documentation page. Given the plan to have packaging integrated with WPS, no dedicated page will be written. The WPS user documentation has no mention of PPIOs either. A new section inside the [operations page](https://docs.geoserver.org/latest/en/user/services/wps/operations.html) will list the available formats to encode feature collections, that will include a mention of KML.
+
+7. The maintainer has signed the GeoServer Contributor Agreement
+
+   * [x] OSGeo CLA signed
+
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
+* Torben Barsballe: 
+* Nuno Oliveira: 
+
+## Links
+
+* [GEOS-10443](https://osgeo-org.atlassian.net/browse/GEOS-10443)
