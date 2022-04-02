@@ -84,7 +84,7 @@ The developer's guide lists [several requirements](https://docs.geoserver.org/la
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ian Turton: 
 * Jody Garnett: +1
 * Jukka Rahkonen: 
