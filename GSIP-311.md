@@ -52,7 +52,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [X] Module has 56% % test coverage according (jaccocco report)
+   * [X] Module has 56% test coverage according (jaccocco report)
 
 5. The module has no IP violations
 
@@ -61,6 +61,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 6. The module has a page in the user manual
 
    * [x] [It does indeed](https://docs.geoserver.org/stable/en/user/community/csw-iso)
+   * [There is also a tutorial for combo CSW-ISO/METADAT for inspire](https://docs.geoserver.org/stable/en/user/tutorials/metadata/index.html)
 
 7. The maintainer has signed the GeoServer Contributor Agreement
 
