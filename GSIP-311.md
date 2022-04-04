@@ -26,8 +26,6 @@ The ISO metadata profile is required for INSPIRE-complying CSW services. If it i
 
 ## Proposal
 
-The GeoServer module contains the full functionality of the plugin, implementing the GWC ``WMTSExtension`` extension point to enrich the capabilities document and serve the extra requests.
-
 Actions needed for graduation:
 
 * Moving the module from community to extension in the build system.
