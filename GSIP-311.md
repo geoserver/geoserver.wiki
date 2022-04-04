@@ -42,7 +42,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 1. The module has at least a “handful” of users
 
-   * It is used by several (separate) department of the Flemish Government in Belgium, and a few German local governments use or are interested in using it.
+   * [x] It is used by several (separate) department of the Flemish Government in Belgium, and a few German local governments use or are interested in using it.
 
 2. The module has a designated and active maintainer
 
@@ -50,11 +50,11 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 3. The module is considered “stable” by the majority of the PSC
 
-   * [] Waiting for discussion
+   * [ ] Waiting for discussion
 
 4. The module maintains 40% test coverage
 
-   * [] Module has ?? % test coverage 
+   * [ ] Module has ?? % test coverage 
 
 5. The module has no IP violations
 
