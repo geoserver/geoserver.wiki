@@ -54,7 +54,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [ ] Module has ?? % test coverage 
+   * [X] Module has 56% % test coverage according (jaccocco report)
 
 5. The module has no IP violations
 
