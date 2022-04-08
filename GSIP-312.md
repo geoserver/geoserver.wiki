@@ -60,7 +60,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 5. The module has no IP violations
 
-   * [x] Waiting for discussion. The committer (Niels Charlier) signed the Agreement, however it was written for DOV Vlaanderen who have agreed to open source it (but without documentation at this point).
+   * [x] Mostly written by Niels Charlier who signed CLA, for DOV Vlaanderen who authorized open sourcing it.
 
 6. The module has a page in the user manual
 
@@ -77,12 +77,12 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime:
-* Ian Turton: 
+* Andrea Aime: +0
+* Ian Turton: +1
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 * Torben Barsballe: 
 * Nuno Oliveira: 
 
