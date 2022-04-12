@@ -1,6 +1,21 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for each release. Dates are indicative and can be moved based on the availability of people volunteering as release managers.
 
+# Release Planning
+
+GeoServer | GeoWebCache | GeoTools | Stable  | Maintenance | End of Life | Compatibility       
+----------|-------------|----------|---------|-------------|-------------|--------------
+2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10     | 2023-04     | Java 8, Java 11, Tomcat 8.5 and Tomcat 9  
+2.20.x    | 1.20.x      | 26.x     | 2021-09 | 2022-04     | 2022-09     | Java 8, Java 11, Tomcat 8.5 and Tomcat 9
+2.19.x    | 1.19.x      | 25.x     | 2021-03 | 2021-10     | 2022-04     | Java 8, Java 11, Tomcat 8.5 and Tomcat 9
+2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04     | 2022-04     | Java 8, Java 11, Tomcat 8.5 and Tomcat 9
+2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12     | 2021-02     | Java 8, Java 11, Tomcat 8.5 and Tomcat 9 
+
+Note that branches that have reached end-of-life may still be updated by support providers on behalf of their customers. Often this is done to address security vulnerabilities.
+
+# Volunteer Coordination
+
 ## 2022
+
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2022-03-18  | 27.0            | 2.21.0           | 1.21.0        |                        | 8, 11 | stable release
