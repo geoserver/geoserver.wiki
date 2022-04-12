@@ -17,23 +17,26 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL      | Java | Tomca
 
 ## 2022
 
-Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
 2022-05-02  | 27.0            | 2.21.0           | 1.21.0        |                        | stable release
-2022-04-19  | 27-RC           | 2.21-RC          | 1.21-RC       |                        | release candidate
+2022-04-19  | 27-RC           | 2.21-RC          | 1.21-RC       | Jody                   | release candidate
+2022-04-21  | 26.3            | 2.20.3           | 1.20.4        | Andrea, Jody           | stable release
+2022-04-11  | 25.5            | 2.19.5           | 1.19.6        | Andrea, Jody           | maintenance release
+2022-04-11  | 24.5            | 2.18.5           | 1.18.5        | Andrea, Jody           | archive release
 2022-03-24  | 26.3            | 2.20.3           | 1.20.3        | Jody                   | stable release
 2022-02-18  | 25.5            | 2.19.5           | 1.19.5        | Ian                    | maintenance release
 2022-01-18  | 26.2            | 2.20.2           | 1.20.2        | Jody                   | stable release
 
 ## 2021
-Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2021-12-18  | 25.4            | 2.19.4           | 1.19.4        | Andrea Aime            | 8, 11 | maintenance release
 2021-11-18  | 26.1            | 2.20.1           | 1.20.1        | Jody                   | 8, 11 | stable release
 2021-10-21  | 25.3            | 2.19.3           | 1.19.3        | Ian                    | 8, 11 | maintenance release
 2021-09-18  | 26.0            | 2.20.0           | 1.20.0        | Andrea                 | 8, 11 | stable release
 2021-09-04  | 26-RC           | 2.20-RC          | 1.20-RC       | Jody                   | 8, 11 | release candidate
-2021-08-18  | 24.5            | 2.18.5           | 1.18.4        | Alessandro & Andrea<br/> (GWC had no new commits since last release)    | 8, 11 | maintenance release
+2021-08-18  | 24.5            | 2.18.5           | 1.18.4        | Alessandro & Andrea    | 8, 11 | maintenance release<br/> (GWC had no new commits since last release)
 2021-07-18  | 25.2            | 2.19.2           | 1.19.2        | Jody                   | 8, 11 | stable release
 2021-06-18  | 24.4            | 2.18.4           | 1.18.4        | Alessandro & Andrea    | 8, 11 | maintenance release
 2021-05-18  | 25.1            | 2.19.1           | 1.19.1        | Jody                   | 8, 11 | stable release
