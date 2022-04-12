@@ -10,7 +10,7 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL      | Java | Tomca
 2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04* | 8,11 | 8.5, 9
 2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02  | 8,11 | 8.5, 9
 
-\* Note that branches that have reached end-of-life may still be updated by support providers on behalf of their customers. Often this is done to address security vulnerabilities.
+\* Note that branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities)
 
 # Volunteer Coordination
 
