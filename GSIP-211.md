@@ -1,4 +1,4 @@
-# GSIP 311 - Promote csw-iso to extension
+# GSIP 211 - Promote csw-iso to extension
 
 ## Overview
 
