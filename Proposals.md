@@ -10,7 +10,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 210 - Promote KML PPIO to extension](GSIP-210)
 * [GSIP 211 - Promote csw-iso to extension](GSIP-211)
-* [GSIP 211 - Promote metadata to extension](GSIP-211)
+* [GSIP 212 - Promote metadata to extension](GSIP-212)
 
 Active Proposals
 ================
