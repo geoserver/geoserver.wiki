@@ -1,4 +1,4 @@
-# GSIP 312 - Promote metadata to extension
+# GSIP 212 - Promote metadata to extension
 
 ## Overview
 
