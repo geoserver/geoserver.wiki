@@ -48,7 +48,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 3. The module is considered “stable” by the majority of the PSC
 
-   * [ ] Waiting for discussion
+   * [x] 
 
 4. The module maintains 40% test coverage
 
@@ -75,8 +75,8 @@ Project Steering Committee:
 * Alessio Fabiani: 
 * Andrea Aime: +1
 * Ian Turton: +1
-* Jody Garnett: 
-* Jukka Rahkonen: 
+* Jody Garnett: +0
+* Jukka Rahkonen: +1
 * Kevin Smith: 
 * Simone Giannecchini: +1
 * Torben Barsballe: 
