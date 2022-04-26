@@ -14,8 +14,8 @@ This proposal is for GeoServer 2.21.0
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -48,7 +48,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 3. The module is considered “stable” by the majority of the PSC
 
-   * [x] 
+   * [x] see votes
 
 4. The module maintains 40% test coverage
 
