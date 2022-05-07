@@ -7,7 +7,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
-* [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 210 - Promote KML PPIO to extension](GSIP-210)
 * [GSIP 212 - Promote metadata to extension](GSIP-212)
 
@@ -32,6 +31,7 @@ GeoServer 2.21
 * [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
 * [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 * [GSIP 207 - Customize feature type attributes](GSIP-207)
+* [GSIP 167 - Log4j Upgrade](GSIP-167)
 
 GeoServer 2.20
 
