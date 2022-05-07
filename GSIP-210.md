@@ -1,4 +1,4 @@
-# GSIP 210 - Promote kml-ppio to extension
+# GSIP 210 - Promote kml-ppio to wps-extension
 
 ## Overview
 
@@ -42,7 +42,7 @@ Actions needed for graduation:
 
 * Moving the module from community to extension in the build system.
 * Cleaning up eventual QA failures
-* Updating the website template to make the extension available.
+* Update wps extension artifact to include these jars
 * Updating the pom.xml contact information.
 * Updating documentation location, remove eventual warnings related to community status.
 
