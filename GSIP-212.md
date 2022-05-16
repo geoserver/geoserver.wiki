@@ -16,8 +16,8 @@ This proposal is for GeoServer 2.21.0
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -60,7 +60,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 5. The module has no IP violations
 
-   * [x] Mostly written by Niels Charlier who signed CLA, for DOV Vlaanderen who authorized open sourcing it.
+   * [x] The code was developed for DOV Vlaanderen ; they signed the CLA for this.
 
 6. The module has a page in the user manual
 
