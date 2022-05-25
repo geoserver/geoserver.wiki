@@ -12,10 +12,9 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 * [GSIP 212 - Promote metadata to extension](GSIP-212)
+* [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
-* [GSIP 205 - Add Style to LayerGroup](GSIP-205)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -28,9 +27,10 @@ public release.
 GeoServer 2.21
 
 * [GSIP 210 - GSIP 210 - Promote kml-ppio to wps-extension](GSIP-210)
-* [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
-* [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 * [GSIP 207 - Customize feature type attributes](GSIP-207)
+* [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
+* [GSIP 205 - Add Style to LayerGroup](GSIP-205)
+* [GSIP 204 - Rendering pre-process Mark Factories extension point](GSIP-204)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 
 GeoServer 2.20
@@ -42,12 +42,12 @@ GeoServer 2.20
 
 GeoServer 2.19
 
+* [GSIP 200 - Promote MapML to extension status](GSIP-200)
+* [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 * [GSIP 196 - Promote WMTS multidim to extension](GSIP-196)
 * [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
 * [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
-* [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
-* [GSIP 200 - Promote MapML to extension status](GSIP-200)
 
 GeoServer 2.18
 
