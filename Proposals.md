@@ -26,7 +26,7 @@ public release.
 
 GeoServer 2.21
 
-* [GSIP 210 - GSIP 210 - Promote kml-ppio to wps-extension](GSIP-210)
+* [GSIP 210 - Promote kml-ppio to wps-extension](GSIP-210)
 * [GSIP 207 - Customize feature type attributes](GSIP-207)
 * [GSIP 206 - Promote GeoPackage WFS and WMS output formats to an extension](GSIP-206)
 * [GSIP 205 - Add Style to LayerGroup](GSIP-205)
