@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
-* [GSIP 202 - Welcome Page Layout](GSIP-202)
 
 Active Proposals
 ================
@@ -15,6 +14,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 212 - Promote metadata to extension](GSIP-212)
 * [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
+* [GSIP 202 - Welcome Page Layout](GSIP-202)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
