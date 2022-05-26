@@ -2,8 +2,8 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 
 Maintenance:
 
+* [[Move build.geoserver.org to larger server]]
 * [[Move docs from S3 to OSGeo]]
-* [[Update or replace Log4J 1 library]]
 * [[Upgrade H2 1.x to 2.x]]
 
 Quality assurance:
@@ -21,6 +21,10 @@ Inspiration:
 If you have capacity to work on any of the following we welcome the assistance. The GeoServer PSC has access to a small amount of funding via OSGeo and [sponsorship](sponsor) to work on these activities.
 
 # Completed
+
+## GeoServer 2.21
+
+* [[Update or replace Log4J 1 library]]
 
 ## GeoServer 2.19
 
