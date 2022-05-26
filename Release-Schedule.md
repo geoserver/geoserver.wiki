@@ -21,7 +21,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|------------------------|-------------
 2022-05-18  | 27.0            | 2.21.0           | 1.21.0        | Ian                    | stable release
 2022-05-09  | 27-RC           | 2.21-RC          | 1.21-RC       | Jody                   | release candidate
-2022-04-21  | 26.3            | 2.20.3           | 1.20.4        | Andrea, Jody           | stable release
+2022-04-21  | 26.4            | 2.20.4           | 1.20.2        | Andrea, Jody           | stable release
 2022-04-11  | 25.5            | 2.19.5           | 1.19.6        | Andrea, Jody           | maintenance release
 2022-04-11  | 24.5            | 2.18.5           | 1.18.5        | Andrea, Jody           | archive release
 2022-03-24  | 26.3            | 2.20.3           | 1.20.3        | Jody                   | stable release
