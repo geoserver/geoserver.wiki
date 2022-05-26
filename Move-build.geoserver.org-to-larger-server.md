@@ -21,8 +21,12 @@ In the past two years the build server performance has suffered and a number of 
 
 ## Proposal
 
+* June 10th prep VM for transfer
+* June 13th Purchase AX101 instance and transfer VM
+* June 15th Verify builds and update DNS entry
+* June 20th Restore jobs to were disabled to lack of space
 
-## Planning
+## Tasks
 
 1. Purchase Hezner `AX101` dedicated server.
 2. Install virtual box
