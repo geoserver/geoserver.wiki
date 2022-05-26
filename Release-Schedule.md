@@ -19,6 +19,9 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL      | Java | Tomca
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
+2022-08-18  | 26.6            | 2.20.6           | 1.20.4        |                        | maintenance release
+2022-07-18  | 27.1            | 2.21.1           | 1.21.1        |                        | stable release
+2022-06-18  | 26.5            | 2.20.5           | 1.20.3        |                        | maintenance release
 2022-05-18  | 27.0            | 2.21.0           | 1.21.0        | Ian                    | stable release
 2022-05-09  | 27-RC           | 2.21-RC          | 1.21-RC       | Jody                   | release candidate
 2022-04-21  | 26.4            | 2.20.4           | 1.20.2        | Andrea, Jody           | stable release
