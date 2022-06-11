@@ -2,14 +2,14 @@ This page is a time table for future releases (see [geoserver community process]
 
 # Release Planning
 
-GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL      | Java | Tomcat       
-----------|-------------|----------|---------|---------|----------|------|-------
-2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09  | TBD  | TBD
-2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10 | 2023-04  | 8,11 | 8.5, 9
-2.20.x    | 1.20.x      | 26.x     | 2021-09 | 2022-04 | 2022-09  | 8,11 | 8.5, 9
-2.19.x    | 1.19.x      | 25.x     | 2021-03 | 2021-10 | 2022-04  | 8,11 | 8.5, 9
-2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04* | 8,11 | 8.5, 9
-2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02  | 8,11 | 8.5, 9
+GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*    | Java  | Tomcat       
+----------|-------------|----------|---------|---------|----------|-------|-------
+2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09  | 11,17 | TBD
+2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10 | 2023-04  | 8,11  | 8.5, 9
+2.20.x    | 1.20.x      | 26.x     | 2021-09 | 2022-04 | 2022-09  | 8,11  | 8.5, 9
+2.19.x    | 1.19.x      | 25.x     | 2021-03 | 2021-10 | 2022-04  | 8,11  | 8.5, 9
+2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04* | 8,11  | 8.5, 9
+2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02  | 8,11  | 8.5, 9
 
 \* Branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release.
 
