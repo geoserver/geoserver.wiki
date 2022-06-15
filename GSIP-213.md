@@ -75,7 +75,11 @@ Project Steering Committee:
 
 ## Example
 
-`about.html` before:
+The about page is a good example with excellent use of `<fieldset>` and `<legend>`.
+
+### Before
+
+`about.html` before illustrating use of `<ul>` and `<li>` to establish visual page structure:
 
 ```html
 <html>
@@ -164,7 +168,26 @@ Project Steering Committee:
 </html>
 ```
 
-`about.html` after:
+This is supported by use of `geosever.css` styling:
+
+```css
+legend span { 
+position: absolute;
+width: 29.2em;
+top: -1.5em;
+left: 0;
+}
+
+legend a {
+position: absolute;
+top: -1.5em;
+right: 1px;
+}
+```
+
+### After
+
+`about.html` after (note the use of `<li>` is maintained when actually representing a list):
 
 ```html
 <html>
@@ -240,19 +263,3 @@ Project Steering Committee:
 </html>
 ```
 
-Allowing the removal of `css` like:
-
-```css
-legend span { 
-position: absolute;
-width: 29.2em;
-top: -1.5em;
-left: 0;
-}
-
-legend a {
-position: absolute;
-top: -1.5em;
-right: 1px;
-}
-```
