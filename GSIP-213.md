@@ -1,4 +1,4 @@
-# GSIP 213 CSS Cleanup
+# GSIP 213 GUI CSS Cleanup
 
 ## Overview
 
