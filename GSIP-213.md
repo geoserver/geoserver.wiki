@@ -167,5 +167,92 @@ Project Steering Committee:
 `about.html` after:
 
 ```html
+<html>
+  <body>
+    <wicket:extend>
+      <form>
+       <fieldset>
+         <legend>
+           <wicket:message key="buildInformation">Build Information</wicket:message>
+         </legend>
+         <ul>
+           <li>
+             <label for="version"><wicket:message key="geoserverVersion">Version</wicket:message></label>
+             <span id="version"><wicket:message key="version"></wicket:message></span>
+           </li>
+           <li>
+             <label for="buildRevision"><wicket:message key="gitRevision">Git Revision</wicket:message></label>
+             <span id="buildRevision"><wicket:message key="build.revision"></wicket:message></span>
+           </li>
+           <li>
+             <label for="buildDate"><wicket:message key="buildDate">Build Date</wicket:message></label>
+             <span id="buildDate"><wicket:message key="build.date"></wicket:message></span>
+           </li>
+           <li>
+             <label for="geotoolsInfo"><wicket:message key="geotoolsVersion">GeoTools Version</wicket:message></label>
+             <span id="geotoolsInfo">
+               <span wicket:id="geotoolsVersion"></span> (rev <span wicket:id="geotoolsRevision"></span>)
+             </span>
+           </li>
+           <li>
+             <label for="geowebcacheInfo"><wicket:message key="geowebcacheVersion">GeoWebCache Version</wicket:message></label>
+             <span id="geotoolsInfo">
+               <span wicket:id="geowebcacheVersion"></span> (rev <span wicket:id="geowebcacheRevision"></span>)
+             </span>
+           </li>
+         </ul>
+       </fieldset>
+       <fieldset>
+           <legend><wicket:message key="moreInformation">More Information</wicket:message></legend>
+           <p>
+             <wicket:message key="introduction"></wicket:message>
+           </p>
+           <p>
+             <wicket:message key="information"></wicket:message>
+             <ul>
+               <li><wicket:message key="informationAbout"></wicket:message></li>
+               <li><wicket:message key="informationData"></wicket:message></li>
+               <li><wicket:message key="informationService"></wicket:message></li>
+               <li><wicket:message key="informationSettings"></wicket:message></li>
+               <li><wicket:message key="informationTile"></wicket:message></li>
+               <li><wicket:message key="informationSecurity"></wicket:message></li>
+               <li><wicket:message key="informationDemos"></wicket:message></li>
+             </ul>
+           </p>
+           <p>
+             <wicket:message key="usefulLinks"></wicket:message>
+           </p>
+             <ul>
+              <li>
+                <a href="http://docs.geoserver.org"><wicket:message key="documentation">Documentation</wicket:message></a>
+              </li>
+              <li>
+                <a href="https://github.com/geoserver/geoserver/wiki"><wicket:message key="wiki">Wiki</wicket:message></a>
+              </li>
+              <li>
+                <a href="https://osgeo-org.atlassian.net/projects/GEOS"><wicket:message key="bugTracker">Bug Tracker</wicket:message></a>
+              </li>
+            </ul>
+         </fieldset>
+      </form>
+    </wicket:extend>
+  </body>
+</html>
+```
 
+Allowing the removal of `css` like:
+
+```css
+legend span { 
+position: absolute;
+width: 29.2em;
+top: -1.5em;
+left: 0;
+}
+
+legend a {
+position: absolute;
+top: -1.5em;
+right: 1px;
+}
 ```
