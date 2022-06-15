@@ -194,7 +194,7 @@ right: 1px;
   <body>
     <wicket:extend>
       <form>
-       <fieldset>
+       <fieldset class="mb-1">
          <legend>
            <wicket:message key="buildInformation">Build Information</wicket:message>
          </legend>
@@ -263,3 +263,12 @@ right: 1px;
 </html>
 ```
 
+This is supported by use of `geosever-ng.css` styling and `bootstrap-utilities.css`.
+
+```css
+.mb-1 {
+  margin-bottom: 0.25rem !important;
+}
+```
+
+By using `bootstrap-utilities.css` in isolation we are getting set for transition from "blueprint" to "bootstrap".
