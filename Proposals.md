@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 213 - CSS Cleanup](GSIP-213)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 
 Active Proposals
