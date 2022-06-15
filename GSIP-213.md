@@ -46,6 +46,8 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 6. Transition from `blueprint.css` introduce `bootstrap.css` (now that there is no conflict with `geoserver.css` root styling).
 
+7. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
+
 ### Backwards Compatibility
 
 Existing geoserver themes will be broken after this change; however the result will be such an improvement that we will be forgiven.
