@@ -26,6 +26,7 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 * clean dom structure
 * modern css styles
+* transition blueprint with bootstrap
 
 ## Proposal
 
@@ -35,19 +36,19 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 3. Refactor `geoserver.css` splitting out fonts, icons, colors into `geoserver-common.css`
 
-   The `geoserver.css` file would be left with cruft which we seek to replace such as `blueprint.css`.
+   The `geoserver.css` file would be left with cruft which we seek to replace such as use of `blueprint.css`.
 
 4. Introduce `bootstrap-utilities.css` for common constructs such as spacing (`padding`,`margin`,...).
    
    This is used to replace the hardcoded margins found in our html templates.
 
-5. Remove `geoserver.css` and `blueprint.css` when no longer in use by any html fragment.
+5. Remove `geoserver.css` when no longer in use by any html fragment.
 
-6. Introduce `bootstrap` now that there is no conflict with `geoserver.css` root styling.
+6. Transition from `blueprint.css` introduce `bootstrap.css` (now that there is no conflict with `geoserver.css` root styling).
 
 ### Backwards Compatibility
 
-Existing geoserver themes will be broken after this change.
+Existing geoserver themes will be broken after this change; however the result will be such an improvement that we will be forgiven.
 
 ## Feedback
 
