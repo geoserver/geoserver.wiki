@@ -26,7 +26,7 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 * clean dom structure
 * modern css styles
-* transition blueprint with bootstrap
+* remove hardcoded styles
 
 ## Proposal
 
