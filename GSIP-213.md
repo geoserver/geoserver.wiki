@@ -2,7 +2,7 @@
 
 ## Overview
 
-This proposal uses `div` elements for page layout along with clear classnames to identify page contents for css styling.
+This proposal cleans up DOM structure for page layout along with clear classnames for css styling (removing hardcoded styles).
 
 ### Proposed By
 
@@ -280,12 +280,18 @@ right: 1px;
 </html>
 ```
 
-This is supported by use of `geosever-ng.css` styling and `bootstrap-utilities.css`.
-
+Using `bootstrap-utilities.css`:
 ```css
 .mb-1 {
   margin-bottom: 0.25rem !important;
 }
 ```
 
-By using `bootstrap-utilities.css` in isolation we are getting set for transition from "blueprint" to "bootstrap".
+And `geoserver.css` changed to.
+
+```css
+legend {
+  width: 100%;
+  border-bottom: 1px solid #c6e09b;
+}
+```
