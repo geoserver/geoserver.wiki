@@ -22,7 +22,7 @@ This proposal is for GeoServer 2.22 series.
 
 ### Motivation
 
-Our html templates use `li` elements for page layouts along with the occasional hardcoded styles to try and make things look okay. This list of odd css glitches is long and varied and represents an opportunity for improvement.
+Our html templates use `li` elements for page layouts along with the occasional hardcoded styles to try and make things look okay. The list of css glitches is long and varied and represents an opportunity for improvement.
 
 * clean dom structure
 * modern css styles
@@ -30,21 +30,36 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 ## Proposal
 
-1. Review each `html` template and simplify, clean up, and clearly identify with classnames for styling.
+1. Review each `html` template and simplify, clean up, and clearly identify with classnames for css styling.
 
-2. Introduce `geoserver-ng.css` css that that targets these new pages
+2. Review existing css styles:
+   
+   * `geoserver.css`
+   * `blueprint.css`
+   
+   Refactor to target cleaned up pages:
+  
+   * `bootstrap-utilities.css` 
+   * `geoserver-theme.css` - isolate fonts, icons, colors
+   * `geoserver-ng.css` - support cleaned up pages
+   * `geoserver.css` - support community modules during transition
+   * `blueprint.css` - support community modules during transition
 
-3. Refactor `geoserver.css` splitting out fonts, icons, colors into `geoserver-common.css`
+3. The ``geoserver.css`` left with cruft which we seek to deprecate (such as use of ``blueprint.css``).
 
-   The `geoserver.css` file would be left with cruft which we seek to replace such as use of `blueprint.css`.
-
-4. Introduce `bootstrap-utilities.css` for common constructs such as spacing (`padding`,`margin`,...).
+4. The introduction of ``bootstrap-utilities.css`` for common constructs such as spacing (`padding`,`margin`,...).
    
    This is used to replace the hardcoded margins found in our html templates.
+   ```html
+   <fieldset style="margin-top: 1em;">
+   ```
 
-5. Remove `geoserver.css` when no longer in use by any html fragment.
+   Using ``bootstrap-utilities.css``:
+   ```html
+   <fieldset class="mb-1">
+   ```
 
-6. Transition from `blueprint.css` introduce `bootstrap.css` (now that there is no conflict with `geoserver.css` root styling).
+6. Remove ``geoserver.css`` root stylings, and introduce ``bootstrap.css``
 
 7. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
 
