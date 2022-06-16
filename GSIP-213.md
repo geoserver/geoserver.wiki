@@ -25,12 +25,12 @@ This proposal is for GeoServer 2.22 series.
 Our html templates use `li` elements for page layouts along with the occasional hardcoded styles to try and make things look okay. The list of css glitches is long and varied and represents an opportunity for improvement.
 
 * clean dom structure
-* modern css styles
+* modernize css styles
 * remove hardcoded styles
 
 ## Proposal
 
-1. Review each `html` template and simplify, clean up, and clearly identify with classnames for css styling.
+1. Review each `html` template and simplify, clean up, use classes for css styling.
 
 2. We have the following css styles:
    
@@ -55,11 +55,17 @@ Our html templates use `li` elements for page layouts along with the occasional 
    <fieldset class="mb-1">
    ```
 
-4. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
+4. Update unit tests that rely on dom structure as required.
+   
+   Optional: Safer to introduce proper ids for use by unit testing.
+
+5. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
 
 ### Backwards Compatibility
 
-Existing geoserver themes will be broken after this change; however the result will be such an improvement that we will be forgiven.
+Custom themes making use of deeply nested dom structure paths may need to be updated.
+
+Community modules with unit tests that rely on the existing dom structure may need to be updated.
 
 ## Feedback
 
