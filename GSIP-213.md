@@ -32,22 +32,18 @@ Our html templates use `li` elements for page layouts along with the occasional 
 
 1. Review each `html` template and simplify, clean up, and clearly identify with classnames for css styling.
 
-2. Review existing css styles:
+2. We have the following css styles:
    
-   * `geoserver.css`
-   * `blueprint.css`
-   
-   Refactor to target cleaned up pages:
+   * `blueprint.css` base colors and buttons and so on
+   * `geoserver.css` geoserver customizes blueprint above
   
-   * `bootstrap-utilities.css` 
-   * `geoserver-theme.css` - isolate fonts, icons, colors
-   * `geoserver-ng.css` - support cleaned up pages
-   * `geoserver.css` - support community modules during transition
-   * `blueprint.css` - support community modules during transition
+   Change to:
 
-3. The ``geoserver.css`` left with cruft which we seek to deprecate (such as use of ``blueprint.css``).
+   * `blueprint.css` - base colors and buttons and so on
+   * `geoserver.css` - modernize styling (same visual appearance)
+   * `bootstrap-utilities.css` - added (see below)
 
-4. The introduction of ``bootstrap-utilities.css`` for common constructs such as spacing (`padding`,`margin`,...).
+3. The introduction of ``bootstrap-utilities.css`` for common constructs such as spacing (`padding`,`margin`,...).
    
    This is used to replace the hardcoded margins found in our html templates.
    ```html
@@ -59,9 +55,7 @@ Our html templates use `li` elements for page layouts along with the occasional 
    <fieldset class="mb-1">
    ```
 
-6. Remove ``geoserver.css`` root stylings, and introduce ``bootstrap.css``
-
-7. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
+4. Add a QA check to ensure html files do not include `style=` to prevent regression after this improvement is made.
 
 ### Backwards Compatibility
 
