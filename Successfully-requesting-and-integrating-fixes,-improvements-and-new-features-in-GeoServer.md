@@ -6,13 +6,7 @@ When considering a new feature or an improvement to an existing functionality th
 * Making sure the request is accepted by the community in terms of the functionality it provides, its interaction with the existing functional bits, the eventual protocol/GUI developments, and internal development
 * Putting enough developer resources behind the idea to make it happen
 
-Bug fixing wise, normally only the second item applies, even thought sometimes what looks like a bug some some is an intended feature for others, so a bit of discussion never hurts.
-
-If the "Putting enough developer resources" bit is a surprise to you, especially regarding bug fixing, please remember that the [GPL license](https://www.gnu.org/licenses/gpl-2.0.en.html) states (verbatim copy here):
-
-``The entire risk as to the quality and performance of the program is with you. Should the program prove defective, you assume the cost of all necessary servicing, repair or correction``
-
-This should not stop you from [reporting bugs](https://osgeo-org.atlassian.net/projects/GEOS/summary) you've found to the project, that's actually a useful step, but it does not come with any guarantee regarding resolution and associated delivery time.
+Bug fixing-wise, normally only the second item applies, even though sometimes what looks like a bug some is an intended feature for others, so a bit of discussion never hurts.
 
 That said, let's have a look at the two necessary steps, discussion, and resourcing.
 
