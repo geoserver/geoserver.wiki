@@ -12,8 +12,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 212 - Promote metadata to extension](GSIP-212)
-* [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 
@@ -24,6 +22,11 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.22
+
+* [GSIP 212 - Promote metadata to extension](GSIP-212)
+* [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 
 GeoServer 2.21
 
