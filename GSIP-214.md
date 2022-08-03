@@ -84,9 +84,9 @@ Additional capabilities, there should not be any backwards compatibility concern
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
@@ -96,3 +96,4 @@ Project Steering Committee:
 ## Links
 
 * [GEOS-10610](https://osgeo-org.atlassian.net/browse/GEOS-10610)
+* [GEOS-6637](https://osgeo-org.atlassian.net/browse/GEOS-6637)
