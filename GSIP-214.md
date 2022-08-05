@@ -83,7 +83,7 @@ Additional capabilities, there should not be any backwards compatibility concern
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1
