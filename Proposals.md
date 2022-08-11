@@ -7,7 +7,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 214 - Selective reset of ResourcePool caches](GSIP-214)
 * [GSIP 213 - CSS Cleanup](GSIP-213)
-* [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 
 Active Proposals
 ================
@@ -15,6 +14,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
+* [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
