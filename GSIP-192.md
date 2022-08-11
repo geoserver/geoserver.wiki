@@ -86,3 +86,4 @@ Project Steering Committee:
 * [GeoServer PMC meeting - 2020-06-23](http://osgeo-org.1560.x6.nabble.com/GT-GS-PMS-meeting-2020-06-23-meeting-notes-td5440720.html)
 * [GeoServer PMC meeting - 2019-09-17](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-PMC-meeting-2019-09-17-td5416490.html)
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-for-official-GeoServer-Docker-image-td5440818.html)
+* https://osgeo-org.atlassian.net/browse/GEOS-10618
