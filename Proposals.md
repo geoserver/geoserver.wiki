@@ -5,13 +5,13 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 214 - Selective reset of ResourcePool caches](GSIP-214)
-* [GSIP 213 - CSS Cleanup](GSIP-213)
+* TBD
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
+* [GSIP 213 - CSS Cleanup](GSIP-213)
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
 
@@ -25,6 +25,7 @@ public release.
 
 GeoServer 2.22
 
+* [GSIP 214 - Selective reset of ResourcePool caches](GSIP-214)
 * [GSIP 212 - Promote metadata to extension](GSIP-212)
 * [GSIP 211 - Promote csw-iso to extension](GSIP-211)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
