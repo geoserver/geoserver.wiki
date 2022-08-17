@@ -52,7 +52,7 @@ favicon, logo
 * update logos on various listings for GeoServer (ohloh, freshmeat,
 etc.)
 
-The new proposed assets can be found at: [GeoServer Branding]
+The new proposed assets can be found at: [GeoServer Branding](GeoServer-Branding)
 
 Feedback
 --------
