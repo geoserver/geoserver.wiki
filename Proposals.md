@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* TBD
+* [GSIP-215 - Drop Java 8 Support](GSIP-215)
 
 Active Proposals
 ================
