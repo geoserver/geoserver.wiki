@@ -10,7 +10,7 @@ Jody Garnett (GeoCat)
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.23.0 (although could be ready in time for GeoServer 2.22.0 if voting is quick).
+This proposal is for GeoServer 2.23.0.
 
 ### State
 
@@ -26,11 +26,13 @@ While Java 8 LTS support remains available until 2026, many of the components we
 
 ## Proposal
 
-Remove Java 8 from build system, specially error prone 8 configuration.
+Remove Java 8 from build system, for example the error prone 8 configuration.
 
-Documentation can also be updated with installation and production considerations reference Java 8. This also allows the native JAI / native ImageIO sections to be removed as they use the Java 8 plug-in system which was removed in Java 9.  The developers guide can also be updated (rewritten to more generally talk about Java LTS release support).
+Update documentation with installation and production considerations reference to Java 8. This also allows the native JAI / native ImageIO sections to be removed as they use the Java 8 plug-in system which was removed in Java 9.  The developers guide can also be updated (rewritten to more generally talk about Java LTS release support).
 
-When setting up build jobs for new branch only Java 11 will be needed.
+The Java 11 specific build jobs for main can be removed.
+
+The server status page can remove the checks for native JAI and native ImageIO (as those will no longer be available).
 
 ### Backwards Compatibility
 
