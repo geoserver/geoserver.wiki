@@ -5,12 +5,13 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-215 - Drop Java 8 Support](GSIP-215)
+* TBD
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
+* [GSIP-215 - Drop Java 8 Support](GSIP-215)
 * [GSIP 213 - CSS Cleanup](GSIP-213)
 * [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP 202 - Welcome Page Layout](GSIP-202)
