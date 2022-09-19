@@ -34,6 +34,8 @@ The Java 11 specific build jobs for main can be removed.
 
 The server status page can remove the checks for native JAI and native ImageIO (as those will no longer be available).
 
+This will also allow Marlin instructions to be dropped (as this is included in recent Java).
+
 ### Backwards Compatibility
 
 This change has the effect of dropping backwards compatibility with Java 8.
@@ -45,14 +47,18 @@ This change has the effect of dropping backwards compatibility with Java 8.
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
-* Jody Garnett: +1 
+* Andrea Aime: +1 (2.23.0 only)
+* Ian Turton: +1 (2.22.0 or 2.23.0)
+* Jody Garnett: +1 (2.22.0 or 2.23.0)
 * Jukka Rahkonen:
-* Kevin Smith:
+* Kevin Smith: +1
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira: +1
+
+Community support:
+
+* Fernando Mino: +1
 
 ## Links
 
