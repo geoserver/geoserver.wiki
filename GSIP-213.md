@@ -10,12 +10,12 @@ Michel, Jody
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.22 series.
+This proposal initially proposed for GeoServer 2.22 series, being held back for 2.23 series.
 
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
