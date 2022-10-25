@@ -15,13 +15,22 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 
 # Volunteer Coordination
 
+## 2023
+
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
+------------|-----------------|------------------|---------------|------------------------|-------------
+2023-02-18  | 27.4            | 2.21.4           | 1.21.4        |                        | stable release
+2023-01-18  | 28.1            | 2.22.1           | 1.22.1        |                        | stable release
+
 ## 2022
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
-2022-09-18  | 28.0            | 2.22.0           | 1.22.0        |                        | initial release
-2022-09-01  | 28-RC           | 2.22-RC          | 1.22-RC       |                        | release candidate
-2022-08-18  | 26.6            | 2.20.6           | 1.20.4        |                        | maintenance release
+2022-12-18  | 27.3            | 2.21.3           | 1.21.3        |                        | maintenance release
+2022-11-18  | 28.0            | 2.22.0           | 1.22.0        |                        | initial release
+2022-10-24  | 27.2            | 2.21.2           | 1.21.2        | Jody                   | stable release
+2022-10-21  | 28-RC           | 2.22-RC          | 1.22-RC       | Jody                   | release candidate
+2022-09-21  | 26.6            | 2.20.6           | 1.20.4        | Andrea                 | maintenance release
 2022-07-18  | 27.1            | 2.21.1           | 1.21.1        | Jody                   | stable release
 2022-06-27  | 26.5            | 2.20.5           | 1.20.3        | Alessandro, Andrea     | maintenance release
 2022-05-18  | 27.0            | 2.21.0           | 1.21.0        | Ian                    | stable release
