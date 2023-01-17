@@ -19,7 +19,10 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
-2023-02-18  | 27.4            | 2.21.4           | 1.21.4        |                        | stable release
+2023-04-18  | 28.2            | 2.22.2           | 1.22.2        |                        | maintenance release
+2023-03-18  | 29.0            | 2.23.0           | 1.23.0        |                        | stable release
+2023-03-03  | 29-RC           | 2.23-RC          | 1.23-RC       |                        | release candidate
+2023-02-18  | 27.4            | 2.21.4           | 1.21.4        |                        | maintenance release
 2023-01-18  | 28.1            | 2.22.1           | 1.22.1        | Ian (Andrea for GWC)   | stable release
 
 ## 2022
