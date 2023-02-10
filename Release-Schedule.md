@@ -7,10 +7,10 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 2.23.x    | 1.23.x      | 29.x     | 2023-03 | 2023-09 | 2024-04   | 11    | 8.5, 9
 2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09   | 8,11  | 8.5, 9
 2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10 | 2023-04   | 8,11  | 8.5, 9
-2.20.x    | 1.20.x      | 26.x     | 2021-09 | 2022-04 | 2022-09   | 8,11  | 8.5, 9
+2.20.x    | 1.20.x      | 26.x     | 2021-09 | 2022-04 | 2022-09\* | 8,11  | 8.5, 9
 2.19.x    | 1.19.x      | 25.x     | 2021-03 | 2021-10 | 2022-04\* | 8,11  | 8.5, 9
-2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04   | 8,11  | 8.5, 9
-2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02   | 8,11  | 8.5, 9
+2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04\* | 8,11  | 8.5, 9
+2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02\* | 8,11  | 8.5, 9
 
 \* Branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release (there is a build server and a release guide to help you).
 
@@ -20,11 +20,12 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
-2023-04-18  | 28.2            | 2.22.2           | 1.22.2        |                        | maintenance release
-2023-03-18  | 29.0            | 2.23.0           | 1.23.0        |                        | stable release
+2023-04-18  | 28.3            | 2.22.3           | 1.22.2        |                        | maintenance release
+2023-03-18  | 29.0            | 2.23.0           | 1.23.0        | Jody                   | stable release
 2023-03-03  | 29-RC           | 2.23-RC          | 1.23-RC       |                        | release candidate
-2023-02-18  | 27.4            | 2.21.4           | 1.21.4        |                        | maintenance release
-2023-01-18  | 28.1            | 2.22.1           | 1.22.1        | Ian (Andrea for GWC)   | stable release
+2023-02-18  | 28.2            | 2.22.2           | 1.22.1        | Jody                   | stable release
+2023-02-18  | 27.4            | 2.21.4           | 1.21.4        | Jody                   | maintenance release
+2023-01-18  | 28.1            | 2.22.1           | --            | Ian (Andrea for GWC)   | stable release
 
 ## 2022
 
