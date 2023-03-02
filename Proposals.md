@@ -11,9 +11,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP-215 - Drop Java 8 Support](GSIP-215)
-* [GSIP 213 - CSS Cleanup](GSIP-213)
-* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
+* No proposal in progress at this time
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -22,6 +20,12 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.23
+
+* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
+* [GSIP-215 - Drop Java 8 Support](GSIP-215)
+* [GSIP 213 - CSS Cleanup](GSIP-213)
 
 GeoServer 2.22
 
