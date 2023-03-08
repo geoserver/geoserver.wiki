@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* TBD
+* [GSIP 216 - GeoFence 4.0.x](GSIP-216)
 
 Active Proposals
 ================
