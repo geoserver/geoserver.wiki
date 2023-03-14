@@ -331,9 +331,9 @@ There are backward compatibility concerns in terms of:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: -1
 * Ian Turton: +1
-* Jody Garnett:
+* Jody Garnett: -0
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
