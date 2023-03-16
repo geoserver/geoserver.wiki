@@ -21,10 +21,10 @@ GeoServer: TBD
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
-* [ ] Rejected
+* [x] Rejected
 * [ ] Deferred
 
 ### TL;DR: try it out
@@ -331,7 +331,7 @@ There are backward compatibility concerns in terms of:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime: -1
+* Andrea Aime: -1 See [email discussion](https://sourceforge.net/p/geoserver/mailman/message/37789497/)
 * Ian Turton: +1
 * Jody Garnett: -0
 * Jukka Rahkonen:
