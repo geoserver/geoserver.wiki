@@ -5,8 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 216 - GeoFence 4.0.x](GSIP-216)
-
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
@@ -302,5 +300,6 @@ during the submission process.
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 191 - New extension point in WMS rendering to enrich style symbolizers](GSIP-191)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
+* [GSIP 216 - GeoFence 4.0.x](GSIP-216)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
