@@ -1,4 +1,4 @@
-# GSIP 216 - Sibling repository for GeoServer ACL project
+# GSIP 217 - Sibling repository for GeoServer ACL project
 
 ## Overview
 
