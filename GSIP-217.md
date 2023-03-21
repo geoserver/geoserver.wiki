@@ -37,7 +37,7 @@ Hence the project is called GeoServer ACL (as in Access Control List).
 * To create a new GitHub repository under the GeoSever GitHub organization, called `geoserver-acl`, with Gabriel Roldan as one of the administrators among the GeoServer PSC members themselves.
 * To create a GeoServer Community Module for a plugin that integrates GeoServer with the GeoServer ACL service.
 * For the PSC to assist in allowing the `geoserver/geoserver-acl` project to publish maven artifacts to Nexus, so that its libraries can be used by the GeoServer plugin.
-* To transfer ownership of the new GeoServer ACL project to OsGeo, via a [Sofrware Grand and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/), as it was previously done for the GeoServer Cloud project as of [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201).
+* To transfer ownership of the new GeoServer ACL project to OsGeo, via a [Software Grant and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/), as it was previously done for the GeoServer Cloud project as of [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201).
 
 ### Backwards Compatibility
 
