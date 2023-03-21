@@ -5,6 +5,8 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 217 - Sibling repository for GeoServer ACL project](GSIP-217)
+
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
