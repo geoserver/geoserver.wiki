@@ -62,6 +62,22 @@ Hence the project is called GeoServer ACL (as in Access Control List).
 * For the PSC to assist in allowing the `geoserver/geoserver-acl` project to publish maven artifacts to Nexus, so that its libraries can be used by the GeoServer plugin.
 * To transfer ownership of the new GeoServer ACL project to OsGeo, via a [Software Grant and Corporate Contributor License Agreement](https://www.osgeo.org/resources/corporate-contributor-license/), as it was previously done for the GeoServer Cloud project as of [GSIP 201 - Cloud Native GeoServer Project Donation](GSIP-201).
 
+### Product version tracking and matching
+
+GeoServer ACL will have its own release cycle, using [Semantic Versioning](https://semver.org/), with major versions tracking the REST API version, minor versions for improvements, and patch versions for bug fixes.
+
+The major part of the GeoServer plugin will be in GeoServer's ACL codebase, which will allow to run end to end integration tests for any change, and against several GeoServer versions, so that, for example, we can be sure the plugin's version 1.0 is compatible with GeoServer's main branch, the development and stable versions.
+
+The GeoServer community module for the plugin, will only need to be an empty jar, or a very minimal one with some configuration related classes, and will depend on a specific version of GeoServer ACL's plugin.
+
+For example, the dependencies would be:
+
+`gs-acl-plugin:2.24-SNAPSHOT` -> `gs-acl-geoserver-integration:1.1.0`
+
+`gs-acl-plugin:2.23.0` -> `gs-acl-geoserver-integration:1.0.0`
+
+`gs-acl-plugin:2.22.2` -> `gs-acl-geoserver-integration:1.0.0`
+
 ### Backwards Compatibility
 
 Backwards Compatibility is not a concern since this is a new project and a new community module
