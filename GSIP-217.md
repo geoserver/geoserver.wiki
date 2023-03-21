@@ -2,6 +2,29 @@
 
 ## Overview
 
+Camptocamp is offering a new member for the GeoServer echosystem: `GeoServer ACL`.
+
+`GeoServer ACL` is an advanced authorization system for [GeoServer](https://geoserver.org/),
+Open Source, and born as a [fork](https://en.wikipedia.org/wiki/Fork_%28software_development%29)
+of [GeoFence](https://github.com/geoserver/geofence), with a narrower scope, and a somewhat
+different deployment target, technology and architectural approach.
+
+Whilst GeoFence was born as a standalone service, it grew into an embedded engine.
+
+GeoSever ACL consists of an independent application service that manages access rules,
+and a GeoServer plugin that requests authorization limits on a per-request basis.
+
+Its primary focus is to serve tenths of GeoServer instances (both vanilla and GeoServer Cloud
+pods), with the least possible memory and runtime overhead on the client side, and hence
+it implements the Authorization process (`RuleReaderService`'s responsibility in GeoFence)
+at the server side.
+
+All communications between the client plugin and the server is performed through GeoServer ACL's
+REST API, which follows an API-first approach, by defining the API through an OpenAPI 3 specification
+document.
+
+GeoServer ACL is not an authentication provider. It's an authorization manager that will use the authenticated user credentials, whether they come from Basic HTTP, OAuth2/OpenID Connect, or whatever authentication mechanism GeoServer is using, to resolve the access rules that apply to each particular request.
+
 ### Proposed By
 
 Gabriel Roldan (Camptocamp)
