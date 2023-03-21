@@ -62,3 +62,4 @@ Project Steering Committee:
 ## Links
 
 * [GSIP-216](GSIP-216)
+* [Current location for geoserver-acl](https://github.com/groldan/geoserver-acl)
