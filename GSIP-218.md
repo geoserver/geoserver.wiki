@@ -47,7 +47,7 @@ Some example scenarios that have drawn attention to this new SPI interface
 
 ## Proposal
 
-## Low level GeoTools changes
+## Low-level GeoTools changes
 
 The proposal works around a new SPI interface, ``URLChecker``, that can be used to check the validity of a path/URI/URL (hence the usage of a String):
 
@@ -80,6 +80,19 @@ The actual call to it will follow different patterns based on the current contex
 
 * If the call site happens to use a GeoTools ``HttpClient``, a ``SecureHTTPClient`` will be used for it, which checks the URLs for every HTTP method call
 * If the call site uses ``URL`` directly, or passes a ``String`` to an underlying library that actually performs the call, ``URLCheckers`` will be invoked directly before opening the source location.
+
+## GeoServer configuration
+
+GeoServer will ship with one implementation of a ``URLChecker`` using a list of regular expressions, each one matching a group of hosts/URLs that GeoServer is allowed to connect to.
+
+The configuration is going to be a new top level page in the Security section, here is a mockup:
+
+![image](https://user-images.githubusercontent.com/11514936/72624273-7b864300-3968-11ea-9be1-90ebc9b4f5b6.png)
+
+Storage will be in a new ``$GEOSERVER_DATA_DIR/security/validLocations.xml``, DAO will be using the usual suspects (Resource, XStream).
+
+
+
 
 ### Backwards Compatibility
 
