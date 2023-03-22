@@ -60,13 +60,16 @@ public interface URLChecker {
     /** @return Boolean flag indicating if this URLChecker should be used */
     boolean isEnabled();
 
-    /**
-     * Provide implementation to evaluate location/URL/URI passed in string form
-     *
-     * @param location the subject of evaluation
-     * @return true if the location is accepted, false otherwise
-     */
-    boolean evaluate(String location);
+     /**
+      * Used to confirm location is allowed for use. 
+      *
+      * URLChecker is used to confirm if a location is allowed for use, returning {@true} when they recognize a location as permitted.
+      * Several URLChecker instances are expected to be available, the location will be allowed if at least one URLChecker can confirm it is permitted for use.
+      * 
+      * @param location Location expressed as URL, URI or path.
+      * @return {@code true} indicates the URLChecker can confirm the location is allowed for use, {@code false} indicates the URLChecker is unable to confirm.
+      */
+    boolean confirm(String location);
 }
 ```
 
