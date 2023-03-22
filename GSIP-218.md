@@ -47,7 +47,7 @@ Some example scenarios that have drawn attention to this new SPI interface
 
 ## Proposal
 
-## Low-level GeoTools changes
+### Low-level GeoTools changes
 
 The proposal works around a new SPI interface, ``URLChecker``, that can be used to check the validity of a path/URI/URL (hence the usage of a String):
 
@@ -81,7 +81,7 @@ The actual call to it will follow different patterns based on the current contex
 * If the call site happens to use a GeoTools ``HttpClient``, a ``SecureHTTPClient`` will be used for it, which checks the URLs for every HTTP method call
 * If the call site uses ``URL`` directly, or passes a ``String`` to an underlying library that actually performs the call, ``URLCheckers`` will be invoked directly before opening the source location.
 
-## GeoServer configuration
+### GeoServer configuration
 
 GeoServer will ship with one implementation of a ``URLChecker`` using a list of regular expressions, each one matching a group of hosts/URLs that GeoServer is allowed to connect to.
 
@@ -91,10 +91,21 @@ The configuration is going to be a new top level page in the Security section, h
 
 Storage will be in a new ``$GEOSERVER_DATA_DIR/security/validLocations.xml``, DAO will be using the usual suspects (Resource, XStream).
 
+### Initial implementation
 
+The initial implementation will cover a few prominent functionalities that is receiving user-provided remote locations:
 
+* WMS remote SLD, where a GET request is executed against a user-provided URL.
+* WMS feature portrayal, where WMS can connect to a remote WFS server, whose location is provided as part of the GetMap request.
+* WPS remote inputs, which allow for both remote POST and GET requests to be executed.
+
+Remote icon access, service cascading and XML parsing may not be covered by the initial implementation, but may come later as development resources are found, but will be based on the same framework.
 
 ### Backwards Compatibility
+
+The URL-checking functionality is going to be enabled by default on the main branch, which might cause installations using dynamic SLD or remote WPS sources to initially stop working, until the desired target hosts are included in the white list. Logs will clearly indicate actions to be taken in order to enable the logs, while error messages will be less releaving (as they will be read by all users, not just admins). For backports to stable/main, the system might be be disabled by default.
+
+Another possibility is to disable by default, but have a visible warning for admins, similar to the existing ones about root user, default admin password, and weak encryption.
 
 ## Feedback
 
