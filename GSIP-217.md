@@ -89,7 +89,7 @@ Backwards Compatibility is not a concern since this is a new project and a new c
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
