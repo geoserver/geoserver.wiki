@@ -88,7 +88,7 @@ Backwards Compatibility is not a concern since this is a new project and a new c
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +0
 * Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1
@@ -96,7 +96,7 @@ Project Steering Committee:
 * Kevin Smith:
 * Simone Giannecchini:
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
 
