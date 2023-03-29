@@ -112,6 +112,8 @@ Another possibility is to disable by default, but have a visible warning for adm
 
 ## Feedback
 
+RegEx makes an important feature "expert only", please consider making "prefix" the default approach with a prompt default of "http://localhost:8080/geoserver/ows?" to communicate intended use clearly. RegEx can still be available as a "expert" option.
+
 ## Voting
 
 Project Steering Committee:
