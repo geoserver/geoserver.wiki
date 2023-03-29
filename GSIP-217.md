@@ -35,8 +35,8 @@ This proposal is for GeoServer 2.24.x, with backport of the plugin community mod
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -95,7 +95,7 @@ Project Steering Committee:
 * Jukka Rahkonen: +1
 * Kevin Smith: +0
 * Simone Giannecchini: +0
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira: +1
 
 ## Links
