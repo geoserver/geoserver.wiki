@@ -5,14 +5,13 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 217 - GeoServer ACL project](GSIP-217)
 * [GSIP 218 - Control remote HTTP requests sent by GeoTools \ GeoServer](GSIP-218)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* TBD
+* [GSIP 217 - GeoServer ACL project](GSIP-217)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
