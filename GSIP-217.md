@@ -102,3 +102,4 @@ Project Steering Committee:
 
 * [GSIP-216](GSIP-216)
 * [Current location for geoserver-acl](https://github.com/groldan/geoserver-acl)
+* [GEOS-10913](https://osgeo-org.atlassian.net/browse/GEOS-10913)
