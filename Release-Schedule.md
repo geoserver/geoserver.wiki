@@ -4,6 +4,7 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tomcat       
 ----------|-------------|----------|---------|---------|-----------|-------|-------
+2.24.x    | 1.23.x      | 30.x     | 2023-09 | 2024-04 | 2024-08   | 11    | 8.5, 9
 2.23.x    | 1.23.x      | 29.x     | 2023-03 | 2023-09 | 2024-04   | 11    | 8.5, 9
 2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09   | 8,11  | 8.5, 9
 2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10 | 2023-04   | 8,11  | 8.5, 9
@@ -21,7 +22,7 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
 2023-04-18  | 28.3            | 2.22.3           | 1.22.2        |                        | maintenance release
-2023-03-18  | 29.0            | 2.23.0           | 1.23.0        | Jody                   | stable release
+2023-03-31  | 29.0            | 2.23.0           | 1.23.0        | Jody                   | stable release
 2023-03-03  | 29-RC           | 2.23-RC          | 1.23-RC       | Gabe, (Andrea for GWC) | release candidate
 2023-02-18  | 28.2            | 2.22.2           | 1.22.1        | Jody                   | stable release
 2023-02-18  | 27.4            | 2.21.4           | 1.21.4        | Jody                   | maintenance release
