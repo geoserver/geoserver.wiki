@@ -118,15 +118,15 @@ RegEx makes an important feature "expert only", please consider making "prefix" 
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +0
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
 
