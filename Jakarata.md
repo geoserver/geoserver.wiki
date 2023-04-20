@@ -1,11 +1,11 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
-1. Spring 5 to Spring 6
-2. Spring Security
-3. Wicket 7 to Wicket 10
-4. Java 11 to Java 17
-5. Java Advanced Imaging to ImageN
-4. JavaEE to JakartaEE
+1. Spring 6
+2. Spring Security 6
+3. Wicket 10
+4. Java 17
+5. ImageN 1.0 (replacing JAI)
+4. JakartaEE
 5. Tomcat 10.1.x
 6. Jetty 12.x
 
@@ -75,6 +75,14 @@ Used for tests, will require version 3, yet to be released.
 # charts replacement
 
 The charts module is based on Eastwood which is no longer supported (and thus not going to make the transition to JakartaEE).
+
+# ImageN
+
+ImageN is a migration of Java Advanced Imaging to vendor neutral governance at the Eclipse Foundation. It has not reached version 1.x and would need to be completed as part of this activity.
+
+Reference:
+
+* https://eclipse.github.io/imagen/
 
 # Application Servers
 
