@@ -1,10 +1,13 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
-* Spring 5 to Spring 6
-* Java 11 to Java 17
-* JavaEE to JakartaEE
-* Wicket 7 to Wicket 10
-* Java Advanced Imaging to ImageN
+1. Spring 5 to Spring 6
+2. Spring Security
+3. Wicket 7 to Wicket 10
+4. Java 11 to Java 17
+5. Java Advanced Imaging to ImageN
+4. JavaEE to JakartaEE
+5. Tomcat 10.1
+6. 
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -75,13 +78,16 @@ The charts module is based on Eastwood which is no longer supported (and thus no
 
 GeoServer supports and recommends Tomcat as a good choice for production use; providing examples in our documentation of how this application server can be configured to deploy GeoServer.
 
-* Tomcat 8.5: GeoServer 2.23 and earlier
-* Tomcat 9.0: GeoServer 2.23 and earlier
-* Tomcat 10: Uses Jakarta, attempting to support JavaEE applications by rewriting classes on-the-fly (has limitations for reflection).
+* Tomcat 8.5: (Servlet 3.1 / Java EE / March 2024 EOL) GeoServer 2.23 and earlier 
+* Tomcat 9.0: (Servlet 4 / Java EE 8 platform) GeoServer 2.23 and earlier
+* Tomcat 10: (Servlet 5 / JakartaEE 9)
+* Tomcat 10.1: (Servlet 6 / JakartaEE 10) 
 
 Reference:
+
 * https://github.com/apache/tomcat-jakartaee-migration
 * https://stackoverflow.com/questions/75475861/will-geoserver-run-over-tomcat-10-x
+* https://tomcat.apache.org/whichversion.html
 
 ## Jetty
 
