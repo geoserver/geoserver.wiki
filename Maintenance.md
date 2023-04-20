@@ -3,7 +3,7 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 Maintenance:
 
 * [[Upgrade H2 1.x to 2.x]]
-* [[Jakarata transition]]
+* [[Jakarata]]
 
 Quality assurance:
 
