@@ -6,8 +6,8 @@ Jakarta EE is the latest version of the "enterprise edition" API defining what i
 4. Java 11 to Java 17
 5. Java Advanced Imaging to ImageN
 4. JavaEE to JakartaEE
-5. Tomcat 10.1
-6. 
+5. Tomcat 10.1.x
+6. Jetty 12.x
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -27,22 +27,26 @@ Minimum version:
 
 The enterprise edition interfaces are responsible for concepts such as Servlet and Web Archive (WAR):
 
-* 
+* Servlet 6
+
+Our choice of EE is driven by spring-framework support below.
 
 # Spring Framework
 
 The spring framework is used for the internal wiring of GeoServer, bridging from Enterprise Edition concepts like Servlet to services provided by GeoServer.
 
-* Spring 5 requires Java 8 and uses J2EE
-* Spring 5 requires Java 17 and uses JakartaEE
+## spring-core
+
+* spring-core 5 (Java 8 / J2EE) GeoServer 2.23 and earlier
+* spring-core 6 (Java 17 / JakartaEE 10 / Servlet 6)
 
 Reference:
 
 * https://spring.io/blog/2022/11/16/spring-framework-6-0-goes-ga
 
-## spring-core
-
 ## spring-security
+
+Spring-security library is driven by choice of spring-core above.
 
 ## spring-security-oauth replacement
 
@@ -93,11 +97,17 @@ Reference:
 
 Jetty is another great application server with GeoServer uses for our binary download.
 
+* Jetty 5: GeoServer 2.23 and earlier
+* Jetty 12.0.x: (Servlet 6 / JakartaEE 10 / Java 17+)
+
+Reference:
+
+* https://www.eclipse.org/jetty/
+
 ## Glassfish
 
 Glassfish is the reference implementation of J2EE / JavaEE / JakarataEE. 
 
-* Glassfish 4: J2EE7/JDK7
-* Glassfish 5: J2EE8/JDK8
+* Glassfish 5: J2EE8/JDK8: Up until GeoServer 2.22.x
 * Glassfish 6: Jakarta 9.1 / JDK11
 
