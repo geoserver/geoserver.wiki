@@ -1,8 +1,97 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
+* Spring 5 to Spring 6
+* Java 11 to Java 17
+* JavaEE to JakartaEE
+* Wicket 7 to Wicket 10
+* Java Advanced Imaging to ImageN
+
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
 Reference:
 
 * https://jakarta.ee
 * https://www.baeldung.com/java-enterprise-evolution
+
+# Java Runtime Environment
+
+Minimum version:
+
+* Java 8: GeoServer 2.22
+* Java 11: GeoServer 2.23
+
+# Enterprise Edition
+
+The enterprise edition interfaces are responsible for concepts such as Servlet and Web Archive (WAR):
+
+* 
+
+# Spring Framework
+
+The spring framework is used for the internal wiring of GeoServer, bridging from Enterprise Edition concepts like Servlet to services provided by GeoServer.
+
+* Spring 5 requires Java 8 and uses J2EE
+* Spring 5 requires Java 17 and uses JakartaEE
+
+Reference:
+
+* https://spring.io/blog/2022/11/16/spring-framework-6-0-goes-ga
+
+## spring-core
+
+## spring-security
+
+## spring-security-oauth replacement
+
+This plugin is no longer provided, with the functionality being folded into spring-security above. However the replacement is not drop-in compatible and is far more locked down with final classes.
+
+The GeoServer Oauth modules will need to be rewritten to target the new API.
+
+## spring-security-keycloak replacement
+
+Spring security keycloak plugin is no longer provided, with OAuth being recommended replacement between GeoServer and Keycloak.
+
+The associated GeoServer module will need to be removed, and integration testing with keycloak covered as part of the replacement of spring-security-oauth above.
+
+# Wicket 10
+
+Reference: https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+10.0
+
+# commons-file upload
+
+Reference: https://issues.apache.org/jira/projects/FILEUPLOAD/issues/FILEUPLOAD-349
+
+# wiremock version 3 update
+
+Used for tests, will require version 3, yet to be released.
+
+# charts replacement
+
+The charts module is based on Eastwood which is no longer supported (and thus not going to make the transition to JakartaEE).
+
+# Application Servers
+
+## Tomcat
+
+GeoServer supports and recommends Tomcat as a good choice for production use; providing examples in our documentation of how this application server can be configured to deploy GeoServer.
+
+* Tomcat 8.5: GeoServer 2.23 and earlier
+* Tomcat 9.0: GeoServer 2.23 and earlier
+* Tomcat 10: Uses Jakarta, attempting to support JavaEE applications by rewriting classes on-the-fly (has limitations for reflection).
+
+Reference:
+* https://github.com/apache/tomcat-jakartaee-migration
+* https://stackoverflow.com/questions/75475861/will-geoserver-run-over-tomcat-10-x
+
+## Jetty
+
+Jetty is another great application server with GeoServer uses for our binary download.
+
+## Glassfish
+
+Glassfish is the reference implementation of J2EE / JavaEE / JakarataEE. 
+
+* Glassfish 4: J2EE7/JDK7
+* Glassfish 5: J2EE8/JDK8
+* Glassfish 6: Jakarta 9.1 / JDK11
+
