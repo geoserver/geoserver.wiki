@@ -1,6 +1,6 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
-Here are the updates required:
+Here are the major updates required:
 
 1. Spring 6
 2. Spring Security 6
@@ -20,10 +20,11 @@ Reference:
 
 # Java Runtime Environment
 
-Minimum version:
+Java 8 has been used up until GeoServer 2.23. Java 11 is used for GeoServer 2.23 onward.
 
-* Java 8: GeoServer 2.22
-* Java 11: GeoServer 2.23
+To complete this activity we need to update to Java 17 minimum.
+
+Updating Java has generally been okay, however increased module restrictions will mean that we can no longer use the Java Advanced Imaging jars as provided (which make use of javax namespace as former Java plugins).
 
 # Enterprise Edition
 
@@ -81,6 +82,8 @@ The charts module is based on Eastwood which is no longer supported (and thus no
 # ImageN
 
 ImageN is a migration of Java Advanced Imaging to vendor neutral governance at the Eclipse Foundation. It has not reached version 1.x and would need to be completed as part of this activity.
+
+This is required for Java 17 compatibility (as Java Advanced Imaging can no longer be used).
 
 Reference:
 
