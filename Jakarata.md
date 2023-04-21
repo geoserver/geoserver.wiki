@@ -1,13 +1,15 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
+Here are the updates required:
+
 1. Spring 6
 2. Spring Security 6
 3. Wicket 10
 4. Java 17
 5. ImageN 1.0 (replacing JAI)
-4. JakartaEE
-5. Tomcat 10.1.x
-6. Jetty 12.x
+4. JakartaEE 10
+5. Tomcat 10.1
+6. Jetty 12
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
