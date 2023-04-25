@@ -123,9 +123,9 @@ Project Steering Committee:
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen:
-* Kevin Smith:
+* Kevin Smith: +0
 * Simone Giannecchini: +0
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira: +1
 
 ## Links
