@@ -40,11 +40,9 @@ This proposal does not aim to find and remove all of those assumptions, but only
 Any other functionality won't be covered by this proposal and will be left to further funding rounds or volunteer activity.
 
 Adding extra authorities should be as simple as dropping a file with WKT definitions of the new CRSs in the data directory.
-The simplest thing would be to drop a new file in ``$GEOSERVER_DATA_DIR/user_projections/``, e.g., ``iau.properties``, with the full
-definition list. 
-
-** We might want to discuss having some other naming structure in order to avoid conflicts, like ``$GEOSERVER_DATA_DIR/user_projections/authorities/<authority>.properties`` or ``$GEOSERVER_DATA_DIR/user_projections/auth_<authority>.properties`` **
-
+Possible approaches:
+* Plugin that ones downloads and drops in the classpath (e.g. similar to ``gt-epsg-extension``). It's a clear and well-known pattern, downside, puts developers in charge of maintenance.
+* Drop a new file in ``$GEOSERVER_DATA_DIR/user_projections/<authority>.properties``, ``$GEOSERVER_DATA_DIR/user_projections/authorities/<authority>.properties` or ``$GEOSERVER_DATA_DIR/user_projections/auth_<authority>.properties``. Provides more flexibility in adding more authorities, need to find a good place to store the files (could be a direct reference to a GeoTools module source code though).
 
 ### Backwards Compatibility
 
