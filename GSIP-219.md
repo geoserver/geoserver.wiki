@@ -35,7 +35,7 @@ This proposal does not aim to find and remove all of those assumptions, but only
 * WFS GetFeature with GML, GeoJSON, and Shapefile formats.
 * WPS for GML/GeoJSON/Shapefile remote inputs and GML/GeoJSON/Shapefile outputs.
 * WCS (input and output)
-* PostGIS data expressed in other authorities.
+* PostGIS and GeoPackage data expressed in other authorities.
 
 Any other functionality won't be covered by this proposal and will be left to further funding rounds or volunteer activity.
 
