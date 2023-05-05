@@ -12,7 +12,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 218 - Control remote HTTP requests sent by GeoTools \ GeoServer](GSIP-218)
+* TBD
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -25,6 +25,7 @@ public release.
 GeoServer 2.24
 
 * [GSIP 217 - GeoServer ACL project](GSIP-217)
+* [GSIP 218 - Control remote HTTP requests sent by GeoTools \ GeoServer](GSIP-218)
 
 GeoServer 2.23
 
