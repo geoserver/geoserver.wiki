@@ -15,8 +15,8 @@ Proposed for 2.21.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
