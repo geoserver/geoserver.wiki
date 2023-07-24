@@ -24,8 +24,8 @@ This proposal is for GeoServer 2.24, to be backported on 2.23 and 2.22.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
