@@ -8,7 +8,7 @@ Sponsorship and associated recognition is an opportunity for the team to thank t
 
 2023 sponsors:
 
-* [http://northrivergeographic.com](northrivergeographic.com)
+* [northrivergeographic.com](https://northrivergeographic.com)
 
 2022 sponsors:
 
