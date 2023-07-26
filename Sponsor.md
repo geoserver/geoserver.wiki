@@ -6,6 +6,10 @@ As with any open source activity the hands-on "in-kind" participation shown duri
 
 Sponsorship and associated recognition is an opportunity for the team to thank those who can contribute financially.
 
+2023 sponsors:
+
+* [http://northrivergeographic.com](northrivergeographic.com)
+
 2022 sponsors:
 
 * [opengeogroep.nl](https://opengeogroep.nl/)
