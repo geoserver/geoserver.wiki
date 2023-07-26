@@ -1,3 +1,9 @@
-This information has moved to the GeoServer Website: https://geoserver.org/sponsor/
+Information on sponsoring has moved to the GeoServer Website: https://geoserver.org/sponsor/
 
-Thank you for your support
+Specific activities seeking funding are:
+
+* Responding to Security Vulnerabilities as they are reported
+* OGCAPI Community Module 
+* Cite Certification for OGC Open Web Services
+
+Thank you for your support.
