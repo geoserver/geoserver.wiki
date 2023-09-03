@@ -4,6 +4,7 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tomcat       
 ----------|-------------|----------|---------|---------|-----------|-------|-------
+2.25.x    | 1.24.x      | 31.x     | 2024-04 | 2024-09 | 2025-04   | 11    | 8.5, 9
 2.24.x    | 1.23.x      | 30.x     | 2023-09 | 2024-04 | 2024-08   | 11    | 8.5, 9
 2.23.x    | 1.23.x      | 29.x     | 2023-03 | 2023-09 | 2024-04   | 11    | 8.5, 9
 2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09   | 8,11  | 8.5, 9
@@ -13,7 +14,11 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java  | Tom
 2.18.x    | 1.18.x      | 24.x     | 2020-09 | 2021-04 | 2022-04\* | 8,11  | 8.5, 9
 2.17.x    | 1.17.x      | 23.x     | 2020-04 | 2020-12 | 2021-02\* | 8,11  | 8.5, 9
 
-\* Branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release (there is a build server and a release guide to help you).
+Branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release (there is a build server and a release guide to help you).
+
+OpenJDK Java 11 reaches end-of-life October 2024 for [Temurin](https://adoptium.net/support/) and [RedHat](https://access.redhat.com/articles/1299013) distributions subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a longer the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
+
+As a server project GeoServer plans to support Java LTS branches, subject to the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org).
 
 # Volunteer Coordination
 
