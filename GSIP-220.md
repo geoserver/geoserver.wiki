@@ -117,6 +117,10 @@ When a national agency or similar has already reported a vulnerability publicly:
    
    This is the opposite of controlling the message.
 
+4. Claim the ticket with a Jira issue, linking to the revised GitHub record, or national record as appropriate.
+
+   <img width="1037" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/c97f792d-ea77-4e6f-a6c6-abfd58f1b8bf">
+
 ### Backwards Compatibility
 
 This reflects our existing security policy, especially with respect to the expectation for community participation.
