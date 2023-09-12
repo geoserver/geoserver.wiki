@@ -57,8 +57,6 @@ This proposal is a response:
 #### Private vulnerability reporting
 
 1. When creating a draft "private vulnerability reporting" the reporter is invited to participate, and given credit for the report.
-   
-   <img width="892" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/0b9b5a4e-0ddc-4a9e-afc4-27a396861023">
 
 2. Request a CVE from GitHub. This requires an external review as they check that the details are complete.
      
