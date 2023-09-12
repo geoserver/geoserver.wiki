@@ -24,7 +24,9 @@ This is a policy change, not associated with a release.
 
 We have experimented with adding GitHub "Private vulnerability reporting" to our [SECURITY.md](https://github.com/geoserver/geoserver/blob/main/SECURITY.md) policy. This experiment has provided the team with tools to manage our own CVE numbers.
 
-We have recently come into conflict with security researchers and national cyber security departments with policies designed to *hold unresponsive vendors to account*. 
+However there are reports we do not control: https://github.com/advisories?query=geoserver 
+
+We have recently come into conflict with security researchers and national cyber security departments with policies designed to *hold unresponsive vendors to account*.
 
 This proposal is a response:
 
@@ -33,7 +35,9 @@ This proposal is a response:
 
 ## Proposal
 
-1. Create private security vulnerabilities for out outstanding list of known issues
+1. Create "private security vulnerabilities" for our outstanding list of known issues:
+   
+   * "GHSA-cqpc-x2c6-2gmf" created to for geoserver-security#9
 
 2. When contacted by an external party on geoserver-security email list:
    
@@ -50,23 +54,47 @@ This proposal is a response:
 
      Reporters expecting a vendor relationship are invited to contact our service providers (who are very nice).
 
-3. When creating a draft "private vulnerability reporting":
+3. When creating a draft "private vulnerability reporting" the reporter is invited to participate, and given credit for the report.
    
-   * Invite the reporter
-   * Request a CVE from GitHub. his requires an external review as they check that the details are complete
+4. Request a CVE from GitHub. his requires an external review as they check that the details are complete.
+     
+   The report "GHSA-cqpc-x2c6-2gmf" has been assigned [CVE-2023-41339](https://cve.report/CVE-2023-41339) and is shown as "not yet published".
 
-   * Assign a placeholder Jira with vulnerability category. Mentioning the CVE is fine, even if it is not yet public it shows up in the database as reserverd.
+   <img width="735" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/833289ef-d39f-471d-8ded-86a22760c7e3">
 
-4. When a mitigation is available in the docs, or a patch is available in the stable / maintenance versions.
+
+5. Assign a placeholder Jira with vulnerability category. Mentioning the CVE is fine, even if it is not yet public it shows up in the database as reserved.
+     
+   The jira issue [GEOS-11121](https://osgeo-org.atlassian.net/browse/GEOS-11121) ticket is created for CVE-2023-41339.
+
+   <img width="627" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/e0e96507-f217-4b85-991b-d8a9891b18d0">
+
+6. When making a release announcement including a fix, even a documentation mitigation.
+
+   Release announcements automatically get a "Security vulnerability" section for placeholder Jira tickets,
+   this would list CVE numbers indicating a fix is included but not provide any details.
    
-   The vulnerability report can be announced, and shared with a blog post.
+   Any concerned parties can volunteer on the geoserver-security email list, or arrange a vendor relationship with a service provider.
+  
+7. When a mitigation is available in the docs, or a patch is available in the stable / maintenance versions.
    
-   Release announcements automatically get a "Security vulnerability" section for placeholder Jira tickets, these
-   can be revised with more details now that. 
+   The vulnerability can be published, filling in the CVE with details.
+
+8. Optional: If statement is warranted, an appropriate blog post can be published.
+   
+   An example is our statement on. [Jiffle and GeoTools RCE vulnerabilities](https://geoserver.org/vulnerability/2022/04/11/geoserver-2-jiffle-jndi-rce.html).
+ 
+9. The prior release announcements can be updated, with a description to go along with the CVE number. Take care to thank the initial reporter. 
+
+   <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
 
 ### Backwards Compatibility
 
+This reflects our existing security policy, especially with respect to the expectation for community participation.
+
 ## Feedback
+
+Withheld. 
 
 ## Voting
 
@@ -75,7 +103,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
@@ -84,6 +112,4 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* https://github.com/geoserver/geoserver/blob/main/SECURITY.md
