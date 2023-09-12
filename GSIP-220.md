@@ -85,13 +85,11 @@ This proposal is a response:
    
    The vulnerability can be published, filling in the CVE with details.
 
-   <img width="777" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/0ff0ac4e-122b-44ba-b205-cbd582674e4e">
-
 6. Optional: If statement is warranted, an appropriate blog post can be published.
    
    An example is our statement on. [Jiffle and GeoTools RCE vulnerabilities](https://geoserver.org/vulnerability/2022/04/11/geoserver-2-jiffle-jndi-rce.html).
  
-7. The prior release announcements can be updated, with a description to go along with the CVE number. Take care to thank the initial reporter. 
+7. The prior release announcements, and placeholder jira, can be updated with a description to go along with the CVE number.
 
    <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
 
