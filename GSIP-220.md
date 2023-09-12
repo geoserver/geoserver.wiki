@@ -1,0 +1,181 @@
+# [GSIP 220 - Revised Security Policy and CVE handling](https://github.com/geoserver/geoserver/wiki/GSIP-220)
+
+## Overview
+
+Fully embraces the GitHub "Private vulnerability reporting" tools to allow the team to provide our own CVE numbers early and often. 
+
+### Proposed By
+
+Jody Garnett (GeoCat BV)
+
+### Assigned to Release
+
+This is a policy change, not associated with a release.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+We have experimented with adding GitHub "Private vulnerability reporting" to our [SECURITY.md](https://github.com/geoserver/geoserver/blob/main/SECURITY.md) policy. This experiment has provided the team with tools to manage our own CVE numbers.
+
+However there are reports we do not control: https://github.com/advisories?query=geoserver 
+
+We have recently come into conflict with security researchers and national cyber security departments with policies designed to *hold unresponsive vendors to account*.
+
+This proposal is a response:
+
+* To provide security researchers with a CVE number, so they do not call out to national cyber security departments
+* To provide national cyber security departments with a CVE number, to avoid duplicate CVE numbers which we cannot manage
+
+## Proposal
+
+1. Create "private security vulnerabilities" for our outstanding list of known issues:
+   
+   * "GHSA-cqpc-x2c6-2gmf" created for geoserver-security#9
+
+2. When contacted by an external party on geoserver-security email list:
+   
+   * Engage as normal to determine if the issue is reproducible, access vulnerability.
+        
+   * For known issues we can provide the exsiting CVE, indicate the assessment.
+
+   * For new issues we can work with reporter, and create a CVE.
+   
+   * The policy of working with the geoserver-security volunteers remains steadfast.
+
+     Especially with respect to mitigation and scheduling a fix we need to gather interested parties,
+     including the reporter, with time/resources to address the issue.
+
+     Reporters expecting a vendor relationship are invited to contact our service providers (who are very nice).
+
+#### Private vulnerability reporting
+
+1. When creating a draft "private vulnerability reporting" the reporter is invited to participate, and given credit for the report.
+
+2. Request a CVE from GitHub. This requires an external review as they check that the details are complete.
+     
+   The report "GHSA-cqpc-x2c6-2gmf" has been assigned [CVE-2023-41339](https://cve.report/CVE-2023-41339) and is shown as "not yet published".
+
+   <img width="735" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/833289ef-d39f-471d-8ded-86a22760c7e3">
+
+3. Assign a placeholder Jira with vulnerability category. Mentioning the CVE is fine, even if it is not yet public it shows up in the database as reserved.
+     
+   The jira issue [GEOS-11121](https://osgeo-org.atlassian.net/browse/GEOS-11121) ticket is created for CVE-2023-41339.
+
+   <img width="627" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/e0e96507-f217-4b85-991b-d8a9891b18d0">
+
+4. When making a release announcement including a fix, even a documentation mitigation.
+
+   Release announcements automatically get a "Security vulnerability" section for placeholder Jira tickets,
+   this would list CVE numbers indicating a fix is included but not provide any details.
+
+   <img width="824" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/ea1be474-32d3-4a4b-a11d-fa2c0852b1fb">
+   
+   Any concerned parties can volunteer on the geoserver-security email list, or arrange a vendor relationship with a service provider.
+  
+5. When a mitigation is available in the docs, or a patch is available, for BOTH the stable / maintenance versions.
+   
+   The vulnerability can be published, filling in the CVE with details.
+
+6. Optional: If statement is warranted, an appropriate blog post can be published.
+   
+   An example is our statement on. [Jiffle and GeoTools RCE vulnerabilities](https://geoserver.org/vulnerability/2022/04/11/geoserver-2-jiffle-jndi-rce.html).
+ 
+7. The prior release announcements, and placeholder jira, can be updated with a description to go along with the CVE number.
+
+   <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
+
+#### Publicly reported issue
+
+When a national agency or similar has already reported a vulnerability publicly:
+
+1. Locate the issue on https://github.com/advisories?query=geoserver
+   
+   CVE-2023-35042 example: https://github.com/advisories/GHSA-59x6-g4jr-4hxc 
+
+2. Create a pull request to revise the issue with useful details such as:
+   
+   * maven
+   * org.geoserver
+   * version
+
+   CVE-2023-35042 example: https://github.com/github/advisory-database/pull/2721
+
+3. Optional: Work with original agency to try and revise their record:
+   
+   A request to mark [CVE-2023-35042](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-35042) as duplicate that had been fixed in all supported versions came out as:
+    
+   > **[DISPUTED]** GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via
+   > java.lang.Runtime.getRuntime().exec in wps:LiteralData within a wps:Execute request,   as exploited in
+   > the wild in June 2023. NOTE: the vendor states that they are unable to reproduce this in any version.
+   
+   This is the opposite of controlling the message, it now appears as if the issue being disputed - rather than accepted as already solved please update etc...
+
+4. Claim the ticket with a Jira issue, linking to the revised GitHub record, or national record as appropriate.
+   
+   CVE-2023-35042 was reported to our issue tracker as [GEOS-11027](https://osgeo-org.atlassian.net/browse/GEOS-11027).
+
+   <img width="1037" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/c97f792d-ea77-4e6f-a6c6-abfd58f1b8bf">
+
+### Backwards Compatibility
+
+This reflects our existing security policy, especially with respect to the expectation for community participation.
+
+## Feedback
+
+> Could be interesting to add a note in the documentation about this? Maybe in the Tomcat hardening section? That way users would know about this and apply the proper configuration.
+
+Yes that is exactly the kind of participation we are looking for.
+
+> CVE in question has been dealt with in the most unprofessional way... we have received no notification of it,
+> nor have we got contacted by anyone with further details. Looking at it, it seems someone just issued a new
+> CVE for the Jiffle problem we fixed one year ago.
+
+This is an example of a security researcher verifying an attack seen in the wild, and a report being made with no details or indication of mitigation / patches. I believe we need to have distinct GeoServer CVE numbers in the future.
+
+> We are writing to you about a vulnerability reported by an external researcher in one of your products.
+> As established in our disclosure policy, we are going to make this vulnerability public by the 7th of November.
+
+By demanding service as a "product" you are assuming a vendor relationship - which your external security research and their customers have not paid for.
+
+GeoServer is a community project based on engagement and participation not service.
+
+> Our main duty as CVE Numbering Authority (CNA) is to coordinate the publication of vulnerabilities affecting non CNA vendors, as in your case.
+
+This is the crux of the matter... the notion that there is a "vendor".  GeoServer is not a sold product, it's a "[common good](https://en.wikipedia.org/wiki/Common_good)". Nobody owns it.
+
+To give you some references:
+
+* The license is GPL, which waives any sort of responsibility from developers contributing to it
+
+* The code "ownership" is assigned to [OSGeo](https://www.osgeo.org/about/), which is a " not-for-profit organization whose mission is to foster global adoption of open geospatial technology by being an inclusive software foundation devoted to an open philosophy and participatory community driven development". OSGeo does not employ any developer, it's just a place to share common goals of openness in GIS.
+
+* The  GeoServer "Project Steering Committee" has some voting power on issues, but as the name indicates, it can only "steer" contributions that someone else decides to provide, by making them more suitable for open development, and eventually just say no, if a contribution is too specific to one particular use case or does not come with a minimum of quality control.
+
+* The [companies providing commercial support](https://geoserver.org/support/) do provide code changes on behalf of their customers, but hardly ever initiate a code change of their own. You can confirm this by looking at the "[State of GeoServer](https://docs.google.com/presentation/d/1nRKIILXWGLMGXZ6thfJgPR9kZ6Wh8Hp1dwZdQGw2YRc/edit?usp=sharing)" slides, each new feature comes with the name of the organization that wanted a feature/fix/improvement enough to pay for it, while the gray box in the middle is the implementor that eventually got paid to execute. 
+
+While reporting an issue is useful, the only way to get anything done, with an assured deadline, is to follow [this guide](https://github.com/geoserver/geoserver/wiki/Successfully-requesting-and-integrating-fixes,-improvements-and-new-features-in-GeoServer).
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett: +1 initial motion
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+
+## Links
+
+* https://github.com/geoserver/geoserver/blob/main/SECURITY.md
