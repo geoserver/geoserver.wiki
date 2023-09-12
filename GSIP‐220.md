@@ -1,4 +1,4 @@
-# [GSIP 222 - Revised Security Policy and CVE handling](https://github.com/geoserver/geoserver/wiki/GSIP-220)
+# [GSIP 220 - Revised Security Policy and CVE handling](https://github.com/geoserver/geoserver/wiki/GSIP-220)
 
 ## Overview
 
