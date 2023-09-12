@@ -37,7 +37,7 @@ This proposal is a response:
 
 1. Create "private security vulnerabilities" for our outstanding list of known issues:
    
-   * "GHSA-cqpc-x2c6-2gmf" created to for geoserver-security#9
+   * "GHSA-cqpc-x2c6-2gmf" created for geoserver-security#9
 
 2. When contacted by an external party on geoserver-security email list:
    
@@ -62,7 +62,6 @@ This proposal is a response:
 
    <img width="735" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/833289ef-d39f-471d-8ded-86a22760c7e3">
 
-
 5. Assign a placeholder Jira with vulnerability category. Mentioning the CVE is fine, even if it is not yet public it shows up in the database as reserved.
      
    The jira issue [GEOS-11121](https://osgeo-org.atlassian.net/browse/GEOS-11121) ticket is created for CVE-2023-41339.
@@ -73,12 +72,16 @@ This proposal is a response:
 
    Release announcements automatically get a "Security vulnerability" section for placeholder Jira tickets,
    this would list CVE numbers indicating a fix is included but not provide any details.
+
+   <img width="824" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/ea1be474-32d3-4a4b-a11d-fa2c0852b1fb">
    
    Any concerned parties can volunteer on the geoserver-security email list, or arrange a vendor relationship with a service provider.
   
-7. When a mitigation is available in the docs, or a patch is available in the stable / maintenance versions.
+7. When a mitigation is available in the docs, or a patch is available, for BOTH the stable / maintenance versions.
    
    The vulnerability can be published, filling in the CVE with details.
+
+   <img width="777" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/0ff0ac4e-122b-44ba-b205-cbd582674e4e">
 
 8. Optional: If statement is warranted, an appropriate blog post can be published.
    
