@@ -6,7 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 219 - Multiple CRS authority support, planetary CRS](GSIP-219)
-* [GSIP 222 - Revised Security Policy and CVE handling](GSIP-220)
+* [GSIP 220 - Revised Security Policy and CVE handling](GSIP-220)
 * Ideas required!
 
 Active Proposals
