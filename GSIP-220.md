@@ -41,13 +41,13 @@ This proposal is a response:
 
 2. When contacted by an external party on geoserver-security email list:
    
-   * Engage as normal to determine if the issue is reproducible, access vulnerability.
+   * Engage with reporter as normal to determine if the issue is reproducible, access vulnerability.
         
-   * For known issues we can provide the exsiting CVE, indicate the assessment.
+   * For known issues we can provide the reporter with the existing CVE, and indicate the assessment for their review.
 
-   * For new issues we can work with reporter, and create a CVE.
+   * For new issues we can work with reporter, and create a CVE, and assess the vulnerability with the reporters input. 
    
-   * The policy of working with the geoserver-security volunteers remains steadfast.
+   * The policy of the reporter working with the geoserver-security volunteers remains steadfast.
 
      Especially with respect to mitigation and scheduling a fix we need to gather interested parties,
      including the reporter, with time/resources to address the issue.
