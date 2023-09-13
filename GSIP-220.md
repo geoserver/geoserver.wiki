@@ -131,7 +131,7 @@ This reflects our existing security policy, especially with respect to the expec
 
 > Could be interesting to add a note in the documentation about this? Maybe in the Tomcat hardening section? That way users would know about this and apply the proper configuration.
 
-Yes that is exactly the kind of participation we are looking for. Patching the docs is welcome fix.
+Yes that is exactly the kind of participation we are looking for. Patching the docs is a welcome fix.
 
 > CVE in question has been dealt with in the most unprofessional way... we have received no notification of it,
 > nor have we got contacted by anyone with further details. Looking at it, it seems someone just issued a new
