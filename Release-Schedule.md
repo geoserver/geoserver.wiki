@@ -28,6 +28,7 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------------
+2023-10-18  | 29.3            | 2.23.3           | 1.23.2        |                        | maintenance release
 2023-09-18  | 30              | 2.24             | 1.24.0        |                        | initial release
 2023-09-04  | 30-RC           | 2.24-RC          | 1.24-RC       | Jody                   | release candidate
 2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                  | maintenance release
