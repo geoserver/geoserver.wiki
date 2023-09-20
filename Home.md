@@ -1,5 +1,7 @@
 GeoServer maintains a small GitHub wiki to document our change control process.
 
+Issues are not tracked in GitHub, but rather [OSGeo's Jira](https://osgeo-org.atlassian.net/jira/software/c/projects/GEOS/issues).
+
 Contents:
 
 * [[Proposals]]
