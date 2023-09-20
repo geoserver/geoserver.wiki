@@ -129,38 +129,51 @@ This reflects our existing security policy, especially with respect to the expec
 
 ## Feedback
 
+Example of problematic interactions on geoserver-security email list:
+
+----
+
+
+Researcher:
+
 > Could be interesting to add a note in the documentation about this? Maybe in the Tomcat hardening section? That way users would know about this and apply the proper configuration.
 
-Yes that is exactly the kind of participation we are looking for. Patching the docs is a welcome fix.
+Volunteer:
 
-> CVE in question has been dealt with in the most unprofessional way... we have received no notification of it,
-> nor have we got contacted by anyone with further details. Looking at it, it seems someone just issued a new
-> CVE for the Jiffle problem we fixed one year ago.
+> Yes that is exactly the kind of participation we are looking for. Patching the docs is a welcome fix.
 
-This is an example of a security researcher verifying an attack seen in the wild, and a report being made with no details or indication of mitigation / patches. I believe we need to have distinct GeoServer CVE numbers in the future.
+----
+
+National CVE Numbering Authority:
 
 > We are writing to you about a vulnerability reported by an external researcher in one of your products.
 > As established in our disclosure policy, we are going to make this vulnerability public by the 7th of November.
 
-By demanding service as a "product" you are assuming a vendor relationship - which your external security research and their customers have not paid for.
+Volunteer:
 
-GeoServer is a community project based on engagement and participation not service.
+> By demanding service as a "product" you are assuming a vendor relationship - which your external security research and their customers have not paid for.
+
+----
+
+National CVE Numbering Authority:
 
 > Our main duty as CVE Numbering Authority (CNA) is to coordinate the publication of vulnerabilities affecting non CNA vendors, as in your case.
 
-This is the crux of the matter... the notion that there is a "vendor".  GeoServer is not a sold product, it's a "[common good](https://en.wikipedia.org/wiki/Common_good)". Nobody owns it.
+Volunteer:
 
-To give you some references:
-
-* The license is GPL, which waives any sort of responsibility from developers contributing to it
-
-* The code "ownership" is assigned to [OSGeo](https://www.osgeo.org/about/), which is a " not-for-profit organization whose mission is to foster global adoption of open geospatial technology by being an inclusive software foundation devoted to an open philosophy and participatory community driven development". OSGeo does not employ any developer, it's just a place to share common goals of openness in GIS.
-
-* The  GeoServer "Project Steering Committee" has some voting power on issues, but as the name indicates, it can only "steer" contributions that someone else decides to provide, by making them more suitable for open development, and eventually just say no, if a contribution is too specific to one particular use case or does not come with a minimum of quality control.
-
-* The [companies providing commercial support](https://geoserver.org/support/) do provide code changes on behalf of their customers, but hardly ever initiate a code change of their own. You can confirm this by looking at the "[State of GeoServer](https://docs.google.com/presentation/d/1nRKIILXWGLMGXZ6thfJgPR9kZ6Wh8Hp1dwZdQGw2YRc/edit?usp=sharing)" slides, each new feature comes with the name of the organization that wanted a feature/fix/improvement enough to pay for it, while the gray box in the middle is the implementor that eventually got paid to execute. 
-
-While reporting an issue is useful, the only way to get anything done, with an assured deadline, is to follow [this guide](https://github.com/geoserver/geoserver/wiki/Successfully-requesting-and-integrating-fixes,-improvements-and-new-features-in-GeoServer).
+> This is the crux of the matter... the notion that there is a "vendor".  GeoServer is not a sold product, it's a "[common good](https://en.wikipedia.org/wiki/Common_good)". Nobody owns it.
+> 
+> To give you some references:
+>
+> * The license is GPL, which waives any sort of responsibility from developers contributing to it
+> 
+> * The code "ownership" is assigned to [OSGeo](https://www.osgeo.org/about/), which is a " not-for-profit organization whose mission is to foster global adoption of open geospatial technology by being an inclusive software foundation devoted to an open philosophy and participatory community driven development". OSGeo does not employ any developer, it's just a place to share common goals of openness in GIS.
+> 
+> * The  GeoServer "Project Steering Committee" has some voting power on issues, but as the name indicates, it can only "steer" contributions that someone else decides to provide, by making them more suitable for open development, and eventually just say no, if a contribution is too specific to one particular use case or does not come with a minimum of quality control.
+> 
+> * The [companies providing commercial support](https://geoserver.org/support/) do provide code changes on behalf of their customers, but hardly ever initiate a code change of their own. You can confirm this by looking at the "[State of GeoServer](https://docs.google.com/presentation/d/1nRKIILXWGLMGXZ6thfJgPR9kZ6Wh8Hp1dwZdQGw2YRc/edit?usp=sharing)" slides, each new feature comes with the name of the organization that wanted a feature/fix/improvement enough to pay for it, while the gray box in the middle is the implementor that eventually got paid to execute. 
+> 
+> While reporting an issue is useful, the only way to get anything done, with an assured deadline, is to follow [this guide](https://github.com/geoserver/geoserver/wiki/Successfully-requesting-and-integrating-fixes,-improvements-and-new-features-in-GeoServer).
 
 ## Voting
 
@@ -179,3 +192,4 @@ Project Steering Committee:
 ## Links
 
 * https://github.com/geoserver/geoserver/blob/main/SECURITY.md
+* https://github.com/github/advisory-database/pull/2721
