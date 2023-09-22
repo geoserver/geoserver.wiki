@@ -26,26 +26,26 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 ## 2023
 
-Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Notes
-------------|-----------------|------------------|---------------|------------------------|-------------
-2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                        | maintenance release
-2024-01-18  | 30.2            | 2.24.2           | 1.24.2        |                        | stable release
-2023-12-18  | 29.4            | 2.23.4           | 1.23.4        |                        | maintenance release
-2023-11-18  | 30.1            | 2.24.1           | 1.24.1        |                        | stable release
-2023-10-18  | 29.3            | 2.23.3           | 1.23.3        |                        | maintenance release
-2023-10-06? | 30.0            | 2.24.0           | 1.24.0        |                        | initial release
-2023-09-22  | 30-RC           | 2.24-RC          | 1.24-RC       | Andrea + Alessandro    | release candidate
-2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                  | maintenance release
-2023-07-18  | 29.2            | 2.23.2           | 1.23.1        | Ian (AA GWC, JG announcement)  | stable release
-2023-06-18  | 28.4            | 2.22.4           | --            | Jody, Peter Smythe     | maintenance release
-2023-05-18  | 29.1            | 2.23.1           | --            | Ian, (Andrea for GWC)  | stable release
-2023-05-04  | 27.5            | 2.21.5           | 1.21.5        | Daniele and Andrea     | archive release
-2023-05-04  | 28.3            | 2.22.3           | 1.22.2        | Daniele and Andrea     | maintenance release
-2023-03-31  | 29.0            | 2.23.0           | 1.23.0        | Jody                   | stable release
-2023-03-03  | 29-RC           | 2.23-RC          | 1.23-RC       | Gabe, (Andrea for GWC) | release candidate
-2023-02-18  | 28.2            | 2.22.2           | 1.22.1        | Jody                   | stable release
-2023-02-18  | 27.4            | 2.21.4           | 1.21.4        | Jody                   | maintenance release
-2023-01-18  | 28.1            | 2.22.1           | --            | Ian (Andrea for GWC)   | stable release
+Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
+------------|-----------------|------------------|---------------|----------------------------|-------------
+2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                            | maintenance release
+2024-01-18  | 30.2            | 2.24.2           | 1.24.2        |                            | stable release
+2023-12-18  | 29.4            | 2.23.4           | 1.23.4        |                            | maintenance release
+2023-11-18  | 30.1            | 2.24.1           | 1.24.1        |                            | stable release
+2023-10-18  | 29.3            | 2.23.3           | 1.23.3        |                            | maintenance release
+2023-10-06? | 30.0            | 2.24.0           | 1.24.0        |                            | initial release
+2023-09-22  | 30-RC           | 2.24-RC          | 1.24-RC       | Andrea + Alessandro + Jody | release candidate
+2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                      | maintenance release
+2023-07-18  | 29.2            | 2.23.2           | 1.23.1        | Ian (AA GWC, JG announce)  | stable release
+2023-06-18  | 28.4            | 2.22.4           | --            | Jody, Peter Smythe         | maintenance release
+2023-05-18  | 29.1            | 2.23.1           | --            | Ian, (Andrea for GWC)      | stable release
+2023-05-04  | 27.5            | 2.21.5           | 1.21.5        | Daniele and Andrea         | archive release
+2023-05-04  | 28.3            | 2.22.3           | 1.22.2        | Daniele and Andrea         | maintenance release
+2023-03-31  | 29.0            | 2.23.0           | 1.23.0        | Jody                       | stable release
+2023-03-03  | 29-RC           | 2.23-RC          | 1.23-RC       | Gabe, (Andrea for GWC)     | release candidate
+2023-02-18  | 28.2            | 2.22.2           | 1.22.1        | Jody                       | stable release
+2023-02-18  | 27.4            | 2.21.4           | 1.21.4        | Jody                       | maintenance release
+2023-01-18  | 28.1            | 2.22.1           | --            | Ian (Andrea for GWC)       | stable release  
 
 ## 2022
 
