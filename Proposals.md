@@ -5,7 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 219 - Multiple CRS authority support, planetary CRS](GSIP-219)
 * [GSIP 220 - Revised Security Policy and CVE handling](GSIP-220)
 * Ideas required!
 
@@ -25,14 +24,15 @@ public release.
 
 GeoServer 2.24
 
-* [GSIP 217 - GeoServer ACL project](GSIP-217)
+* [GSIP 219 - Multiple CRS authority support, planetary CRS](GSIP-219)
 * [GSIP 218 - Control remote HTTP requests sent by GeoTools \ GeoServer](GSIP-218)
+* [GSIP 217 - GeoServer ACL project](GSIP-217)
 
 GeoServer 2.23
 
-* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 * [GSIP-215 - Drop Java 8 Support](GSIP-215)
 * [GSIP 213 - CSS Cleanup](GSIP-213)
+* [GSIP 208 - Add the possibility to use fixed values in Capabilities for Dimension metadata](GSIP-208)
 
 GeoServer 2.22
 
