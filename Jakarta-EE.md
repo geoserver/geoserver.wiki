@@ -13,6 +13,7 @@ Phase II
 * 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
 * 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6)
 * 2.3 [Spring Security OAuth Replacement](spring-security-oauth replacement]
+* 2.4 [wire-mock update](#wire-mock-update)
  
 Phase III
 
@@ -21,6 +22,12 @@ Phase III
 * 3.3. [Jakarta Enterprise Edition](#jakarata-enterprise-edition) 10
 * 3.4. [Tomcat](#tomcat) 10.1
 * 3.5. [Jetty](#jetty) 12
+* 3.6. [commons-file upload](#commons-file-upload)
+
+Phase IV:
+
+* 4.1 charts replacement
+* 4.1 Optional: Glassfish 
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -55,7 +62,7 @@ Our choice of EE is driven by spring-framework support below.
 
 The spring framework is used for the internal wiring of GeoServer, bridging from Enterprise Edition concepts like Servlet to services provided by GeoServer.
 
-* spring-framework 6
+* spring-framework
 
 ## spring-core
 
@@ -87,7 +94,7 @@ Spring security keycloak plugin is no longer provided, with OAuth being recommen
 
 The associated GeoServer module will need to be removed, and integration testing with keycloak covered as part of the replacement of spring-security-oauth above.
 
-# Wicket 10
+# Wicket
 
 Wicket is the user-interface framework used by GeoServer. Updating Wicket in the past has required a team effort. It is preferable to do smaller updates rather than jumping straight from Wicket 7 to Wicket 10.
 
@@ -100,7 +107,7 @@ Reference: https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicke
 
 Reference: https://issues.apache.org/jira/projects/FILEUPLOAD/issues/FILEUPLOAD-349
 
-# wiremock version 3 update
+# wiremock update
 
 Used for tests, will require version 3, yet to be released.
 
