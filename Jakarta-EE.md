@@ -26,8 +26,8 @@ Phase III
 
 Phase IV:
 
-* 4.1 charts replacement
-* 4.1 Optional: Glassfish 
+* 4.1 Optional: [charts replacement](#charts-replacement)
+* 4.1 Optional: [Glassfish](#glassfish)
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
