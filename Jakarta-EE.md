@@ -12,7 +12,7 @@ Phase II
 
 * 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
 * 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6)
-* 2.3 [Spring Security OAuth Replacement](spring-security-oauth replacement]
+* 2.3 [Spring Security OAuth Replacement](#spring-security-oauth replacement)
 * 2.4 [wire-mock update](#wire-mock-update)
  
 Phase III
