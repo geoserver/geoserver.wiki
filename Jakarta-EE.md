@@ -4,22 +4,22 @@ Here are the major updates required:
 
 Phase I
 
-* 1.1. Wicket 7 --> 9 (simplifies updating to Wicket 10)
-* 1.2. ImageN 1.0 (requires test-cases be written)
-* 1.3. JAI --> ImageN 1.0
+* 1.1. [Wicket](#wicket) 7 --> 9 (simplifies updating to Wicket 10)
+* 1.2. [ImageN](#imagen) 1.0 (requires test-cases be written)
+* 1.3. JAI --> [ImageN](#imagen) 1.0
 
 Phase II
 
-* 2.1 Java 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
-* 2.2 2. Spring Security 5.8 (simplifies updating to spring-security 6)
+* 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
+* 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6)
  
 Phase III
 
-* 3.1. Spring Framework 6
-* 3.2. Wicket 10
-* 3.3. JakartaEE 10
-* 3.4. Tomcat 10.1
-* 3.5. Jetty 12
+* 3.1. [Spring Framework](#spring-framework) 6
+* 3.2. [Wicket](wicket) 10
+* 3.3. [Jakarta Enterprise Edition](#jakarata-enterprise-edition) 10
+* 3.4. [Tomcat](#tomcat) 10.1
+* 3.5. [Jetty](#jetty) 12
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -28,7 +28,7 @@ Reference:
 * https://jakarta.ee
 * https://www.baeldung.com/java-enterprise-evolution
 
-# Java Runtime Environment
+# Java
 
 Java 8 has been used up until GeoServer 2.23. Java 11 is used for GeoServer 2.23 onward.
 
@@ -46,15 +46,17 @@ Oracle (with some encouragement from "friends" donated JavaEE to the Eclipse Fou
 
 This activity should just be work, and not risky.
 
-## Servlet 6
+## Servlet
 
 Our choice of EE is driven by spring-framework support below.
 
-# Spring Framework 6
+# Spring Framework
 
 The spring framework is used for the internal wiring of GeoServer, bridging from Enterprise Edition concepts like Servlet to services provided by GeoServer.
 
-## spring-core 6
+* spring-framework 6
+
+## spring-core
 
 * spring-core 5 (Java 8 / J2EE) GeoServer 2.23 and earlier
 * spring-core 6 (Java 17 / JakartaEE 10 / Servlet 6)
@@ -63,7 +65,7 @@ Reference:
 
 * https://spring.io/blog/2022/11/16/spring-framework-6-0-goes-ga
 
-## spring-security 6
+## spring-security
 
 Spring-security library is driven by choice of spring-core above.
 
