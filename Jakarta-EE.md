@@ -2,14 +2,24 @@ Jakarta EE is the latest version of the "enterprise edition" API defining what i
 
 Here are the major updates required:
 
-1. Spring 6
-2. Spring Security 6
-3. Wicket 10
-4. Java 17
-5. ImageN 1.0 (replacing JAI)
-4. JakartaEE 10
-5. Tomcat 10.1
-6. Jetty 12
+Phase I
+
+1.1. Wicket 7 --> 9 (simplifies updating to Wicket 10)
+1.2. ImageN 1.0 (requires test-cases be written)
+1.3. JAI --> ImageN 1.0
+
+Phase II
+
+2.1 Java 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
+2.2 2. Spring Security 5.8 (simplifies updating to spring-security 6)
+ 
+Phase III
+
+3.1. Spring Framework 6
+3.2. Wicket 10
+3.3. JakartaEE 10
+3.4. Tomcat 10.1
+3.5. Jetty 12
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -22,23 +32,29 @@ Reference:
 
 Java 8 has been used up until GeoServer 2.23. Java 11 is used for GeoServer 2.23 onward.
 
-To complete this activity we need to update to Java 17 minimum.
+To complete this activity we need to update to Java 17 minimum. Java 11 reaches end-of-life October 2024 providing a deadline.
 
 Updating Java has generally been okay, however increased module restrictions will mean that we can no longer use the Java Advanced Imaging jars as provided (which make use of javax namespace as former Java plugins).
 
-# Enterprise Edition
+Reference: https://adoptium.net/support/
 
-The enterprise edition interfaces are responsible for concepts such as Servlet and Web Archive (WAR):
+# Jakarata Enterprise Edition
 
-* Servlet 6
+The enterprise edition interfaces are responsible for concepts such as Servlet and Web Archive (WAR).
+
+Oracle (with some encouragement from "friends" donated JavaEE to the Eclipse Foundation. In addition to an active caretaker this has provided a name and package change.
+
+This activity should just be work, and not risky.
+
+## Servlet 6
 
 Our choice of EE is driven by spring-framework support below.
 
-# Spring Framework
+# Spring Framework 6
 
 The spring framework is used for the internal wiring of GeoServer, bridging from Enterprise Edition concepts like Servlet to services provided by GeoServer.
 
-## spring-core
+## spring-core 6
 
 * spring-core 5 (Java 8 / J2EE) GeoServer 2.23 and earlier
 * spring-core 6 (Java 17 / JakartaEE 10 / Servlet 6)
@@ -47,15 +63,20 @@ Reference:
 
 * https://spring.io/blog/2022/11/16/spring-framework-6-0-goes-ga
 
-## spring-security
+## spring-security 6
 
 Spring-security library is driven by choice of spring-core above.
+
+* spring-security 5.8 is designed as a stepping stone before jumping to 6
+* spring-security 6 is compatible with spring-framework 6 above
 
 ## spring-security-oauth replacement
 
 This plugin is no longer provided, with the functionality being folded into spring-security above. However the replacement is not drop-in compatible and is far more locked down with final classes.
 
 The GeoServer Oauth modules will need to be rewritten to target the new API.
+
+This step is risky, although these are community modules they are used in production by a large number of security sensitive organizations.
 
 ## spring-security-keycloak replacement
 
@@ -64,6 +85,11 @@ Spring security keycloak plugin is no longer provided, with OAuth being recommen
 The associated GeoServer module will need to be removed, and integration testing with keycloak covered as part of the replacement of spring-security-oauth above.
 
 # Wicket 10
+
+Wicket is the user-interface framework used by GeoServer. Updating Wicket in the past has required a team effort. It is preferable to do smaller updates rather than jumping straight from Wicket 7 to Wicket 10.
+
+* Wicket 9: This is the last version that is compatible with spring-framework 5
+* Wicket 10: This is the version required for spring-framework 6
 
 Reference: https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+10.0
 
