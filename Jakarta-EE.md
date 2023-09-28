@@ -4,22 +4,22 @@ Here are the major updates required:
 
 Phase I
 
-1.1. Wicket 7 --> 9 (simplifies updating to Wicket 10)
-1.2. ImageN 1.0 (requires test-cases be written)
-1.3. JAI --> ImageN 1.0
+* 1.1. Wicket 7 --> 9 (simplifies updating to Wicket 10)
+* 1.2. ImageN 1.0 (requires test-cases be written)
+* 1.3. JAI --> ImageN 1.0
 
 Phase II
 
-2.1 Java 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
-2.2 2. Spring Security 5.8 (simplifies updating to spring-security 6)
+* 2.1 Java 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
+* 2.2 2. Spring Security 5.8 (simplifies updating to spring-security 6)
  
 Phase III
 
-3.1. Spring Framework 6
-3.2. Wicket 10
-3.3. JakartaEE 10
-3.4. Tomcat 10.1
-3.5. Jetty 12
+* 3.1. Spring Framework 6
+* 3.2. Wicket 10
+* 3.3. JakartaEE 10
+* 3.4. Tomcat 10.1
+* 3.5. Jetty 12
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
