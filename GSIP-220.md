@@ -39,20 +39,32 @@ This proposal is a response:
    
    * "GHSA-cqpc-x2c6-2gmf" created for geoserver-security#9
 
-2. When contacted by an external party on geoserver-security email list:
+2. Update SECURITY.md policy to use the magic words "Coordinated Vulnerability Disclosure" model (the new name for "Responsible Disclosure").
+
+3. In keeping with "Coordinated Vulnerability Disclosure" model we intended to manage when vulnerabilities are published,
+   waiting until "stable" and "maintenance" branches are patched and released, and providing an adequate opportunity
+   to community participants up update to a patch release.
    
-   * Engage with reporter as normal to determine if the issue is reproducible, access vulnerability.
+4. Interested community members (such as organization providing commercial support) are already encouraged to participate
+   on geoserver-security list to assist with the assessment of reported vulnerabilities. This communication channel is also
+   used to explore if there is any interest in back porting and making fixes available on older versions of GeoServer.
+
+#### geosrvper-security vulnerability reporting
+
+When contacted by an external party on geoserver-security email list:
+   
+1. Engage with reporter as normal to determine if the issue is reproducible, access vulnerability.
         
-   * For known issues we can provide the reporter with the existing CVE, and indicate the assessment for their review.
+2. For known issues we can provide the reporter with the existing CVE, and indicate the assessment for their review.
 
-   * For new issues we can work with reporter, and create a CVE, and assess the vulnerability with the reporters input. 
+3. For new issues we can work with reporter, and create a CVE (as below), and assess the vulnerability with the reporters input. 
    
-   * The policy of the reporter working with the geoserver-security volunteers remains steadfast.
+4. The policy of the reporter working with the geoserver-security volunteers remains steadfast.
 
-     Especially with respect to mitigation and scheduling a fix we need to gather interested parties,
-     including the reporter, with time/resources to address the issue.
+   Especially with respect to mitigation and scheduling a fix we need to gather interested parties,
+   including the reporter, with time/resources to address the issue.
 
-     Reporters expecting a vendor relationship are invited to contact our service providers (who are very nice).
+   Reporters expecting a vendor relationship are invited to contact our service providers (who are very nice).
 
 #### Private vulnerability reporting
 
@@ -81,15 +93,15 @@ This proposal is a response:
   
 5. When a mitigation is available in the docs, or a patch is available, for BOTH the stable / maintenance versions.
    
-   The vulnerability can be published, filling in the CVE with details.
+   The vulnerability can be published, filling in the public CVE with details.
+ 
+6. The prior release announcements, and placeholder jira, can be updated with a description to go along with the CVE number.
+
+   <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
 
 6. Optional: If statement is warranted, an appropriate blog post can be published.
    
    An example is our statement on. [Jiffle and GeoTools RCE vulnerabilities](https://geoserver.org/vulnerability/2022/04/11/geoserver-2-jiffle-jndi-rce.html).
- 
-7. The prior release announcements, and placeholder jira, can be updated with a description to go along with the CVE number.
-
-   <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
 
 #### Publicly reported issue
 
@@ -115,7 +127,7 @@ When a national agency or similar has already reported a vulnerability publicly:
    > java.lang.Runtime.getRuntime().exec in wps:LiteralData within a wps:Execute request,   as exploited in
    > the wild in June 2023. NOTE: the vendor states that they are unable to reproduce this in any version.
    
-   This is the opposite of controlling the message, it now appears as if the issue being disputed - rather than accepted as already solved please update etc...
+   ⚠️ This is the opposite of controlling the message, it now appears as if the issue being disputed - rather than accepted as already solved please update etc...
 
 4. Claim the ticket with a Jira issue, linking to the revised GitHub record, or national record as appropriate.
    
