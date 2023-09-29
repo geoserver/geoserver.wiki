@@ -125,7 +125,7 @@ When a national agency or similar has already reported a vulnerability publicly:
 
 ### Backwards Compatibility
 
-This reflects our existing security policy, especially with respect to the expectation for community participation.
+This reflects our existing "responsible disclosure" security policy, especially with respect to the expectation for community participation.
 
 ## Feedback
 
@@ -189,7 +189,7 @@ geoserver.org:
 
 > **Responsible Disclosure of Security Issues**
 > 
-> If you encounter a security vulnerability in GeoServer please take care to report in a responsible fashion
+> If you encounter a security vulnerability in GeoServer please take care to report in a responsible fashion.
 
 Volunteer:
 
