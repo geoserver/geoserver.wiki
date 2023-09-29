@@ -2,7 +2,7 @@
 
 ## Overview
 
-Fully embraces the GitHub "Private vulnerability reporting" tools to allow the team to provide our own CVE numbers early and often. 
+Fully embraces the GitHub "Private vulnerability reporting" tools to allow the team to provide our own CVE numbers early and often. Better document our existing "Coordinated Vulnerability Disclosure" policy (the new name for "Responsible Disclosure").
 
 ### Proposed By
 
@@ -175,6 +175,27 @@ Volunteer:
 > 
 > While reporting an issue is useful, the only way to get anything done, with an assured deadline, is to follow [this guide](https://github.com/geoserver/geoserver/wiki/Successfully-requesting-and-integrating-fixes,-improvements-and-new-features-in-GeoServer).
 
+----
+
+National CVE Numbering Authority:
+
+> As a recommendation or feedback from our side, having a clearer CVD could avoid this kind of situations with the researchers, so that they go directly to you for the coordination and assignment of possible CVEs.
+
+Wikipedia:
+
+> In computer security, coordinated vulnerability disclosure (CVD, formerly known as responsible disclosure)is a vulnerability disclosure model in which a vulnerability or an issue is disclosed to the public only after the responsible parties have been allowed sufficient time to patch or remedy the vulnerability or issue.
+
+geoserver.org:
+
+> **Responsible Disclosure of Security Issues**
+> 
+> If you encounter a security vulnerability in GeoServer please take care to report in a responsible fashion
+
+Volunteer:
+
+> I guess I can use those words exactly in our SECURITY.md file.
+
+---
 ## Voting
 
 Project Steering Committee:
