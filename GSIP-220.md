@@ -205,10 +205,14 @@ Project Steering Committee:
 * Ian Turton:
 * Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
-* Kevin Smith:
+* Kevin Smith: +1
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira:
+
+Community support:
+
+* Mark Prins: +1 "While not eligible to vote I'd like to give my thumbs-up for this proposal."
 
 ## Links
 
