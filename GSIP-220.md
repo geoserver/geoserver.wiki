@@ -213,7 +213,7 @@ Volunteer:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
