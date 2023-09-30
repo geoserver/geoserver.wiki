@@ -43,13 +43,13 @@ This proposal is a response:
 
 3. In keeping with "Coordinated Vulnerability Disclosure" model we intended to manage when vulnerabilities are published,
    waiting until "stable" and "maintenance" branches are patched and released, and providing an adequate opportunity
-   to community participants up update to a patch release.
+   to community participants to update to a patch release.
    
 4. Interested community members (such as organization providing commercial support) are already encouraged to participate
    on geoserver-security list to assist with the assessment of reported vulnerabilities. This communication channel is also
-   used to explore if there is any interest in back porting and making fixes available on older versions of GeoServer.
+   used to explore if there is any interest in backporting and making fixes available on older versions of GeoServer.
 
-#### geosrvper-security vulnerability reporting
+#### geoserver-security vulnerability reporting
 
 When contacted by an external party on geoserver-security email list:
    
@@ -99,7 +99,7 @@ When contacted by an external party on geoserver-security email list:
 
    <img width="827" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/d0cf1cdd-aeb4-4ea0-b51a-ba0997ddc084">
 
-6. Optional: If statement is warranted, an appropriate blog post can be published.
+6. Optional: if a statement is warranted, an appropriate blog post can be published.
    
    An example is our statement on. [Jiffle and GeoTools RCE vulnerabilities](https://geoserver.org/vulnerability/2022/04/11/geoserver-2-jiffle-jndi-rce.html).
 
@@ -124,7 +124,7 @@ When a national agency or similar has already reported a vulnerability publicly:
    A request to mark [CVE-2023-35042](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-35042) as duplicate that had been fixed in all supported versions came out as:
     
    > **[DISPUTED]** GeoServer 2, in some configurations, allows remote attackers to execute arbitrary code via
-   > java.lang.Runtime.getRuntime().exec in wps:LiteralData within a wps:Execute request,   as exploited in
+   > java.lang.Runtime.getRuntime().exec in wps:LiteralData within a wps:Execute request, as exploited in
    > the wild in June 2023. NOTE: the vendor states that they are unable to reproduce this in any version.
    
    ⚠️ This is the opposite of controlling the message, it now appears as if the issue being disputed - rather than accepted as already solved please update etc...
@@ -183,7 +183,7 @@ Volunteer:
 > 
 > * The  GeoServer "Project Steering Committee" has some voting power on issues, but as the name indicates, it can only "steer" contributions that someone else decides to provide, by making them more suitable for open development, and eventually just say no, if a contribution is too specific to one particular use case or does not come with a minimum of quality control.
 > 
-> * The [companies providing commercial support](https://geoserver.org/support/) do provide code changes on behalf of their customers, but hardly ever initiate a code change of their own. You can confirm this by looking at the "[State of GeoServer](https://docs.google.com/presentation/d/1nRKIILXWGLMGXZ6thfJgPR9kZ6Wh8Hp1dwZdQGw2YRc/edit?usp=sharing)" slides, each new feature comes with the name of the organization that wanted a feature/fix/improvement enough to pay for it, while the gray box in the middle is the implementor that eventually got paid to execute. 
+> * The [companies providing commercial support](https://geoserver.org/support/) do provide code changes on behalf of their customers, but do not commonly initiate a change of their own. You can confirm this by looking at the "[State of GeoServer](https://docs.google.com/presentation/d/1nRKIILXWGLMGXZ6thfJgPR9kZ6Wh8Hp1dwZdQGw2YRc/edit?usp=sharing)" slides, each new feature comes with the name of the organization that wanted a feature/fix/improvement enough to pay for it, while the gray box in the middle is the implementor that eventually got paid to execute. 
 > 
 > While reporting an issue is useful, the only way to get anything done, with an assured deadline, is to follow [this guide](https://github.com/geoserver/geoserver/wiki/Successfully-requesting-and-integrating-fixes,-improvements-and-new-features-in-GeoServer).
 
@@ -191,7 +191,7 @@ Volunteer:
 
 National CVE Numbering Authority:
 
-> As a recommendation or feedback from our side, having a clearer CVD could avoid this kind of situations with the researchers, so that they go directly to you for the coordination and assignment of possible CVEs.
+> As a recommendation or feedback from our side, having a clearer CVD could avoid this kind of situation with the researchers, so that they go directly to you for the coordination and assignment of possible CVEs.
 
 Wikipedia:
 
