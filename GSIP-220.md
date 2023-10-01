@@ -15,7 +15,7 @@ This is a policy change, not associated with a release.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
