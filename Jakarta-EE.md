@@ -1,5 +1,7 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
+<img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
+
 Here are the major updates required:
 
 Phase I
