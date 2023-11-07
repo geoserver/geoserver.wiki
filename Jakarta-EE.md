@@ -10,14 +10,14 @@ Phase I
 * 1.2. [ImageN](#imagen) 1.0 (requires test-cases be written)
 * 1.3. JAI --> [ImageN](#imagen) 1.0
 
-Phase II
+Phase II - Deadline October 2024 Java 11 EOL
 
 * 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
 * 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6)
 * 2.3 [Spring Security OAuth Replacement](#spring-security-oauth-replacement)
 * 2.4 [wiremock update](#wiremock-update)
  
-Phase III
+Phase III - Deadline December 2024 Spring-Framework 5.3 EOL
 
 * 3.1. [Spring Framework](#spring-framework) 6
 * 3.2. [Wicket](wicket) 10
