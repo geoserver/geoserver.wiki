@@ -54,6 +54,8 @@ The enterprise edition interfaces are responsible for concepts such as Servlet a
 
 Oracle (with some encouragement from "friends" donated JavaEE to the Eclipse Foundation. In addition to an active caretaker this has provided a name and package change.
 
+The spring-framework 5.3 reaches end-of-life in December 2024. Upgrading to the next spring-framework requires upgrading to Jakarta EE (providing a deadline for this activity). 
+
 This activity should just be work, and not risky.
 
 ## Servlet
@@ -67,6 +69,8 @@ The spring framework is used for the internal wiring of GeoServer, bridging from
 * spring-framework
 
 ## spring-core
+
+Spring-Framework 5.3 reaches end of life in December 2024 providing a deadline.
 
 * spring-core 5 (Java 8 / J2EE) GeoServer 2.23 and earlier
 * spring-core 6 (Java 17 / JakartaEE 10 / Servlet 6)
