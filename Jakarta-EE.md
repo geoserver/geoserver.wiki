@@ -1,5 +1,13 @@
 Jakarta EE is the latest version of the "enterprise edition" API defining what it means for GeoServer to be a web application. The previous JavaEE standard has transition from Oracle to the Eclipse Foundation resulting in the new name. While this is a win for open-source and vendor neutral governance - it provides some work for GeoServer to make the transition.
 
+This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServer available on a fully supported platform (with improvements and security updates).
+
+* This page contains a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap in any form - may provides the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
+
+* Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
+
+* The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) to for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised. We are open to suggestions on how best to proceed.
+
 <img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
 
 Here are the major updates required:
