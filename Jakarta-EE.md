@@ -4,11 +4,12 @@ This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServ
 
 * This page contains a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap in any form - may provides the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
 
-* Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
 
 * The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised.
-  
-  External [GeoServer sponsorship](https://geoserver.org/sponsor/) in 2023 was $1000 USD.
+
+* External [GeoServer sponsorship](https://geoserver.org/sponsor/) in 2023 was $1000 USD.
+
+* Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
 
 <img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
 
