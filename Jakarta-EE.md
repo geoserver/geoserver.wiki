@@ -6,7 +6,7 @@ This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServ
 
 * Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
 
-* The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) to for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised. We are open to suggestions on how best to proceed.
+* The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised. We are open to suggestions on how best to proceed.
 
 <img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
 
