@@ -2,7 +2,7 @@ Jakarta EE is the latest version of the "enterprise edition" API defining what i
 
 This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServer available on a fully supported platform (with improvements and security updates).
 
-* This page contains a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap in any form - may provides the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
+* This page contains a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap - in any form - may provide the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
 
 
 * The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised.
@@ -59,11 +59,11 @@ Updating Java has generally been okay, however increased module restrictions wil
 
 Reference: https://adoptium.net/support/
 
-# Jakarata Enterprise Edition
+# Jakarta Enterprise Edition
 
 The enterprise edition interfaces are responsible for concepts such as Servlet and Web Archive (WAR).
 
-Oracle (with some encouragement from "friends" donated JavaEE to the Eclipse Foundation. In addition to an active caretaker this has provided a name and package change.
+Oracle (with some encouragement from "friends") donated JavaEE to the Eclipse Foundation. In addition to an active caretaker this has provided a name and package change.
 
 The spring-framework 5.3 reaches end-of-life in December 2024. Upgrading to the next spring-framework requires upgrading to Jakarta EE (providing a deadline for this activity). 
 
@@ -172,7 +172,7 @@ Reference:
 
 ## Glassfish
 
-Glassfish is the reference implementation of J2EE / JavaEE / JakarataEE. 
+Glassfish is the reference implementation of J2EE / JavaEE / JakartaEE. 
 
 * Glassfish 5: J2EE8/JDK8: Up until GeoServer 2.22.x
 * Glassfish 6: Jakarta 9.1 / JDK11
