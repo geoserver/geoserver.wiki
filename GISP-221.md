@@ -4,16 +4,17 @@
 
 Change from sphinx-build and reStructuredText to mkdocs and MarkDown.
 
-Documentation is migrated for all active branches using a script.
+Documentation is migrated for all active branches using a pandoc and a translation script.
 
 ### Proposed By
 
 Jody Garnett (geocat.net)
+
 Krishna Lodha (rottengrapes.tech)
 
 ### Assigned to Release
 
-This proposal is for all active branches (GeoServer 2.25, 2.24.x, 2.23.x) at the same time.
+This proposal is for all active branches (GeoServer 2.25, 2.24.x, 2.23.x).
 
 ### State
 
