@@ -16,6 +16,8 @@ Change from sphinx-build and reStructuredText to mkdocs and MarkDown.
 
 * Compare geonetwork: [sphinx-build](https://geonetwork-opensource.org/manuals/4.0.x/en/overview/index.html) vs [mkdocs](https://docs.geonetwork-opensource.org/4.2/), and version selector for older content.
 
+<img width="1159" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/f5706e5d-f7c0-4b18-98a3-e53e4bedb307">
+
 ### Proposed By
 
 Jody Garnett (geocat.net)
