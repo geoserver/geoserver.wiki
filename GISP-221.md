@@ -4,7 +4,17 @@
 
 Change from sphinx-build and reStructuredText to mkdocs and MarkDown.
 
-Documentation is migrated for all active branches using a pandoc and a translation script.
+* mkdocs build is faster, and responsive when editing with a live preview
+
+* the search actually works, and there is a version switcher
+
+* [material-for-mkdocs](https://squidfunk.github.io/mkdocs-material/) theme is very good and well supported
+
+* Pros: Some of the advanced features we enjoy like literal-include are covered by markdown extensions 
+
+* Cons: We give up some explicit features (guilabel, menuselection, file, download) so we will need clear writing guidelines for consistency
+
+* Compare geonetwork: [sphinx-build](https://geonetwork-opensource.org/manuals/4.0.x/en/overview/index.html) vs [mkdocs](https://docs.geonetwork-opensource.org/4.2/), and version selector for older content.
 
 ### Proposed By
 
@@ -34,36 +44,17 @@ By changing to Markdown this proposal aims to lower the barrier of participation
 
 Change from sphinx-build and reStructuredText to mkdocs and MarkDown. 
 
-
-The destination:
-
-* mkdocs build is faster, and responsive when editing
-
-* the search actually works
-
-* the material theme is very good and well supported
-
 * mkdocs.yml requires a navigation tree of all pages
-
-* Pros: Some of the advanced features we enjoy like literal-include are covered by markdown extensions 
-
-* Cons: We give up some explicit features (guilabel, menuselection, file, download) and can make do with a clear writing guideline. It seems I may of been the only person appreciating these capabilities of sphinx-build
-
-* version management for docs is much nicer
-
-The Journey is tough but the destination appears worth it.
 
 * Convert content only during migration, no rewrites at the same time (painful lesson from confluence to sphinx-build migration)
 
-* Convert only using a script in order to update all active branches (see http://github.com/jodygarnett/translate)
-
+* Convert only using a script, no editing by hand. in order to update all active branches:
+  
+  * See http://github.com/jodygarnett/translate
   * The script uses ``pandoc`` and then cleans up the mess for any ``sphinx-build`` directives that pandoc cannot support
-  * A lot of the work went into reverse engineering `doc` and `ref` directives, and processing `toctree` directives that we would not wish to do by hand. These are all sphinx-build directives that require knowledge of documentation structure beyond a single file.
-  * With such a powerful script it was often faster to fix problems in RST and re-convert (example for unexpected block quotes due to indenting)
-
-* Compare geonetwork: [sphinx-build](https://geonetwork-opensource.org/manuals/4.0.x/en/overview/index.html) vs [mkdocs](https://docs.geonetwork-opensource.org/4.2/)
-
-  Using automation it was even possible to migrate old versions that nobody wished to touch, making use of version selector possible even for very old content: geonetwork: [4.2](https://docs.geonetwork-opensource.org/4.2/), [3.12](https://docs.geonetwork-opensource.org/3.12/), [2.10](https://docs.geonetwork-opensource.org/2.10/)
+  * Indexes rst content into `anchors.txt` file, in oder to process `doc`, `ref` and `toctree` directives
+  * In general script needs to handle sphinx-build directives that require knowledge of documentation structure beyond a single file.
+  * Faster to fix problems in RST and re-convert (example for unexpected block quotes due to indenting)
 
 ### Backwards Compatibility
 
@@ -80,13 +71,19 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1 (initial motion)
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
 * Torben Barsballe:
 * Nuno Oliveira:
 
+Community support:
+
+* Krishna Lodha (initial motion)
+
 ## Links
 
+* https://osgeo-org.atlassian.net/browse/GEOS-11221
+* https://github.com/geoserver/geoserver/tree/mkdocs
 * https://github.com/geotools/geotools/wiki/MkDocs 
