@@ -5,13 +5,13 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* Ideas required!
+* [GSIP-221 - MkDocs](GISP-221)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP-221 - MkDocs](GISP-221)
+* TBD
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
