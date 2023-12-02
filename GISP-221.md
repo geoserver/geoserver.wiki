@@ -46,8 +46,6 @@ By changing to Markdown this proposal aims to lower the barrier of participation
 
 Change from sphinx-build and reStructuredText to mkdocs and MarkDown. 
 
-* mkdocs.yml requires a navigation tree of all pages
-
 * Convert content only during migration, no rewrites at the same time (painful lesson from confluence to sphinx-build migration)
 
 * Convert only using a script, no editing by hand. in order to update all active branches:
@@ -55,8 +53,19 @@ Change from sphinx-build and reStructuredText to mkdocs and MarkDown.
   * See http://github.com/jodygarnett/translate
   * The script uses ``pandoc`` and then cleans up the mess for any ``sphinx-build`` directives that pandoc cannot support
   * Indexes rst content into `anchors.txt` file, in oder to process `doc`, `ref` and `toctree` directives
-  * In general script needs to handle sphinx-build directives that require knowledge of documentation structure beyond a single file.
-  * Faster to fix problems in RST and re-convert (example for unexpected block quotes due to indenting)
+    In general script needs to handle sphinx-build directives that require knowledge of documentation structure beyond a single file.
+  * With this approach it is faster to fix common problems in RST and re-convert (example for unexpected block quotes due to indenting)
+
+* The structure is similar, with an ``mkdocs.yml`` providing settings and a navigation tree of pages
+  
+  ```
+  /docs/en/user/docs/index.md
+  /docs/en/user/mkdocs.yml
+  /docs/en/build.xml
+  /docs/en/requirements.txt
+  ```
+
+  mkdocs is a python build system, so the existing nightly builds and workflow will remain the same
 
 ### Backwards Compatibility
 
