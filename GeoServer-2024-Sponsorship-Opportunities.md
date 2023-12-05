@@ -1,11 +1,8 @@
-The GeoServer project is asking for your financial assistance at this time. We have some rather large goals for 2024 beyond the reach of a single developer or organization. GeoServer is a recognized [OSGeo project](https://www.osgeo.org/projects/geotools/), managed by a steering committee with contributors worldwide.
+The GeoServer project is asking for your financial assistance at this time. We have some rather large goals for 2024 beyond the reach of a single developer or organization. 
 
 ## Sponsorship Opportunities
 
-* sphinx-build to mkdocs
-
-  [Proposed](MkDocs) activity to transitioned from reStructuredText to markdown.
-  If sponsors are interested in this activity it would be a welcome change, it is a common request.
+GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via the OpenSource Geospatial Foundation. The [GeoSever website](https://geoserver.org/sponsor/) and [OSGeo website](http://osgeo.org/sponsors/) provide public recognition of financial contributions.
 
 * Java 17 LTS Build
   
@@ -38,7 +35,6 @@ The GeoServer project is asking for your financial assistance at this time. We h
   Draft legislation identifies rapid disclosure and patching as two priorities that would impact GeoTools operation.
   Other requirements such as notification will require voluntary participation to remain informed.
 
-Your [[Sponsorship]] of GeoServer is managed by the OpenSource Geospatial Foundation. The [GeoSever website](https://geoserver.org/sponsor/) and [OSGeo website](http://osgeo.org/sponsors/) provides public recognition. See GeoServer [sponsorship](https://geoserver.org/sponsor/) for details.
 
 ## Code sprints
 
