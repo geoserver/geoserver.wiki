@@ -8,5 +8,6 @@ Specific activities seeking funding are:
 * OGCAPI Community Module
 * [[Jakarta-EE]]
 * Cite Certification for OGC Open Web Services
+* [[GeoServer 2024 Sponsorship Opportunities]] 
 
 Thank you for your support.
