@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-221 - MkDocs](GISP-221)
+* [GSIP-221 - MkDocs](GSIP-221)
 
 Active Proposals
 ================
