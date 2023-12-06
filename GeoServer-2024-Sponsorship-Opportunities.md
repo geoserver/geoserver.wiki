@@ -1,4 +1,4 @@
-The GeoServer project is asking for your financial assistance at this time. We have some [rather large goals](https://github.com/geoserver/geoserver/wiki/Jakarta-EE) for 2024 beyond the reach of a single developer or organization. 
+The GeoServer project is asking for your financial assistance at this time. We have some [roadmap goals](https://github.com/geoserver/geoserver/wiki/Jakarta-EE) for 2024 beyond the reach of a single developer or organization. These goals are required to keep GeoServer available on a fully supported platform (with improvements and security updates).
 
 ## Sponsorship Opportunities
 
