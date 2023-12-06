@@ -27,8 +27,14 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   
   The JavaEE project was donated to the Eclipse Foundation as "Jakarta Enterprise Edition".
   Migrating to JakartaEE will likely obsolete a number of GeoTools dependencies requiring replacement or upgrade.
+
+  JakarataEE environment is available in Tomcat 10.1 and greater.
   
   **Deadline: December 2024**
+
+* Apache Wicket 7 -> 9 -> 10
+  
+  The user interface framework used by GeoServer requires updating to work with spring-framework 6.
 
 * We anticipate supporting downstream projects and service providers meet CRA reporting requirements.
   
