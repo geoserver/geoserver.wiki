@@ -15,7 +15,7 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   
   We prepared for this day, working with Oracle to donate the JAI codebase to the Eclispe Foundation as the ImageN project.
 
-* Spring-framework 6
+* Spring-framework 5.3 -> 6
   
   Spring 5.3 support ends December 2024, and with it spring-framework support for Java Enterprise Edition.
 
