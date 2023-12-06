@@ -35,6 +35,7 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   Draft legislation identifies rapid disclosure and patching as two priorities that would impact GeoTools operation.
   Other requirements such as notification will require voluntary participation to remain informed.
 
+<img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
 
 ## Code sprints
 
