@@ -76,6 +76,84 @@ To mitigate the effects of this change the proposal is to update all active bran
 
 ## Feedback
 
+Q: Can we have a preview?
+
+I would prefer to get agreement before sinking a lot of time into the migration process.
+
+Here is a preview thus far: [sphinx-build](https://docs.geoserver.org/latest/en/user/) vs [mkdocs](https://jodygarnett.github.io/geoserver/) preview 
+
+Q: Can the theme integrate better with geoserver.org website
+
+Yes, but we should keep in mind light and dark mode functionality.
+
+Q: Markdown limitations?
+
+1. The sphinx-build system supported had inline-directives which have no markdown equivalent. These will need to be addressed with a writing guide.
+
+   The above mapping are baked into the translation script use for content conversion.
+
+2. Substiutions are not supported in markdown.
+   
+   For text that included ``|project|`` and ``|version|-x``.
+   
+3. Advanced use of substitutions in sphinx-build conf.py were useful (for providing download links) but complicated, and have no markdown equivalent. 
+   
+   ```
+   #. Run the container
+
+      .. only:: not snapshot
+      
+         .. parsed-literal::
+
+            docker run -it -p8080:8080 docker.osgeo.org/geoserver:|release|
+   ``` 
+
+   There are mkdocs extensions that could perform similar functions but seem complicated. 
+
+4. Directives that made linking between documentation pages easy will need to be handled by relative links.
+   
+   For directives like ``:doc:<install_linux>`` will need to be ``[Linux installation instructions](../../install/linux/index.md)``.
+   
+   During conversion the relative paths and link text is handled, but going forward you will need to take the simple markdown approach.
+
+5. Use of content pre-process functionality to selectively include ``..only snapshot`` or ``.. only release`` has no markdown equivalent.
+   
+   Conversion will include such blocks as a note for now.
+   
+   ``` markdown
+   3.  Run the container
+   
+       !!! abstract "Release"
+   
+           ``` text
+           docker run -it -p8080:8080 docker.osgeo.org/geoserver:2.25-RC
+           ```
+
+       !!! abstract "Nightly Build"
+   
+           ``` text
+           docker run -it -p8080:8080 docker.osgeo.org/geoserver:2.25.x
+           ```
+   ```
+   
+   This occurs a lot during installation instructions. I suggest we rewrite to use [content tabs](https://squidfunk.github.io/mkdocs-material/reference/content-tabs/#linked-content-tabs-feature-enabled) to provide instructions for the release, and instructions for the nightly build.
+
+   ``` markdown
+   3.  Run the container
+   
+       === "Release"
+   
+           ``` text
+           docker run -it -p8080:8080 docker.osgeo.org/geoserver:2.25-RC
+           ```
+
+       === "Nightly Build"
+   
+           ``` text
+           docker run -it -p8080:8080 docker.osgeo.org/geoserver:2.25.x
+           ```
+   ```
+
 ## Voting
 
 Project Steering Committee:
