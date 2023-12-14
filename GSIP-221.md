@@ -90,13 +90,17 @@ Q: Markdown limitations?
 
 1. The sphinx-build system supported had inline-directives which have no markdown equivalent. These will need to be addressed with a writing guide.
 
+   | Markdown                 | Directive                   |
+   |--------------------------|-----------------------------|
+   | `**strong**`             | gui label, menu selection   |
+   | `` `monospace` ``        | text input, item selection  |
+   | `*emphasis*`             | figure (caption)            |
+   | `***strong-emphasis***`  | application, command        |
+   | **`monospace-strong`**   | file                        |
+
    The above mapping are baked into the translation script use for content conversion.
 
 2. Substiutions are not supported in markdown.
-   
-   For text that included ``|project|`` and ``|version|-x``.
-   
-3. Advanced use of substitutions in sphinx-build conf.py were useful (for providing download links) but complicated, and have no markdown equivalent. 
    
    ```
    #. Run the container
@@ -106,9 +110,17 @@ Q: Markdown limitations?
          .. parsed-literal::
 
             docker run -it -p8080:8080 docker.osgeo.org/geoserver:|release|
-   ``` 
+   ```
 
-   There are mkdocs extensions that could perform similar functions but seem complicated. 
+   There are mkdocs extensions that could perform similar functions but seem complicated.
+
+   Having working cut and paste examples to use really help step by step instructions so this is an important story to address.
+   
+3. We had very complicated sphinx-build conf.py logic to dynamically construct external link references (for providing download links). This has no markdown equivalent. 
+   
+   ```
+   Download the extension here - :download_extension:`geopkg-output`
+   ```
 
 4. Directives that made linking between documentation pages easy will need to be handled by relative links.
    
