@@ -4,8 +4,8 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | Tomcat\*\*\*      
 ----------|-------------|----------|---------|---------|-----------|----------|-------------
-2.25.x    | 1.24.x      | 31.x     | 2024-04 | 2024-09 | 2025-04   | 11       | 8.5, 9
-2.24.x    | 1.23.x      | 30.x     | 2023-09 | 2024-04 | 2024-08   | 11       | 8.5, 9
+2.25.x    | 1.25.x      | 31.x     | 2024-04 | 2024-09 | 2025-04   | 11       | 8.5, 9
+2.24.x    | 1.24.x      | 30.x     | 2023-09 | 2024-04 | 2024-08   | 11       | 8.5, 9
 2.23.x    | 1.23.x      | 29.x     | 2023-03 | 2023-09 | 2024-04   | 11       | 8.5, 9
 2.22.x    | 1.22.x      | 28.x     | 2022-09 | 2023-04 | 2023-09   | 8,11     | 8.5, 9
 2.21.x    | 1.21.x      | 27.x     | 2022-05 | 2022-10 | 2023-04   | 8,11     | 8.5, 9
@@ -28,14 +28,14 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
 ------------|-----------------|------------------|---------------|----------------------------|-------------
-2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                            | maintenance release
+2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                            | archive release
 2024-01-18  | 30.2            | 2.24.2           | 1.24.2        |                            | stable release
 2023-12-18  | 29.4            | 2.23.4           | 1.23.3        | Peter                      | maintenance release
 2023-11-27  | 30.1            | 2.24.1           | 1.24.1        | Jody                       | stable release
 2023-10-30  | 29.3            | 2.23.3           | 1.23.2        | Peter (Andrea for GWC)     | maintenance release
 2023-10-12  | 30.0            | 2.24.0           | 1.24.0        | Peter + Jody               | initial release
 2023-09-22  | 30-RC           | 2.24-RC          | 1.24-RC       | Andrea + Alessandro + Jody | release candidate
-2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                      | maintenance release
+2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                      | archive release
 2023-07-18  | 29.2            | 2.23.2           | 1.23.1        | Ian (AA GWC, JG announce)  | stable release
 2023-06-18  | 28.4            | 2.22.4           | --            | Jody, Peter Smythe         | maintenance release
 2023-05-18  | 29.1            | 2.23.1           | --            | Ian, (Andrea for GWC)      | stable release
@@ -55,13 +55,13 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2022-11-18  | 28.0            | 2.22.0           | 1.22.0        | Andrea and Martha      | initial release
 2022-10-24  | 27.2            | 2.21.2           | 1.21.2        | Jody                   | stable release
 2022-10-21  | 28-RC           | 2.22-RC          | 1.22-RC       | Jody                   | release candidate
-2022-09-21  | 26.6            | 2.20.6           | 1.20.4        | Andrea                 | maintenance release
+2022-09-21  | 26.6            | 2.20.6           | 1.20.4        | Andrea                 | archive release
 2022-07-18  | 27.1            | 2.21.1           | 1.21.1        | Jody                   | stable release
 2022-06-27  | 26.5            | 2.20.5           | 1.20.3        | Alessandro, Andrea     | maintenance release
 2022-05-18  | 27.0            | 2.21.0           | 1.21.0        | Ian                    | stable release
 2022-05-09  | 27-RC           | 2.21-RC          | 1.21-RC       | Jody                   | release candidate
 2022-04-21  | 26.4            | 2.20.4           | 1.20.2        | Andrea, Jody           | stable release
-2022-04-11  | 25.5            | 2.19.5           | 1.19.6        | Andrea, Jody           | maintenance release
+2022-04-11  | 25.5            | 2.19.5           | 1.19.6        | Andrea, Jody           | archive release
 2022-04-11  | 24.5            | 2.18.5           | 1.18.5        | Andrea, Jody           | archive release
 2022-03-24  | 26.3            | 2.20.3           | 1.20.3        | Jody                   | stable release
 2022-02-18  | 25.5            | 2.19.5           | 1.19.5        | Ian                    | maintenance release
