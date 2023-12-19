@@ -76,6 +76,22 @@ To mitigate the effects of this change the proposal is to update all active bran
 
 ## Feedback
 
+Q: Do we do all active branches?
+
+Yes we can do that, it will require a documentation freeze for 1-2 days to convert the content.
+
+Q: Can we use a the version selector?
+
+The version selector is provided by `mike` which is a tool to publish to GitHub pages; but we may be able to mirror the same directory structure:
+
+- versions.json
+- 2.25/
+- latest/
+- 2.24/
+- stable/
+- 2.23/
+- maintenance/
+
 Q: Can we have a preview?
 
 I would prefer to get agreement before sinking a lot of time into the migration process.
