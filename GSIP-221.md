@@ -187,5 +187,5 @@ Community support:
 ## Links
 
 * https://osgeo-org.atlassian.net/browse/GEOS-11221
-* https://github.com/geoserver/geoserver/tree/mkdocs
+* https://github.com/geoserver/geoserver/tree/mkdocs/doc/en/user
 * https://github.com/geotools/geotools/wiki/MkDocs 
