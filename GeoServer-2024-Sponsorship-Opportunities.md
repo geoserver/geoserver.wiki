@@ -57,8 +57,8 @@ Open Source Geospatial Foundation guidance for [OSGeo Budget 2024](https://wiki.
 
 | request | activity |
 | ----:| --- |
-| $500 | Operational |
-| $1500 | Security CRA reporting requirements |
+| $1000 | Operational |
+| $1000 | Security CRA reporting requirements |
 | $0 | AGM Attendance |
 
 ### Operational
