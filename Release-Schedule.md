@@ -30,7 +30,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|----------------------------|-------------
 2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                            | archive release
 2024-01-18  | 30.2            | 2.24.2           | 1.24.2        |                            | stable release
-2023-12-18  | 29.4            | 2.23.4           | 1.23.3        | Peter                      | maintenance release
+2023-12-18  | 29.4            | 2.23.4           | 1.23.3        | Peter (Andrea for GWC)     | maintenance release
 2023-11-27  | 30.1            | 2.24.1           | 1.24.1        | Jody                       | stable release
 2023-10-30  | 29.3            | 2.23.3           | 1.23.2        | Peter (Andrea for GWC)     | maintenance release
 2023-10-12  | 30.0            | 2.24.0           | 1.24.0        | Peter + Jody               | initial release
