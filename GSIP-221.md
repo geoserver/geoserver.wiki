@@ -116,16 +116,14 @@ Q: Markdown limitations?
 
    The above mapping are baked into the translation script use for content conversion.
 
-2. Substiutions are not supported in markdown.
+2. Substiutions are not supported in markdown, the mkdocs-macros-plugin can be used 
    
    ```
-   #. Run the container
+   1. Run the container
 
-      .. only:: not snapshot
-      
-         .. parsed-literal::
-
-            docker run -it -p8080:8080 docker.osgeo.org/geoserver:|release|
+      ```
+      docker run -it -p8080:8080 docker.osgeo.org/geoserver:{{ release }}
+      ```
    ```
 
    There are mkdocs extensions that could perform similar functions but seem complicated.
