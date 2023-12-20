@@ -119,11 +119,7 @@ Q: Markdown limitations?
 2. Substiutions are not supported in markdown, the mkdocs-macros-plugin can be used 
    
    ```
-   1. Run the container
-
-      ```
-      docker run -it -p8080:8080 docker.osgeo.org/geoserver:{{ release }}
-      ```
+   docker run -it -p8080:8080 docker.osgeo.org/geoserver:{{ release }}
    ```
 
    There are mkdocs extensions that could perform similar functions but seem complicated.
