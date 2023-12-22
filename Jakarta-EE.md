@@ -11,7 +11,7 @@ This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServ
 
 * Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
 
-<img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
+<img width="1072" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/743226db-f0f8-405b-a246-39906b015ea6">
 
 Here are the major updates required:
 
@@ -163,7 +163,7 @@ Reference:
 
 Jetty is another great application server with GeoServer uses for our binary download.
 
-* Jetty 5: GeoServer 2.23 and earlier
+* Jetty 9.4: GeoServer 2.23 and earlier
 * Jetty 12.0.x: (Servlet 6 / JakartaEE 10 / Java 17+)
 
 Reference:
