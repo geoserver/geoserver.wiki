@@ -130,7 +130,7 @@ Used for tests, will require version 3, yet to be released.
 
 # charts replacement
 
-The charts module is based on Eastwood which is no longer supported (and thus not going to make the transition to JakartaEE).
+The charts module is based on [Eastwood](https://www.jfree.org/eastwood/) which is no longer supported (and thus not going to make the transition to JakartaEE).
 
 # ImageN
 
