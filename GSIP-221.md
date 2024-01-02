@@ -181,20 +181,20 @@ Q: Markdown limitations?
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett: +1 (initial motion)
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira:
 
 Community support:
 
-* Krishna Lodha (initial motion)
-
+* Krishna Lodha +1 (initial motion)
+* Peter Smith +1)
 ## Links
 
 * https://osgeo-org.atlassian.net/browse/GEOS-11221
