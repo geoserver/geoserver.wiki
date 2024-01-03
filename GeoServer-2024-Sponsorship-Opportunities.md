@@ -1,8 +1,12 @@
-The GeoServer project is asking for your financial assistance at this time. We have some [roadmap goals](https://github.com/geoserver/geoserver/wiki/Jakarta-EE) for 2024 beyond the reach of a single developer or organization. These goals are required to keep GeoServer available on a fully supported platform (with improvements and security updates).
+The GeoServer project is asking for your financial assistance at this time. We have some [roadmap goals](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) for 2024 beyond the reach of a single developer or organization. These goals are required to keep GeoServer available on a fully supported platform (with improvements and security updates).
 
 ## Sponsorship Opportunities
 
 GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via the OpenSource Geospatial Foundation. The [GeoSever website](https://geoserver.org/sponsor/) and [OSGeo website](http://osgeo.org/sponsors/) provide public recognition of financial contributions.
+
+* Spring-framework 5.3 -> 6
+  
+  Spring 5.3 support ends December 2024, and with it spring-framework support for Java Enterprise Edition.
 
 * Java 17 LTS Build
   
@@ -14,10 +18,6 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   With Java 17 further restrictions are in place restricting the use ``javax`` packages by JAI, this produces warnings on startup.
   
   We prepared for this day, working with Oracle to donate the JAI codebase to the Eclispe Foundation as the ImageN project.
-
-* Spring-framework 5.3 -> 6
-  
-  Spring 5.3 support ends December 2024, and with it spring-framework support for Java Enterprise Edition.
 
 * Spring-security 5.7 -> 5.8 -> 6.0
   
@@ -37,8 +37,8 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   The user interface framework used by GeoServer requires updating to work with spring-framework 6.
 
 * We anticipate supporting downstream projects and service providers meet CRA reporting requirements.
-  
-<img width="1189" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a892b4f6-945f-4190-b927-f7ffe828800e">
+
+![](https://geoserver.org/img/posts/2.25/roadmap_2024.svg)
 
 ## Code sprints
 
