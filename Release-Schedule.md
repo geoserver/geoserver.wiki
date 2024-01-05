@@ -16,20 +16,25 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | 
 
 \* GeoServer branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release (there is a build server and a release guide to help you).
 
-\*\* OpenJDK Java 11 reaches end-of-life October 2024 for [Temurin](https://adoptium.net/support/) and [RedHat](https://access.redhat.com/articles/1299013) distributions subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a longer the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
+\*\* OpenJDK Java 11 reaches end-of-life October 2024 for [Temurin](https://adoptium.net/support/) and [RedHat](https://access.redhat.com/articles/1299013) distributions subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a little longer then the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
 
 \*\*\* GeoServer is a J2EE web-application as supported by Apache Tomcat. The Apache Tomcat 9.x is the last branch providing J2EE prior migrating to [[Jakarta-EE]]. Apache Tomcat 9.x has not yet provided an [end-of-life date](https://tomcat.apache.org/whichversion.html).
 
-As a server project GeoServer upgrade plans focus on stable long-term-support releases. Our planning is due to the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org) among others).
+As a server project GeoServer upgrade plans focus on stable long-term-support releases. Our [planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) is due to the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org) among others).
 
 # Volunteer Coordination
+
+## 2024
+
+Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
+------------|-----------------|------------------|---------------|----------------------------|-------------
+2024-02-18  | 29.5            | 2.23.5           | 1.23.5        | ?                          | archive release
+2024-01-18  | 30.2            | 2.24.2           | 1.24.2        | ?                          | stable release
 
 ## 2023
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
 ------------|-----------------|------------------|---------------|----------------------------|-------------
-2024-02-18  | 29.5            | 2.23.5           | 1.23.5        |                            | archive release
-2024-01-18  | 30.2            | 2.24.2           | 1.24.2        |                            | stable release
 2023-12-18  | 29.4            | 2.23.4           | 1.23.3        | Peter (Andrea for GWC)     | maintenance release
 2023-11-27  | 30.1            | 2.24.1           | 1.24.1        | Jody                       | stable release
 2023-10-30  | 29.3            | 2.23.3           | 1.23.2        | Peter (Andrea for GWC)     | maintenance release
@@ -68,6 +73,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2022-01-18  | 26.2            | 2.20.2           | 1.20.2        | Jody                   | stable release
 
 ## 2021
+
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Notes
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2021-12-18  | 25.4            | 2.19.4           | 1.19.4        | Andrea Aime            | 8, 11 | maintenance release
