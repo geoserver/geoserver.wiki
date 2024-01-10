@@ -126,7 +126,7 @@ Reference: https://issues.apache.org/jira/projects/FILEUPLOAD/issues/FILEUPLOAD-
 
 # wiremock update
 
-Used for tests, will require version 3, yet to be released.
+Used for tests, will require version 3.x, [available since August 2023](https://github.com/wiremock/wiremock/releases).
 
 # charts replacement
 
