@@ -141,6 +141,7 @@ This is required for Java 17 compatibility (as Java Advanced Imaging can no long
 Reference:
 
 * https://eclipse.github.io/imagen/
+* https://github.com/geotools/geotools/wiki/Replace-JAI
 
 # Application Servers
 
