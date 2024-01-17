@@ -2,12 +2,13 @@ Jakarta EE is the latest version of the "enterprise edition" API defining what i
 
 This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServer available on a fully supported platform (with improvements and security updates).
 
-* This page contains a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap - in any form - may provide the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
-
+* This page outlines a "roadmap" which is rare for GeoServer Team. We learned that publishing a roadmap - in any form - may provide the assumption that the work is paid for and can be expected in the future. This is very much not the case - this page outlines the **SCOPE OF WORK REQUIRED**; not an assurance that we will be able to fund and accomplish the work in the timeframe outlined.
 
 * The team has experience with both [sponsorship](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) and [cost recovery model](https://www.osgeo.org/opengis-harmonization/) for previous maintenance activities. The amount of overhead for organizers has been similar to the funds raised.
 
 * External [GeoServer sponsorship](https://geoserver.org/sponsor/) in 2023 was $1000 USD.
+
+* Blog post: [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) to request financial support and in-kind support to accomplish the goals outlined on this page.
 
 * Ideally organizations with an operational requirement to run on a supported and fully patched environment - can step forward with RFQ for some of the work items listed here.
 
