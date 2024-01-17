@@ -2,7 +2,7 @@ Information on sponsoring has moved to the GeoServer Website: https://geoserver.
 
 ## Sponsorship Opportunities
 
-Please see [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) for a high level overview of project plans for the year ahead and how to take part with with financial support and in-kind contributions.
+Please see [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) blog post for a high level overview of project plans for the year ahead and how to take part with with financial support and in-kind contributions.
 
 Specific activities seeking funding are:
 
