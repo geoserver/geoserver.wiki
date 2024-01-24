@@ -25,7 +25,7 @@ Phase I
 Phase II - Deadline October 2024 Java 11 EOL
 
 * 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
-* 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6)
+* 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6) 
 * 2.3 [Spring Security OAuth Replacement](#spring-security-oauth-replacement)
 * 2.4 [wiremock update](#wiremock-update)
  
@@ -95,7 +95,11 @@ Reference:
 
 Spring-security library is driven by choice of spring-core above.
 
-* spring-security 5.8 is designed as a stepping stone before jumping to 6
+* [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271) Upgrade spring-security to 5.8
+  
+  
+  The upgrade to spring-security 5.8 is designed as a stepping stone before jumping to 6
+
 * spring-security 6 is compatible with spring-framework 6 above
 
 ## spring-security-oauth replacement
@@ -103,6 +107,8 @@ Spring-security library is driven by choice of spring-core above.
 This plugin is no longer provided, with the functionality being folded into spring-security above. However the replacement is not drop-in compatible and is far more locked down with final classes.
 
 The GeoServer Oauth modules will need to be rewritten to target the new API.
+
+* [GEOS-11272](https://osgeo-org.atlassian.net/browse/GEOS-11272) spring-security-oauth replacement, with spring-security 5.8
 
 This step is risky, although these are community modules they are used in production by a large number of security sensitive organizations.
 
