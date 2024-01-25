@@ -1,5 +1,20 @@
 This page is devoted to upcoming maintenance, version upgrades and cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
 
+# 2024 Roadmap
+
+The following projects have been taken from https://geoserver.org/behind+the+scenes/2024/01/03/roadmap.html.  Please visit each project's wiki page to coordinate the activity.
+
+* [[Migrate to spring-framework-6]]
+* Migrate to spring-security 6
+* Remove spring-security-oauth plugin
+* Remove spring-security-keycloak plugin
+* Migrate to Jakarta Enterprise Edition
+* Upgrade to Apache Wicket 10
+* Upgrade to Java 17
+* Migrate to ImageN 1.0
+
+# Older tasks
+
 Maintenance:
 
 * [[Upgrade H2 1.x to 2.x]]
