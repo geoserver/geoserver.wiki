@@ -54,7 +54,7 @@ Reference:
 
 Java 8 has been used up until GeoServer 2.23. Java 11 is used for GeoServer 2.23 onward.
 
-To complete this activity we need to update to Java 17 minimum. Java 11 reaches end-of-life October 2024 providing a deadline.
+To complete this activity we need to update to Java 17 minimum for spring-framework-6 and Jakarta-EE compatibility.
 
 Updating Java has generally been okay, however increased module restrictions will mean that we can no longer use the Java Advanced Imaging jars as provided (which make use of javax namespace as former Java plugins).
 
@@ -66,7 +66,7 @@ The enterprise edition interfaces are responsible for concepts such as Servlet a
 
 Oracle (with some encouragement from "friends") donated JavaEE to the Eclipse Foundation. In addition to an active caretaker this has provided a name and package change.
 
-The spring-framework 5.3 reaches end-of-life in December 2024. Upgrading to the next spring-framework requires upgrading to Jakarta EE (providing a deadline for this activity). 
+The spring-framework 5.3 reaches end-of-life in December 2024. Upgrading to the next spring-framework requires upgrading to Jakarta EE (providing a deadline for this activity).
 
 This activity should just be work, and not risky.
 
@@ -103,7 +103,7 @@ Spring-security library is driven by choice of spring-core above.
 
 Activity:
 
-* [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271)
+* [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271) Upgrade spring-security to 5.8
 
 ## spring-security-oauth replacement
 
@@ -111,9 +111,11 @@ This plugin is no longer provided, with the functionality being folded into spri
 
 The GeoServer Oauth modules will need to be rewritten to target the new API.
 
-* [GEOS-11272](https://osgeo-org.atlassian.net/browse/GEOS-11272) spring-security-oauth replacement, with spring-security 5.8
-
 This step is risky, although these are community modules they are used in production by a large number of security sensitive organizations.
+
+Activity:
+
+* [GEOS-11272](https://osgeo-org.atlassian.net/browse/GEOS-11272) spring-security-oauth replacement, with spring-security 5.8
 
 ## spring-security-keycloak replacement
 
@@ -125,10 +127,14 @@ The associated GeoServer module will need to be removed, and integration testing
 
 Wicket is the user-interface framework used by GeoServer. Updating Wicket in the past has required a team effort. It is preferable to do smaller updates rather than jumping straight from Wicket 7 to Wicket 10.
 
-* [GEOS-11275](https://osgeo-org.atlassian.net/browse/GEOS-11275) Wicket 9: This is the last version that is compatible with spring-framework 5
+* Wicket 9: This is the last version that is compatible with spring-framework 5
 * Wicket 10: This is the version required for spring-framework 6
 
 Reference: https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+10.0
+
+Activity:
+
+* [GEOS-11275](https://osgeo-org.atlassian.net/browse/GEOS-11275) Wicket 9 Upgrade
 
 # commons-file upload
 
