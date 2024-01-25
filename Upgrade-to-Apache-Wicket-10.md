@@ -30,6 +30,9 @@ Can we target 2.25.x release cycle?
 
 # Sponsorship
 # Offers of assistance
+
+Tester available: Peter Smythe
+
 # Discussion
 
 Draft PR in progress: https://github.com/geoserver/geoserver/pull/7154
