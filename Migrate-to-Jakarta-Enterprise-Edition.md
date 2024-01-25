@@ -31,3 +31,5 @@ In planning
 * Roar Brænden - roar.brenden.no@gmail.com 
 
 # Discussion
+
+See Phase I - IV milestones in https://github.com/geoserver/geoserver/wiki/Jakarta-EE
