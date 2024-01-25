@@ -5,9 +5,9 @@ GeoServer is a Java Web Application comprised of a number of “servlets” that
 With the change to Jakarta Enterprise Edition we expect a number of compatibility issues:
 
 * The charts extension is based on [eastwood charts](https://www.jfree.org/eastwood/) last updated in 2008.
-* * This library is not compatible with Jakarta Enterprise Edition and will need to be replaced.
+  * This library is not compatible with Jakarta Enterprise Edition and will need to be replaced.
 * mapfish-print-v2
-* * This library is not compatible with Jakarta Enterprise Edition and will need to be updated or replaced.
+  * This library is not compatible with Jakarta Enterprise Edition and will need to be updated or replaced.
 
 Application Servers that support Jakarta Enterprise Edition:
 
