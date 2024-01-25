@@ -16,32 +16,32 @@ This activity is **REQUIRED IN THE TIMELINE DESCRIBED** in order to keep GeoServ
 
 Here are the major updates required:
 
-Phase I
+| Phase I  | Activity            | Notes             |
+| -------- | ------------------- | ----------------- |
+| [GEOS-11275](https://osgeo-org.atlassian.net/browse/GEOS-11275) | 1.1. [Wicket](#wicket) 7 --> 9 | simplifies updating to Wicket 10 |
+|         | 1.2 [ImageN](#imagen) 1.0 | requires test-cases be written |
+|         | 1.3 JAI --> [ImageN](#imagen) 1.0 |    |
 
-* 1.1. [Wicket](#wicket) 7 --> 9 (simplifies updating to Wicket 10)
-* 1.2. [ImageN](#imagen) 1.0 (requires test-cases be written)
-* 1.3. JAI --> [ImageN](#imagen) 1.0
+| Phase II | Activity            | Notes             |
+| -------- | ------------------- | ----------------- |
+|          | 2.1 [Java](#java) 17 minimum | required for spring-framework-6 update         | 
+| [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271) | 2.2 [Spring Security](#spring-security) 5.8 | Prepare for updating to spring-security 6 |
+| [GEOS-11272](https://osgeo-org.atlassian.net/browse/GEOS-11272) | 2.3 [OAuth Client Replacement](#spring-security-oauth-replacement) | replaces oauth and keycloak plugins     |
+|            | 2.4 [wiremock update](#wiremock-update) | required for Java 17 |
 
-Phase II - Deadline October 2024 Java 11 EOL
+| Phase III | Activity            | Notes             |
+| --------- | ------------------- | ----------------- | 
+|           | 3.1 [Spring Framework](#spring-framework) 6 | December 2024 Spring-Framework 5.3 EOL |
+|           | 3.2 [Wicket](wicket) 10 | required for spring-framework-6 |
+|           | 3.3 [Jakarta Enterprise Edition](#jakarata-enterprise-edition) 10 |  required for spring-framework-6 |
+|           | 3.4 [Tomcat](#tomcat) 10.1 | Jakarta EE application server |
+|           | 3.5 [Jetty](#jetty) 12 | Jakarta EE application server |
+|           | 3.6 [commons-file upload](#commons-file-upload) | |
 
-* 2.1 [Java](#java) 17 minimum (Java 11 reaches end-of-life in [Oct 2024](https://adoptium.net/support/))
-* 2.2 [Spring Security](#spring-security) 5.8 (simplifies updating to spring-security 6) 
-* 2.3 [Spring Security OAuth Replacement](#spring-security-oauth-replacement)
-* 2.4 [wiremock update](#wiremock-update)
- 
-Phase III - Deadline December 2024 Spring-Framework 5.3 EOL
-
-* 3.1. [Spring Framework](#spring-framework) 6
-* 3.2. [Wicket](wicket) 10
-* 3.3. [Jakarta Enterprise Edition](#jakarata-enterprise-edition) 10
-* 3.4. [Tomcat](#tomcat) 10.1
-* 3.5. [Jetty](#jetty) 12
-* 3.6. [commons-file upload](#commons-file-upload)
-
-Phase IV:
-
-* 4.1 Optional: [charts replacement](#charts-replacement)
-* 4.1 Optional: [Glassfish](#glassfish)
+| Phase IV  | Activity            | Notes             |
+| --------- | ------------------- | ----------------- | 
+|           | 4.1 Optional: [charts replacement](#charts-replacement) |     |
+|           | 4.1 Optional: [Glassfish](#glassfish) | Jakarta reference environment |
 
 This page gathers notes on what work will be required to migrate to Jakarta EE. When we have an opportunity to make this transition this page will be used as reference material for one or more proposals.
 
@@ -95,12 +95,15 @@ Reference:
 
 Spring-security library is driven by choice of spring-core above.
 
-* [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271) Upgrade spring-security to 5.8
-  
-  
+* Upgrade spring-security to 5.8
+
   The upgrade to spring-security 5.8 is designed as a stepping stone before jumping to 6
 
 * spring-security 6 is compatible with spring-framework 6 above
+
+Activity:
+
+* [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271)
 
 ## spring-security-oauth replacement
 
