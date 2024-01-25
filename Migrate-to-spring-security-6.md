@@ -20,6 +20,7 @@ Starting with 5.8
 
 # Outstanding tasks
 
+* [ ] Upgrade to 5.8 - started
 * [ ] Upgrade 5.8 to 6
 
 # Sponsorship
