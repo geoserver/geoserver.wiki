@@ -7,7 +7,7 @@ Contents:
 * [[Proposals]]
 * [[Release-Schedule]]
 * [[GSOC Ideas]]
-* [[Maintenance-&-Roadmap]]
+* [[Maintenance & Roadmap]]
 * [[Sponsor]]
 
 ## Wiki Tips and Instructions
