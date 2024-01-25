@@ -4,5 +4,8 @@ These people are not necessarily developers familiar with GeoServer's code base,
 | Name | Email | GitHub | Preferred projects |
 | -- | -- | -- | -- |
 | Peter Smythe | gs@smythe.co.za | https://github.com/petersmythe | Wicket 10 |
+| Krishna Lodha | krishnaglodha@gmail.com | | | 
+| Marcus Lingenfelder | marcus.lingenfelder@forst.bwl.de | | | 
+
 
 
