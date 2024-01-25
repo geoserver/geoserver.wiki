@@ -6,10 +6,10 @@ This library has received considerable investment from our community with GeoSol
 
 We have been planning for this migration for some time:
 
-1. Boundless worked with LocationTech to outline the creation of a new “Raster Processing Engine” library (with estimate of 50k). This library was planned after assessing alternatives in the Java ecosystem (nothing matched JAI on-demand capabilities required for geospatial content).
-1. LocationTech was able to contact Oracle, resulting in the source code being donated to the Eclipse Foundation as the [ImageN](https://projects.eclipse.org/projects/technology.imagen) project (consider that a 00k savings)
-1. Jody has worked on this project as a background activity when unemployed and the source code now compiles in a modern environment with documentation migrated to markdown (consider that at 5k savings)
-1. However test cases were not provided with the code donation (estimate 5k work remaining)
+1. Boundless worked with LocationTech to outline the creation of a new “Raster Processing Engine” library (with estimate of $150k). This library was planned after assessing alternatives in the Java ecosystem (nothing matched JAI on-demand capabilities required for geospatial content).
+1. LocationTech was able to contact Oracle, resulting in the source code being donated to the Eclipse Foundation as the [ImageN](https://projects.eclipse.org/projects/technology.imagen) project (consider that a $100k savings)
+1. Jody has worked on this project as a background activity when unemployed and the source code now compiles in a modern environment with documentation migrated to markdown (consider that at $25k savings)
+1. However test cases were not provided with the code donation (estimate $25k work remaining)
 
 Once this library is ready:
 
