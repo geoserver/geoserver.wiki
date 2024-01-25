@@ -27,4 +27,7 @@ In planning
 # Outstanding tasks
 # Sponsorship
 # Offers of assistance
+
+* Roar Brænden - roar.brenden.no@gmail.com 
+
 # Discussion
