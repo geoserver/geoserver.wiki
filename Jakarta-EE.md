@@ -27,7 +27,7 @@ Here are the major updates required:
 |          | 2.1 [Java](#java) 17 minimum | required for spring-framework-6 update         | 
 | [GEOS-11271](https://osgeo-org.atlassian.net/browse/GEOS-11271) | 2.2 [Spring Security](#spring-security) 5.8 | Prepare for updating to spring-security 6 |
 | [GEOS-11272](https://osgeo-org.atlassian.net/browse/GEOS-11272) | 2.3 [OAuth Client Replacement](#spring-security-oauth-replacement) | replaces oauth and keycloak plugins     |
-|            | 2.4 [wiremock update](#wiremock-update) | required for Java 17 |
+|            | 2.4 [wiremock 3 update](#wiremock-update) | required for Java 17 |
 
 | Phase III | Activity            | Notes             |
 | --------- | ------------------- | ----------------- | 
@@ -125,7 +125,7 @@ The associated GeoServer module will need to be removed, and integration testing
 
 Wicket is the user-interface framework used by GeoServer. Updating Wicket in the past has required a team effort. It is preferable to do smaller updates rather than jumping straight from Wicket 7 to Wicket 10.
 
-* Wicket 9: This is the last version that is compatible with spring-framework 5
+* [GEOS-11275](https://osgeo-org.atlassian.net/browse/GEOS-11275) Wicket 9: This is the last version that is compatible with spring-framework 5
 * Wicket 10: This is the version required for spring-framework 6
 
 Reference: https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+10.0
