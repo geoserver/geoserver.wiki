@@ -9,7 +9,7 @@ Use of [spring-framework 6](Migrate-to-spring-framework-6) and above requires th
 
 # Lead developer
 
-* Upgrade spring-security to 5.8
+### Upgrade spring-security to 5.8
 
 Andreas Watermeyer - andreas.watermeyer@its-digital.de
 
