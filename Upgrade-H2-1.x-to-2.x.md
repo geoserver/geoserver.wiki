@@ -15,3 +15,39 @@ Consider:
 * NetCDF indexes (one per NetCDF file used by GeoServer)
 
 This activity will require careful coordination across a number of projects.
+
+# Removing gt-h2-jdbc dependency
+
+## core modules
+
+* [x] removed H2 from core modules, replaced by HSQLDB.
+
+test dependencies:
+
+* [ ] main
+* [ ] wms
+* [ ] wfs
+* [ ] web/core
+* [ ] restconfig-wfs
+* [ ] restconfig-wcs
+* [ ] restconfig
+
+## extensions:
+
+* [ ] importer
+* [ ] h2
+
+test dependencies:
+
+* [ ] wps-core,  wps-jdbc
+
+## community modules
+
+* [ ] ogcapi-image, ogcapi-changeset
+
+community module test dependencies:
+
+* [ ] backup-restore
+* [ ] cog
+* [ ] importer-jdbc
+* [ ] web-osgeo, osgeo-service, osgeo-rest, osgeo-core
