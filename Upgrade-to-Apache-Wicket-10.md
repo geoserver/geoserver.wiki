@@ -10,7 +10,7 @@ The use of Jakarta Enterprise Edition requires the use of Apache Wicket 10.
 
 # Lead developer
 
-Brad Hards - https://github.com/bradh - bradh@frogmouth.net
+Brad Hards - https://github.com/bradh
 
 # Repo/branch
 
