@@ -35,4 +35,5 @@ Tester available: Peter Smythe
 
 # Discussion
 
+Jira issue: https://osgeo-org.atlassian.net/jira/software/c/projects/GEOS/issues/GEOS-11275  
 Draft PR in progress: https://github.com/geoserver/geoserver/pull/7154
