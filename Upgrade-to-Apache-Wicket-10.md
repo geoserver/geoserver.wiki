@@ -20,11 +20,11 @@ https://github.com/bradh/geoserver/tree/wicket8
 
 In progress
 
-Can we target 2.25.x release cycle?
+Can we target 2.25.x release cycle? Unlikely.
 
 # Outstanding tasks
 
-* [ ] complete the changes to remove inline styles and script from each page
+* [ ] complete the changes to remove inline styles and script from each page.  Grep for "TODO WICKET8" (or 9), there are about 110 files that still need work. 
 * [ ] release a milestone release (or use a nightly build)
 * [ ] recruit user-list and volunteers to do A/B testing of each and every page
 
