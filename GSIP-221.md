@@ -103,6 +103,8 @@ Q: Can the theme integrate better with geoserver.org website
 
 Yes, but we should keep in mind light and dark mode functionality.
 
+See the preview above for the improvement based on this question. 
+
 Q: Markdown limitations?
 
 1. The sphinx-build system supported had inline-directives which have no markdown equivalent. These will need to be addressed with a writing guide.
@@ -116,6 +118,8 @@ Q: Markdown limitations?
    | **`monospace-strong`**   | file                        |
 
    The above mapping are baked into the translation script use for content conversion.
+
+   Here is writing guide provided to core-geonetwork project: [Markdown](https://docs.geonetwork-opensource.org/4.2/devel/docs/markdown/#user-interface-components) (GeoNetwork Developer Guide)
 
 2. Substiutions are not supported in markdown, the mkdocs-macros-plugin can be used 
    
@@ -132,6 +136,8 @@ Q: Markdown limitations?
    ```
    Download the extension here - :download_extension:`geopkg-output`
    ```
+   
+   I am attempting to recreate this with the macro plugin.
 
 4. Directives that made linking between documentation pages easy will need to be handled by relative links.
    
@@ -176,6 +182,17 @@ Q: Markdown limitations?
            docker run -it -p8080:8080 docker.osgeo.org/geoserver:2.25.x
            ```
    ```
+
+6. Downloads are important to ensure docs use examples form the codebase.
+   
+   I cannot determine a good way allow mkdocs to have relative links into the wider code base.
+   
+   * Some kind of automation is needed to stage files into download folders alongside the docs, or into a static folder
+   * I do not wish to duplicate these files in version control, but it may be worth it to allow documentation to build independently
+   * Automation in the build.xml file would integrate well into maven build, but impact independent build of documentation
+   * Automation at the mkdocs level (some kind of plugin) would allow for independent build of documentation
+   
+   reference: [stack exchange](https://stackoverflow.com/questions/76275641/mkdocs-how-to-attach-a-downloadable-file)
 
 ## Voting
 
