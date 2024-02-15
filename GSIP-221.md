@@ -185,13 +185,12 @@ Q: Markdown limitations?
 
 6. Downloads are important to ensure docs use examples form the codebase.
    
-   I cannot determine a good way allow mkdocs to have relative links into the wider code base.
+   I updated the script to produce `download/download.txt` file for when a download referenced a file from the codebase.
    
-   * Some kind of automation is needed to stage files into download folders alongside the docs, or into a static folder
-   * I do not wish to duplicate these files in version control, but it may be worth it to allow documentation to build independently
-   * Automation in the build.xml file would integrate well into maven build, but impact independent build of documentation
-   * Automation at the mkdocs level (some kind of plugin) would allow for independent build of documentation
+I added an mkdocs build hook, that search for download.txt files and copy the files if required.
    
+   The use of `download/.gitignore` to prevent content being duplicated. 
+      
    reference: [stack exchange](https://stackoverflow.com/questions/76275641/mkdocs-how-to-attach-a-downloadable-file)
 
 ## Voting
