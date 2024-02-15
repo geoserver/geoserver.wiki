@@ -187,11 +187,9 @@ Q: Markdown limitations?
    
    I updated the script to produce `download/download.txt` file for when a download referenced a file from the codebase.
    
-I added an mkdocs build hook, that search for download.txt files and copy the files if required.
+   I added an mkdocs build hook, that search for download.txt files and copy the files if required.
    
-   The use of `download/.gitignore` to prevent content being duplicated. 
-      
-   reference: [stack exchange](https://stackoverflow.com/questions/76275641/mkdocs-how-to-attach-a-downloadable-file)
+   The use of `download/.gitignore` recommended to prevent content being duplicated. 
 
 ## Voting
 
