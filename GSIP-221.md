@@ -137,7 +137,11 @@ Q: Markdown limitations?
    Download the extension here - :download_extension:`geopkg-output`
    ```
    
-   I am attempting to recreate this with the macro plugin.
+   Here an example of recreating this with the macro plugin:
+   
+   ```
+   https://sourceforge.net/projects/geoserver/files/GeoServer/{{ release }}/geoserver-{{ release }}-%s.zip|geoserver-{{ release }}-%s.zip
+   ```
 
 4. Directives that made linking between documentation pages easy will need to be handled by relative links.
    
@@ -190,6 +194,32 @@ Q: Markdown limitations?
    I added an mkdocs build hook, that search for download.txt files and copy the files if required.
    
    The use of `download/.gitignore` recommended to prevent content being duplicated. 
+
+   ```
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/GEOSERVER_DEVELOPER_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/IMPORTER_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/VERBOSE_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/PRODUCTION_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/QUIET_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/GEOTOOLS_DEVELOPER_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/configuration/download/DEFAULT_LOGGING.xml
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/introduction/download/NOTICE.md
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/introduction/download/apache-2.0.md
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/introduction/download/GPL.md
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/introduction/download/apache-1.1.md
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/introduction/download/epl-1.0.md
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/collection.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/functions.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/collection_include.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/landingPage.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/getfeature-empty.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/getfeature-header.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/queryables.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/collections.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/getfeature-content.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/getfeature-complex-content.ftl
+   Download /Users/jgarnett/dev/geoserver/geoserver/doc/en/user/docs/community/ogc-api/features/download/getfeature-footer.ftl
+   ```
 
 ## Voting
 
