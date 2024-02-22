@@ -33,7 +33,7 @@ This proposal is for all active branches (GeoServer 2.25, 2.24.x, 2.23.x).
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
