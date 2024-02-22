@@ -4,7 +4,7 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 
 The following projects have been taken from https://geoserver.org/behind+the+scenes/2024/01/03/roadmap.html.  Please visit each project's wiki page to coordinate the activity.
 
-* [[Migrate documentation to mkdocs]]
+* [[Migrate documentation to mkdocs]] `<-- **Needs ordinary users to review!**
 * [[Migrate to spring-framework-6]]
 * [[Migrate to spring-security 6]]
 * [[Remove spring-security-oauth plugin]]
