@@ -18,6 +18,27 @@ Preview: https://jodygarnett.github.io/geoserver/
 PR needs reviewing
 
 # Outstanding tasks
+
+## Sections fully reviewed:
+
+* [ ] Introduction
+* [ ] Installation
+* [ ] Getting started
+* [ ] Web administration interface
+* [ ] Data management
+* [ ] Styling
+* [ ] Services
+* [ ] Filtering
+* [ ] Server configuration
+* [ ] GeoServer data directory
+* [ ] Running in a production environment
+* [ ] REST
+* [ ] Security
+* [ ] GeoWebCache
+* [ ] Extensions
+* [ ] Community modules
+* [ ] Tutorials
+
 # Sponsorship
 # Offers of assistance
 # Discussion
