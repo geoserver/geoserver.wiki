@@ -238,7 +238,7 @@ Project Steering Committee:
 Community support:
 
 * Krishna Lodha +1 (initial motion)
-* Peter Smith +1)
+* Peter Smythe +1)
 ## Links
 
 * https://osgeo-org.atlassian.net/browse/GEOS-11221
