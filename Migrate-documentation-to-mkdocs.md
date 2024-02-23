@@ -19,25 +19,7 @@ PR needs reviewing
 
 # Outstanding tasks
 
-## Sections fully reviewed:
-
-* [ ] Introduction
-* [ ] Installation
-* [ ] Getting started
-* [ ] Web administration interface
-* [ ] Data management
-* [ ] Styling
-* [ ] Services
-* [ ] Filtering
-* [ ] Server configuration
-* [ ] GeoServer data directory
-* [ ] Running in a production environment
-* [ ] REST
-* [ ] Security
-* [ ] GeoWebCache
-* [ ] Extensions
-* [ ] Community modules
-* [ ] Tutorials
+Please use the tracking spreadsheet: https://docs.google.com/spreadsheets/d/1HMqUpTirEwwSQfeNYikPjU0aFMl0-W4Xj44cg8V_VJA/edit?usp=sharing - request edit access
 
 # Sponsorship
 # Offers of assistance
