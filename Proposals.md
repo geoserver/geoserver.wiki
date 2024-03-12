@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* TBD
+* * [GSIP-221 - Raster Attribute Table](GSIP-222)
 
 Active Proposals
 ================
