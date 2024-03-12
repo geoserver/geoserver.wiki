@@ -1,4 +1,4 @@
-# GSIP 222 - Promote RAT to extension
+# GSIP 222 - Promote Raster Attribute Table module to extension
 
 ## Overview
 
