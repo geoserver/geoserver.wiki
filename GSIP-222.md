@@ -57,7 +57,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 5. The module has no IP violations
 
-   * [x] The code was developed by Andrea Aime.
+   * [x] The code was developed by Andrea Aime from scratch.
 
 6. The module has a page in the user manual
 
