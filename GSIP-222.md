@@ -68,6 +68,8 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
    * [x] OSGeo CLA signed
 
 
+Finally, while not on the checklist, the module passes the QA procedure.
+
 ## Voting
 
 Project Steering Committee:
