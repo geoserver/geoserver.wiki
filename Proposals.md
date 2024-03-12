@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-222 - Raster Attribute Table](GSIP-222)
+* [GSIP-222 - Promote Raster Attribute Table module to extension](GSIP-222)
 
 Active Proposals
 ================
