@@ -74,15 +74,16 @@ Finally, while not on the checklist, the module passes the QA checks.
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: +0
-* Ian Turton: +1
-* Jody Garnett: +0
-* Jukka Rahkonen: +1
+* Alessio Fabiani: +0
+* Andrea Aime: +1
+* Ian Turton: 
+* Jody Garnett: +1
+* Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: +1
-* Torben Barsballe: 
-* Nuno Oliveira: +0
+* Simone Giannecchini: 
+* Torben Barsballe:  +1
+* Nuno Oliveira:
+* Peter Smythe: +1
 
 ## Links
 
