@@ -6,6 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP-222 - Promote Raster Attribute Table module to extension](GSIP-222)
+* [GSIP-223 - Community module graduation, amending generality rule](GSIP-223)
 
 Active Proposals
 ================
