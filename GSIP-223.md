@@ -48,9 +48,9 @@ The proposal includes feedback from the geoserver-devel list and the PSC meeting
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +1
+* Andrea Aime: +1 (initial motion)
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
