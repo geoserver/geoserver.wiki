@@ -47,7 +47,7 @@ Amend the guidance to acknowledge the role of participating organizations while 
 > 
 >   Corporate contributor agreement to authorize employees to work on project. May also be used as a software grant to donate software to the project.
 > 
-> GeoServer recognizes that organizations of all shapes and sizes support our project with in-kind participation of their employees.
+> GeoServer is grateful that organizations of all shapes and sizes support our project with in-kind participation of their employees.
 > Extending commit access is made to individuals directly based on their expertise demonstrated over time.
 
 ### Backwards Compatibility
