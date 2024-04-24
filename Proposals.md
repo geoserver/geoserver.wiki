@@ -5,7 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-224 - Individual contributor clarification](GSIP-224) 
 * [GSIP-222 - Promote Raster Attribute Table module to extension](GSIP-222)
 * [GSIP-223 - Community module graduation, amending generality rule](GSIP-223)
 
@@ -22,6 +21,10 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.26
+
+* [GSIP-224 - Individual contributor clarification](GSIP-224) 
 
 GeoServer 2.24
 
