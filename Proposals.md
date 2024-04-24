@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* No proposals under discussion
+* [GSIP-225 - Migrate geoserver-users from SourceForge to discourse](GSIP-225)
 
 Active Proposals
 ================
