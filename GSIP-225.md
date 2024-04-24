@@ -30,13 +30,20 @@ Offer forum for geoserver-users discussion and questions, while maintaining emai
 
 ## Proposal
 
-1. Setup a geoserver-users@discourse.osgeo.org group, email workflow will be maintained via new email address.
-2. Initial content obtain via export of SourceForge mbox to preserve project history
-3. Update website [GeoServer Community](https://geoserver.org/comm/) instructions.
-4. During transition the SourceForge email list footer will provide instructions on how to change.
+1. Setup https://discourse.osgeo.org/c/geoserver-users discourse.
+
+    Initial content obtain via export of SourceForge mbox to preserve project history (although SourceForge strips exact email address to respect privacy laws).
+    
+    Associate a user geoserver-users@osgeo.org with the group, so that email sent to this address is added to the discourse group. This preserves the email list workflow.
+
+2. Update website [GeoServer Community](https://geoserver.org/comm/) instructions.
+   
+    Instructions should cover our code of conduct, use of geoserver-users, and how to sign up as an email list.
+
+3. During transition the SourceForge email list footer will provide instructions on how to change.
    
    > This mailing list has moved to https://discourse.osgeo.org/c/geoserver-users
-   > You may 
+   > Visit https://geoserver.org/comm/ for instructions on our new forum, and use of geoserver-users@osgeo.org as an email list. 
 
 5. The SourceForge email list will be archived after 1-2 months, corresponding with release of GeoServer 2.26.0 for maximum visibility.
    
@@ -48,7 +55,8 @@ Existing subscribers of geoserver-users@sourceforge.net will need to subscribe t
 
 ## Feedback
 
-* This proposal improves geoserver-users accessibility, but does change the story for *engagement* by existing developers, or *attracting* additional developer resources
+* This proposal improves geoserver-users accessibility, but does change the story for *engagement* by existing developers, or *attracting* additional developer resources.
+* OSM took about a month to make the [transition](https://lists.openstreetmap.org/pipermail/talk/2024-March/date.html0. 
 * [How do I use Discourse via email](https://discourse.mozilla.org/t/how-do-i-use-discourse-via-email/15279)
 * Does it really matter about a forum? Well [gis.stackexchange.com #geoserver](https://gis.stackexchange.com/questions/tagged/geoserver) has similar level of activity to geoserver-users email list.
 
@@ -69,5 +77,6 @@ Project Steering Committee:
 
 ## Links
 
-* https://discourse.staging.osgeo.org/c/geoserver-users if you wish to try the forum experience 
+* Staging: https://discourse.staging.osgeo.org/c/geoserver-users if you wish to preview the forum experience.
+* Staging group: https://discourse.staging.osgeo.org/g/geoserver-users join this group if you wish to preview the email experience.
 * [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
