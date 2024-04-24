@@ -47,11 +47,11 @@ Offer forum for geoserver-users discussion and questions, while maintaining emai
 
 5. The SourceForge email list will be archived after 1-2 months, corresponding with release of GeoServer 2.26.0 for maximum visibility.
    
-   At this time a second import of the SourceForge mbox will occur collecting the diff of any email sent during the transition period.
+   At this time the SourceForge email list will be archived, and a second import of the SourceForge mbox will occur collecting a diff of any email sent during the transition period.
 
 ### Backwards Compatibility
 
-Existing subscribers of geoserver-users@sourceforge.net will need to subscribe to geoserver-users@discourse.osgeo.org in order to retain email experience.
+Existing subscribers of geoserver-users@sourceforge.net will need to join https://discourse.staging.osgeo.org/g/geoserver-users group to send/recieve email from geoserver-users@osgeo.org as an email list.
 
 ## Feedback
 
