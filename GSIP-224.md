@@ -72,3 +72,7 @@ Project Steering Committee:
 * Torben Barsballe: +1
 * Nuno Oliveira: 
 * Peter Smythe: +1
+
+## Reference
+
+* https://osgeo-org.atlassian.net/browse/GEOS-11375
