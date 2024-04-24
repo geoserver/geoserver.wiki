@@ -4,6 +4,8 @@
 
 Migrate geoserver-users email list to [discourse.osgeo.org](https://discourse.osgeo.org/) group.
 
+<img width="1349" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/c3179cfd-408d-47be-8324-7f77edbd134a">
+
 ### Proposed By
 
 Jody Garnett
