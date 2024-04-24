@@ -15,7 +15,7 @@ Jody Garnett (GeoCat)
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -56,19 +56,19 @@ No backwards compatibility issues.
 
 ## Feedback
 
-None provided.
+* make it clear we are grateful for companies and organizations contributing 
 
 ## Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: 
-* Ian Turton:
+* Ian Turton: +1
 * Jody Garnett: +1 (initial motion)
 * Jukka Rahkonen: 
 * Kevin Smith:
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 * Torben Barsballe: +1
 * Nuno Oliveira: 
-* Peter Smythe: 
+* Peter Smythe: +1
