@@ -25,7 +25,7 @@ public release.
 
 GeoServer 2.26
 
-* [GSIP-224 - Individual contributor clarification](GSIP-224) 
+* [GSIP-224 - Individual contributor clarification](GSIP-224)
 
 GeoServer 2.24
 
