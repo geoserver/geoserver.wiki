@@ -4,7 +4,8 @@
 
 Migrate geoserver-users email list to [discourse.osgeo.org](https://discourse.osgeo.org/) group.
 
-<img width="1349" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/c3179cfd-408d-47be-8324-7f77edbd134a">
+<img width="1096" alt="image" src="https://github.com/geoserver/geoserver/assets/629681/a1c0ac64-9a14-40f3-87f4-d0fe36719e04">
+
 
 ### Proposed By
 
@@ -61,6 +62,13 @@ Existing subscribers of geoserver-users@sourceforge.net will need to join https:
 * OSM took about a month to make the [transition](https://lists.openstreetmap.org/pipermail/talk/2024-March/date.html0. 
 * [How do I use Discourse via email](https://discourse.mozilla.org/t/how-do-i-use-discourse-via-email/15279)
 * Does it really matter about a forum? Well [gis.stackexchange.com #geoserver](https://gis.stackexchange.com/questions/tagged/geoserver) has similar level of activity to geoserver-users email list.
+* [osgeo discourse option for mailing list / forum](https://sourceforge.net/p/geoserver/mailman/message/58719736/)
+* [GeoServer PSC Meeting notes April 23 2024](https://sourceforge.net/p/geoserver/mailman/message/58763893/)
+* [GeoTools / GeoServer PMC meeting - 2024-02-27](https://sourceforge.net/p/geoserver/mailman/message/58719240/)
+* [GeoServer PSC Meeting 2024-02-13](https://sourceforge.net/p/geoserver/mailman/message/58737812/)
+* [GeoServer PSC Meeting 2024-01-16 Notes](https://sourceforge.net/p/geoserver/mailman/message/58725260/)
+
+
 
 ## Voting
 
@@ -79,6 +87,6 @@ Project Steering Committee:
 
 ## Links
 
+* System Admin Committee: https://trac.osgeo.org/osgeo/ticket/3104
 * Staging: https://discourse.staging.osgeo.org/c/geoserver-users if you wish to preview the forum experience.
 * Staging group: https://discourse.staging.osgeo.org/g/geoserver-users join this group if you wish to preview the email experience.
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
