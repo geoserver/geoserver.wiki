@@ -59,7 +59,7 @@ Existing subscribers of geoserver-users@sourceforge.net will need to join https:
 ## Feedback
 
 * This proposal improves geoserver-users accessibility, but does change the story for *engagement* by existing developers, or *attracting* additional developer resources.
-* OSM took about a month to make the [transition](https://lists.openstreetmap.org/pipermail/talk/2024-March/date.html0. 
+* OSM took about a month to make the [transition](https://lists.openstreetmap.org/pipermail/talk/2024-March/date.html). 
 * [How do I use Discourse via email](https://discourse.mozilla.org/t/how-do-i-use-discourse-via-email/15279)
 * Does it really matter about a forum? Well [gis.stackexchange.com #geoserver](https://gis.stackexchange.com/questions/tagged/geoserver) has similar level of activity to geoserver-users email list.
 * [osgeo discourse option for mailing list / forum](https://sourceforge.net/p/geoserver/mailman/message/58719736/)
