@@ -61,7 +61,11 @@ Existing subscribers of geoserver-users@sourceforge.net will need to join https:
 * This proposal improves geoserver-users accessibility, but does change the story for *engagement* by existing developers, or *attracting* additional developer resources.
 * OSM took about a month to make the [transition](https://lists.openstreetmap.org/pipermail/talk/2024-March/date.html). 
 * [How do I use Discourse via email](https://discourse.mozilla.org/t/how-do-i-use-discourse-via-email/15279)
-* Does it really matter about a forum? Well [gis.stackexchange.com #geoserver](https://gis.stackexchange.com/questions/tagged/geoserver) has similar level of activity to geoserver-users email list.
+* Does it really matter about a forum?
+  
+  * The [geoserver-users](https://sourceforge.net/p/geoserver/mailman/geoserver-users/) email list has 961 subscribers / 6,1577 messages presently, while
+  * [gis.stackexchange.com #geoserver](https://gis.stackexchange.com/questions/tagged/geoserver) has similar level of activity with 5,890 "questions".
+
 * [osgeo discourse option for mailing list / forum](https://sourceforge.net/p/geoserver/mailman/message/58719736/)
 * [GeoServer PSC Meeting notes April 23 2024](https://sourceforge.net/p/geoserver/mailman/message/58763893/)
 * [GeoTools / GeoServer PMC meeting - 2024-02-27](https://sourceforge.net/p/geoserver/mailman/message/58719240/)
