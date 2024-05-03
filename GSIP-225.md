@@ -79,12 +79,12 @@ Existing subscribers of geoserver-users@sourceforge.net will need to join https:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Andrea Aime: +1
+* Ian Turton: +0
 * Jody Garnett: +1 Initial Motion
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
 * Nuno Oliveira:
 * Peter Smythe: 
