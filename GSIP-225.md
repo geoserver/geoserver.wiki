@@ -18,7 +18,7 @@ This proposal is for GeoServer 2.26.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -94,3 +94,5 @@ Project Steering Committee:
 * System Admin Committee: https://trac.osgeo.org/osgeo/ticket/3104
 * Staging: https://discourse.staging.osgeo.org/c/geoserver-users if you wish to preview the forum experience.
 * Staging group: https://discourse.staging.osgeo.org/g/geoserver-users join this group if you wish to preview the email experience.
+* [Mastodon advice and encouragement](https://fosstodon.org/@geoserver/112367510772585467)
+ 
