@@ -12,13 +12,13 @@ Andrea Aime
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.25.0 with the intent to backport the module to 2.24.x
+This proposal is for GeoServer 2.25.0 with the intent to backport the module to 2.24.x.
 
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
