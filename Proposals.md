@@ -12,7 +12,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP-221 - MkDocs](GSIP-221)
-* [GSIP-222 - Promote Raster Attribute Table module to extension](GSIP-222)
 * [GSIP-225 - Migrate geoserver-users from SourceForge to discourse](GSIP-225)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
@@ -25,8 +24,9 @@ public release.
 
 GeoServer 2.26
 
-* [GSIP-224 - Individual contributor clarification](GSIP-224)
 * [GSIP-223 - Community module graduation, amending generality rule](GSIP-223)
+* [GSIP-224 - Individual contributor clarification](GSIP-224)
+* [GSIP-222 - Promote Raster Attribute Table module to extension](GSIP-222)
 
 GeoServer 2.24
 
