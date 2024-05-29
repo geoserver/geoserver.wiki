@@ -1,4 +1,4 @@
-This page assumes you want to ask for a bug fix, improvement or new feature in GeoServer (or GeoTools), describes what expectations you should have, and how to proceed for its successful integration into the code base.
+This page assumes you want to ask for a bug fix, improvement or new feature in GeoServer (or GeoTools, GeoWebCache, JAI-EXT or ImageIO-EXT), describes what expectations you should have, and how to proceed for its successful integration into the code base.
 
 ## Asking for a fix/feature/improvement
 
