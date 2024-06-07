@@ -34,7 +34,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2024-09-18  | 32.0            | 2.26.0           | 1.26.0        | ?                          | stable release
 2024-09-02  | 32-RC           | 2.26-RC          | 1.26-RC       | Andrea Aime                | release candidate
 2024-08-18  | 30.5            | 2.24.5           | 1.24.5        | ?                          | archive release
-2024-07-18  | 31.2            | 2.25.2           | 1.25.2        | ?                          | stable release
+2024-07-18  | 31.2            | 2.25.2           | 1.25.2        | Jody                       | stable release
 2024-06-18  | 30.4            | 2.24.4           | 1.24.4        | Peter                      | maintenance release
 2024-05-18  | 31.1            | 2.25.1           | 1.25.1        | Jody                       | stable release
 2024-04-18  | 30.3            | 2.24.3           | 1.24.3        | Andrea Aime                | maintenance release
