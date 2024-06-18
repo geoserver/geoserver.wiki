@@ -1,4 +1,4 @@
-# WHY? email
+# Announcement email
 
 The GeoTools/GeoServer email lists have been run on SourceForge/mailman for over 20 years now, but most OSGeo discussions are moving towards a web-based forum platform now.  This is Discourse, where we can discuss GeoServer alongside other OSGeo projects such as QGIS, PostGIS, pgRouting, etc. and create Local Chapters too.  And yes, it's 100% FOSS, of course.
 
@@ -41,9 +41,12 @@ Take a look around, but stop in at https://discourse.osgeo.org/t/welcome-to-osge
 
 # Update email footer
 
-This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users Visit https://geoserver.org/comm/ for instructions on our new forum, and use of geoserver-users@osgeo.org as an email list.
+This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users.  
+Visit https://geoserver.org/comm/ for instructions on our new forum, and the use of geoserver-users@osgeo.org as an email list.
 
 # Website updates
+
+_`?` prefix means that the page only references the mailing list, so the text will need to be reviewed._
 
 * https://github.com/geotools/geotools/blob/main/README.md#mailing-lists
 * https://docs.geotools.org/latest/developer/communication.html
@@ -97,12 +100,10 @@ GeoServer
 * ?doc/en/user/source/extensions/inspire/index.rst
 * ?doc/en/user/source/filter/function_reference.rst
 * doc/en/user/source/introduction/gettinginvolved.rst
-* ....
-
 
 # Discourse pinned message
 
-Similar to email footer?
+Similar to email footer, or similar to Announcement email?
 
 # PSC actions: 
 
