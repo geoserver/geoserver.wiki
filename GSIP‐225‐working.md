@@ -38,11 +38,8 @@ This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users Vis
 # Website updates
 
 * https://github.com/geotools/geotools/blob/main/README.md#mailing-lists
-
 * https://docs.geotools.org/latest/developer/communication.html
-
 * https://geotools.org/about.html > Open Development
-
 * README.md 
 * docs/developer/communication.rst
 * ?docs/developer/conventions/code/null.rst
@@ -71,12 +68,10 @@ This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users Vis
 * pom.xml > mailingLists
 * release/src/markdown/README.md
 
-
+GeoServer
 
 * https://github.com/geoserver/geoserver/blob/main/README.md#mailing-lists
-
 * https://geoserver.org/comm/
-
 * README.md
 * SECURITY.md
 * doc/en/api/1.0.0/*****.yaml
@@ -99,6 +94,7 @@ This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users Vis
 
 # Discourse pinned message
 
+Similar to email footer?
 
 # PSC actions: 
 
