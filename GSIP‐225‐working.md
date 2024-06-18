@@ -6,13 +6,13 @@ All 20+ years of email archives will be made accessible, and you will be able to
 
 We rely on experienced users answering newer users' questions.  And we rely on interested developers extending this software suite to fulfil their novel requirements.  And we rely on an engaged PMC/PSC to develop and guide a roadmap.  In short, active participation at every level.
 
-# How to get started
+## How to get started
 
 Many of you will already have an OSGeo account, if you have participated in other mailing lists, or published a QGIS plugin for example.  A lot of you will have a GitHub account - you're half way there, because you can login via SSO.
 
 Jump right in: https://discourse.osgeo.org/ > Sign Up.  If you have an OSGeo account, click on `with LDAP` on the right hand side to populate your details on the left hand side.  Ditto for GitHub.  Create your account.
 
-# Meh, I prefer mailing lists
+## Meh, I prefer mailing lists
 
 If you want to keep on using email as the primary way of interacting with the GeoTools/GeoServer lists, you're going to have to follow these instructions, because the old SourceForge/mailman lists will be switched off in a month's time/end July 2024.
 
@@ -24,7 +24,7 @@ You will now receive notifications from geoserver-users@osgeo.org and can reply 
 
 You may also email geoserver-users@osgeo.org to start a new topic.
 
-# Next steps
+## Next steps
 
 Take a look around, but stop in at https://discourse.osgeo.org/t/welcome-to-osgeo
 
@@ -102,6 +102,6 @@ This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users Vis
 
 # PSC actions: 
 
-Create 2 new Categories: GeoTools, GeoServer
-Create subcategories: Users, Developers
-Create pinned topics within Users: Latest releases
+Create 2 new Categories: GeoTools, GeoServer  
+Create subcategories: Users, Developers  
+Create pinned topics within Users: Latest releases  
