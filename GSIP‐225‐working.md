@@ -10,7 +10,11 @@ We rely on experienced users answering newer users' questions.  And we rely on i
 
 Many of you will already have an OSGeo account, if you have participated in other mailing lists, or published a QGIS plugin for example.  A lot of you will have a GitHub account - you're half way there, because you can login via SSO.
 
-Jump right in: https://discourse.osgeo.org/ > Sign Up.  If you have an OSGeo account, click on `with LDAP` on the right hand side to populate your details on the left hand side.  Ditto for GitHub.  Create your account.
+Jump right in: https://discourse.osgeo.org/ > Sign Up.  
+
+If you have an OSGeo account, click on `with LDAP` on the right hand side to populate your details on the left hand side.  Ditto for GitHub.  Create your account.
+
+![](https://discourse.osgeo.org/uploads/default/original/2X/b/b86b7a1d955a1df2de63b0bbe0c5b7f681e3603e.png)
 
 ## Meh, I prefer mailing lists
 
@@ -18,7 +22,11 @@ If you want to keep on using email as the primary way of interacting with the Ge
 
 Log in, and navigate to GeoTools (or GeoServer) / Users (or Developers)
 
+![](https://discourse.osgeo.org/uploads/default/original/2X/6/656cc84a22490170f1b52ac843c1eadcb933e9d0.png)
+
 Click on the bell and change notifications to Watching
+
+![](https://discourse.osgeo.org/uploads/default/optimized/2X/8/8e200ecba8f7740a46cf287cdb2106b0b1ee5e36_2_1035x373.png)
 
 You will now receive notifications from geoserver-users@osgeo.org and can reply to these topics.
 
