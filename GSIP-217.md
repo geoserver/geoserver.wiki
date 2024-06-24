@@ -37,7 +37,7 @@ This proposal is for GeoServer 2.24.x, with backport of the plugin community mod
 
 * [ ] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
