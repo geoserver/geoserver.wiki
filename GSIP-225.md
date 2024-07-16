@@ -33,7 +33,7 @@ Offer forum for geoserver-users discussion and questions, while maintaining emai
 
 ## Proposal
 
-1. Setup https://discourse.osgeo.org/c/geoserver-users discourse.
+1. Setup https://discourse.osgeo.org/c/geoserver/users discourse.
 
     Initial content obtain via export of SourceForge mbox to preserve project history (although SourceForge strips exact email address to respect privacy laws).
     
