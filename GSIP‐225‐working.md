@@ -44,6 +44,10 @@ Take a look around, but stop in at https://discourse.osgeo.org/t/welcome-to-osge
 This mailing list has moved to https://discourse.osgeo.org/c/geoserver/users.  
 Visit https://geoserver.org/comm/ for instructions on our new forum, and the use of geoserver-users@osgeo.org as an email list.
 
+# Jira updates
+
+* [ ] https://osgeo-org.atlassian.net/projects/GEOS/summary refers to user list and links to SourceForge (on the same page, `Please to read this guide to learn how to best deal with this type of requests.` link needs to be corrected too.)
+
 # Website updates
 
 See PR: https://github.com/geoserver/geoserver/pull/7796
