@@ -50,7 +50,7 @@ Visit https://geoserver.org/comm/ for instructions on our new forum, and the use
 
 # Website updates
 
-See PR: https://github.com/geoserver/geoserver/pull/7796
+See PRs: https://github.com/geoserver/geoserver/pull/7796 and https://github.com/geoserver/geoserver.github.io/pull/208
 
 * https://geoserver.org/comm/ (and userlist-guidelines.html)
 * README.md
