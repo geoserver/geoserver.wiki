@@ -46,10 +46,9 @@ Visit https://geoserver.org/comm/ for instructions on our new forum, and the use
 
 # Website updates
 
-_`?` prefix means that the page only references the mailing list, so the text will need to be reviewed._
+See PR: https://github.com/geoserver/geoserver/pull/7796
 
-* https://github.com/geoserver/geoserver/blob/main/README.md#mailing-lists
-* https://geoserver.org/comm/
+* https://geoserver.org/comm/ (and userlist-guidelines.html)
 * README.md
 * SECURITY.md
 * doc/en/api/1.0.0/*****.yaml
