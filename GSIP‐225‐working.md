@@ -48,6 +48,12 @@ Visit https://geoserver.org/comm/ for instructions on our new forum, and the use
 
 * [ ] https://osgeo-org.atlassian.net/projects/GEOS/summary refers to user list and links to SourceForge (on the same page, `Please to read this guide to learn how to best deal with this type of requests.` link needs to be corrected too.)
 
+# Code updates
+
+* [ ] The GeoServer code also has references to the mailing list, these need to be found and replaced. e.g. 
+
+![image](https://github.com/user-attachments/assets/05662b82-97e3-496e-a55e-089f584496d9)
+
 # Website updates
 
 See PRs: https://github.com/geoserver/geoserver/pull/7796 and https://github.com/geoserver/geoserver.github.io/pull/208
