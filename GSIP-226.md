@@ -1,0 +1,104 @@
+# GSIP 226 - GeoServer 3
+
+## Overview
+
+The number of changes associated with the spring-framework-6 update are significant enough to warrant a new major release.
+
+### Proposed By
+
+Jody Garnett
+
+### Assigned to Release
+
+This proposal is for GeoServer 3.0.0-M0
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+The number of changes associated with the [roadma](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) spring-framework-6 update are significant enough to warrant a new major release:
+
+* Migrate to spring-framework-6, which requires changing to Jakarta Enterprise Edition (Tomcat 10 and Jetty 12)
+* Migrate to spring-security 6 necessitating the replacement of spring-security-oauth and spring-security-keycloak plugins
+* Changing to Java 17 minimum
+* Replacing our Java Advanced Imaging raster processing engine with for ImageN (mixing in JAI-Ext operators for a complete solution)
+* Updating tp Wicket 10, which will require implementing our own dialogs.
+
+We have held off making a new major release for two reasons addressed below:
+
+* Making a new major release results in a non trivial expense for those who need to do a formal configuration management procedure before updating a major version.
+
+  It has been over a decade since GeoServer 2 - we think you could do formal review. Also with the amount of change proposed an any feedback from your formal review process would be of benefit to the GeoServer project team.
+
+* Aspirational goal to only update the version number when we changed the data directory compatibility.
+  
+  While change of data directory marked the boundary between GeoServer 1 and GeoServer 2.
+  The user experience change from STRUTS to Wicket was more significantly noticed by Users.
+  
+## Proposal
+
+Assuming [crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3.html) appeal is successful the proposal is:
+
+* Change from `<major>.<minor>.<incremental>`: 2.22-M0, 2.22-RC, 2.22.0 2.22.1
+  
+  Treating `SNAPSHOT` like an incremental dot release: `2.22-SNAPSHOT`
+  
+  Tagging off the branch:
+  
+  ```
+  2.22.x: 2.22-SNAPSHOT -- 2.22-SNAPSHOT
+               \              \
+               2.22-RC        2.22.0
+  ``` 
+  
+* Change from `<major>.<minor>.<incremental>-<qualifier>`: 2.22-M0, 2.22-RC, 2.22.0 2.22.1
+
+  Handling `SNAPSHOT` as a qualifier: `2.22.0-SNAPSHOT`
+  
+  Tagging on the branch making diff between tags easier:
+  
+  ```
+  2.22.x: 2.22.0-SNAPSHOT -- 2.22.0-RC -- 2.22.0-SNAPSHOT -- 2.22.0 -- 2.22.1-SNAPSHOT
+  ``` 
+
+
+### Backwards Compatibility
+
+Data directory and configuration:
+
+* data directory structure remains unchanged
+* data object definition remains unchanged, for jdbc-config
+
+REST API changes:
+
+* http://localhost:8080/geoserver/rest/ - forwards to v1 below
+* http://localhost:8080/geoserver/rest/v1
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett:
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+* Peter Smythe: 
+
+## Links
+
+* [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html)
+* [GeoServer 2024 Q3 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/07/22/developer-update.html)
+* [GeoServer 3 Call for Crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3.html)
