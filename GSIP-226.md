@@ -34,7 +34,7 @@ We have held off making a new major release for two reasons addressed below:
 
 * Making a new major release results in a non trivial expense for those who need to do a formal configuration management procedure before updating a major version.
 
-  It has been over a decade since GeoServer 2 - we think you could do formal review. Also with the amount of change proposed an any feedback from your formal review process would be of benefit to the GeoServer project team.
+  It has been fifteen years since [GeoServer 2.0 was released](https://geoserver.org/announcements/features/2009/10/27/geoserver-2-0-released.html). You should probably do a formal review more often than that. With the amount of change proposed an any feedback from your formal review process would be of benefit to the GeoServer project team.
 
 * Aspirational goal to only update the version number when we changed the data directory compatibility.
   
