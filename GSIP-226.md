@@ -55,16 +55,18 @@ Assuming [crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/g
   2.22.x: 2.22-SNAPSHOT -- 2.22-SNAPSHOT
                \              \
                2.22-RC        2.22.0
+                (tag)          (tag) 
   ``` 
   
-* Change from `<major>.<minor>.<incremental>-<qualifier>`: 2.22-M0, 2.22-RC, 2.22.0 2.22.1
+* Change to `<major>.<minor>.<incremental>-<qualifier>`: 3.0-M0, 3.0-RC, 3.0.0 3.0.1
 
-  Handling `SNAPSHOT` as a qualifier: `2.22.0-SNAPSHOT`
+  Handling `SNAPSHOT` as a qualifier: `3.0.0-SNAPSHOT`
   
   Tagging on the branch:
   
   ```
-  2.22.x: 2.22.0-SNAPSHOT -- 2.22.0-RC -- 2.22.0-SNAPSHOT -- 2.22.0 -- 2.22.1-SNAPSHOT
+  3.0.x: 3.0.0-SNAPSHOT -- 3.0.0-RC -- 3.0.0-SNAPSHOT -- 3.0.0 -- 3.0.0-SNAPSHOT
+                            (tag)                         (tag)
   ``` 
 
 This approach is compatible with maven release plugin:
