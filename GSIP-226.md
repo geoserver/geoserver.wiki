@@ -61,12 +61,17 @@ Assuming [crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/g
 
   Handling `SNAPSHOT` as a qualifier: `2.22.0-SNAPSHOT`
   
-  Tagging on the branch making diff between tags easier:
+  Tagging on the branch:
   
   ```
   2.22.x: 2.22.0-SNAPSHOT -- 2.22.0-RC -- 2.22.0-SNAPSHOT -- 2.22.0 -- 2.22.1-SNAPSHOT
   ``` 
 
+This approach is compatible with maven release plugin:
+
+```
+mvn --batch-mode release:update-versions -DautoVersionSubmodules=true -DdevelopmentVersion=3.0.0-RC
+```
 
 ### Backwards Compatibility
 
