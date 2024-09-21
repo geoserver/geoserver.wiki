@@ -22,7 +22,7 @@ This proposal is for GeoServer 3.0.0-M0
 
 ### Motivation
 
-The number of changes associated with the [roadma](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) spring-framework-6 update are significant enough to warrant a new major release:
+The number of changes associated with the [roadmap](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) spring-framework-6 update are significant enough to warrant a new major release:
 
 * Migrate to spring-framework-6, which requires changing to Jakarta Enterprise Edition (Tomcat 10 and Jetty 12)
 * Migrate to spring-security 6 necessitating the replacement of spring-security-oauth and spring-security-keycloak plugins
