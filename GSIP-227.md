@@ -38,10 +38,16 @@ A consistent theme of "Stored Cross-Site Scripting (XSS)" vulnerabilities being 
    * [x] GWC Seed Form
    * [ ] Wicket
 
-2. Update the developers guide:
+2. Update the developers guide to encourage developers contributing HTML output to follow more secure coding practices:
    
    * [REST Services](https://docs.geoserver.org/latest/en/developer/programming-guide/rest-services/index.html) 
    * [Wicket Development In GeoServer](https://docs.geoserver.org/latest/en/developer/programming-guide/wicket-pages/index.html)
+
+3. Add a configurable content-security-policy header 
+   
+   
+   ![](https://raw.githubusercontent.com/geoserver/geoserver/88d09d27a078536f6e5b000fa0b66a048a85d478/doc/en/user/source/security/images/csp-rule.png)
+
 
 ### Backwards Compatibility
 
