@@ -1,1 +1,69 @@
 # GSIP-227 - Content-Security-Policy Headers
+
+## Overview
+
+Introduce content-security-policy headers to block browser use of inline style and inline JavaScript.
+
+### Proposed By
+
+Jody Garnett
+
+### Assigned to Release
+
+This proposal is a quality assurance target to be addressed over the course of several releases.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+A consistent theme of "Stored Cross-Site Scripting (XSS)" vulnerabilities being reported consist of an administrator providing content which is then tricked into executing as a JavaScript function. By introducing content-security-policy restrictions we can reduce the severity of this category of problems from Moderate.
+
+<img width="724" alt="image" src="https://github.com/user-attachments/assets/7ed0d18c-f37b-4a13-abd0-53507c01514c">
+
+## Proposal
+
+1. Some of this work has already been started:
+   
+   * [x] StylePublisher
+   * [x] Simple SVG Renderer
+   * [x] WMS OpenLayers Format
+   * [x] MapML HTML Page
+   * [x] GWC Demos Page
+   * [x] GWC Seed Form
+   * [ ] Wicket
+
+2. Update the developers guide:
+   
+   * [REST Services](https://docs.geoserver.org/latest/en/developer/programming-guide/rest-services/index.html) 
+   * [Wicket Development In GeoServer](https://docs.geoserver.org/latest/en/developer/programming-guide/wicket-pages/index.html)
+
+### Backwards Compatibility
+
+No impact on backwards compatibility.
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett: +1
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+* Peter Smythe: 
+
+## Links
+
+* https://github.com/geoserver/geoserver/pull/7514
