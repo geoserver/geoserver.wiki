@@ -1,0 +1,1 @@
+# GSIP-227 - Content-Security-Policy Headers
