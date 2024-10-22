@@ -66,4 +66,4 @@ Project Steering Committee:
 
 ## Links
 
-* https://github.com/geoserver/geoserver/pull/7514
+* [[GEOS-11346] Add a configurable Content-Security-Policy header](https://github.com/geoserver/geoserver/pull/7514)
