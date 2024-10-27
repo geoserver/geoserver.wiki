@@ -34,7 +34,7 @@ is a fork of Google Java format designed to be a "modern, lambda-friendly, 120 c
 
 120 columns are a better fit for long method names, variable names, and 4 spaces indent.
 The different treatment of method chains, with specific optimizations for streams and lambdas,
-help keeping the code compact, yet readable.
+helps keeping the code compact, yet readable.
 
 Draft pull requests have been prepared, that show how the code would look when formatted with Palantir:
 
