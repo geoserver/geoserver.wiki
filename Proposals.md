@@ -7,6 +7,7 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP-226 - GeoServer 3](GSIP-226)
 * [GSIP-227 - Content-Security-Policy Headers](GSIP-227)
+* [GSIP-228 - 120 columns format with Palantir formatted](GSIP-228)
 
 Active Proposals
 ================
