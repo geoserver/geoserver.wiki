@@ -59,15 +59,18 @@ Random log statement:
 Optional:
 
 ```diff
--            Optional<String> type =
--                    KNOWN_GEOMETRY_TYPES.stream()
--                            .filter(t -> t.isAssignableFrom(binding))
--                            .map(t -> t.getSimpleName())
--                            .findFirst();
-+            Optional<String> type = KNOWN_GEOMETRY_TYPES.stream()
-+                    .filter(t -> t.isAssignableFrom(binding))
-+                    .map(t -> t.getSimpleName())
-+                    .findFirst();
+         // write the metrics out to the cache
+-        Optional.ofNullable(RequestMetricsCallback.metrics.get())
+-                .ifPresent(
+-                        map -> {
+-                            RequestMetricsController.METRICS.put(reqId, map);
+-                            RequestMetricsCallback.metrics.remove();
+-                        });
++        Optional.ofNullable(RequestMetricsCallback.metrics.get()).ifPresent(map -> {
++            RequestMetricsController.METRICS.put(reqId, map);
++            RequestMetricsCallback.metrics.remove();
++        });
+
 ```
 
 Streams:
