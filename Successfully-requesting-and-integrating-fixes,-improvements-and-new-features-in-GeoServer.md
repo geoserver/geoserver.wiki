@@ -12,11 +12,11 @@ That said, let's have a look at the two necessary steps, discussion, and resourc
 
 ### Discussion
 
-Get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+Get on the mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
 
 Which mailing list works best depends on your background:
-* If you are a developer and will implement the change, probably go directly to the geoserver-devel list
-* If you are not going to develop the change yourself, best to stick on the geoserver-users mailing list instead
+* If you are a developer and will implement the change, probably go directly to the developer list/forum
+* If you are not going to develop the change yourself, best to stick on the users mailing list/forum instead
 
 ### Resourcing
 
@@ -42,9 +42,9 @@ For fixes, small improvements, and isolated new features, you can normally just 
 
 A feature could be its own plugin module, in that case, you can just ask to create such a module and code your way in without much red tape (you will be the maintainer of that module).
 
-For large changes involving core modules, and anything that has backward compatibility implications, a formal [proposal](https://github.com/geoserver/geoserver/wiki/Proposals) will need to be written, discussed, and finally voted by the Project Steering Committee
+For large changes involving core modules, and anything that has backward compatibility implications, a formal [proposal](https://github.com/geoserver/geoserver/wiki/Proposals) will need to be written, discussed, and finally voted by the Project Steering Committee (GeoTools has a similar mechanism).
 
 ## Coding it
 
-In case you are coding the new feature/improvement make sure you are following the coding guidelines, testing, and contribution agreement requirements as detailed in the [contribution guide](https://github.com/geoserver/geoserver/blob/master/CONTRIBUTING.md).
+In case you are coding the new feature/improvement make sure you are following the coding guidelines, testing, and contribution agreement requirements as detailed in the [contribution guide](https://github.com/geoserver/geoserver/blob/master/CONTRIBUTING.md). GeoTools also has [proposals](https://github.com/geotools/geotools/wiki/Proposals).
 In case of doubt, hop on the developer list and ask for directions.
