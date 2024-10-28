@@ -42,7 +42,10 @@ Draft pull requests have been prepared, that show how the code would look when f
 * [GeoWebCache](https://github.com/GeoWebCache/geowebcache/pull/1326)
 * [GeoServer](https://github.com/geoserver/geoserver/pull/7978)
 
-While visible online, the sheer number of modified files makes the Github pages very slow. You might want to check them out locally for more inspection.
+While the PRs visible online, the sheer number of modified files makes the Github pages very slow. You might want to check them out locally for more inspection.
+
+![image](https://github.com/user-attachments/assets/f561a08c-7237-4c05-89fc-d3f0c8df0c76)
+
 
 Here are a few examples from the GeoServer re-formatting.
 
