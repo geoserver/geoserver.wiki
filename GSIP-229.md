@@ -34,9 +34,27 @@ and most of those won't be useful as a data source.
 
 ## Proposal
 
+### Configuration
+
 Allow to set up a directory in the file system, that is meant to be the root of all data managed by GeoServer. 
 This matches a common practice, for example, under Linux systems, file-based data (raster or vector) is often located 
 under a directory called ``/var/lib/geoserver`` (or a similar name under the ``/var`` tree).
+
+A new "data sandbox" will be configured in the GeoServer interface. 
+Every workspace admin will be isolated inside such data root following this pattern:
+
+``<data_root>/<workspace_name>``
+
+For example, if ``/var/lib/geoserver`` is configured as the data root from the UI,
+and a workspace administrator with access to workspaces ``ws1`` and ``ws2``
+tries to configure a new store, GeoServer will only allow access to ``/var/lib/geoserver/ws1``
+and ``/var/lib/geoserver/ws2``. 
+In this same setup if the full administrator tries to configure a data store, the whole file 
+system will be accessible.
+
+However, if a system administrator sets up a ``GEOSERVER_DATA_SANDBOX`` through an environment
+variable, at that same location, then also the GeoServer full administrator will be limited 
+to the contents of ``/var/lib/geoserver``.
 
 
 
