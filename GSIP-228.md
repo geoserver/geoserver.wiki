@@ -47,7 +47,7 @@ While the PRs visible online, the sheer number of modified files makes the Githu
 ![image](https://github.com/user-attachments/assets/f561a08c-7237-4c05-89fc-d3f0c8df0c76)
 
 
-Here are a few examples from the GeoServer re-formatting.
+Here are a few examples from the GeoServer re-formatting, for your convenience.
 
 Random log statement:
 
