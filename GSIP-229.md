@@ -52,6 +52,14 @@ and ``/var/lib/geoserver/ws2``.
 In this same setup if the full administrator tries to configure a data store, the whole file 
 system will be accessible.
 
+```
+/var
+|--/lib
+   |--/geoserver
+      |--/ws1
+      |--/ws2
+      ...
+```
 However, if a system administrator sets up a ``GEOSERVER_DATA_SANDBOX`` through an environment
 variable, at that same location, then also the GeoServer full administrator will be limited 
 to the contents of ``/var/lib/geoserver``.
