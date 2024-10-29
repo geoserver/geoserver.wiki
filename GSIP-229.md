@@ -79,8 +79,12 @@ At the same time, proper access will be enforced at the catalog level, during sa
 * Check the current request is an admin request (for either workspace or full admin, depending on the configuration)
 * Check the datastore/coveragestore in question has a parameter pointing to the file system. In this context, we'll reuse the heuristics in [ResourcePool.getParams](https://github.com/geoserver/geoserver/blob/60463daca2e08602a44ea4b4c3f74136ce9a328e/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L842) for vector stores, and modify the [CoverageReaderFileConverter](https://github.com/geoserver/geoserver/blob/0ab715486a958632e9e7d54ad5746a4858189f3b/src/main/src/main/java/org/geoserver/catalog/CoverageReaderFileConverter.java#L25) for raster data.
 
+The above should cover both admin modifications from the GUI and the REST API.
 
 ### Backwards Compatibility
+
+When the new configuration item is not set, it won't perform any new check/restriction, this ensures backwards compatibility.
+The administrators enabling this on existing data directories might find it won't be possible to save stores pointing outside of the allowed sandbox (however, this is intended functionality).
 
 ## Feedback
 
@@ -89,7 +93,7 @@ At the same time, proper access will be enforced at the catalog level, during sa
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
