@@ -78,8 +78,31 @@ For a GUI-friendly experience, the [FileInput](https://github.com/geoserver/geos
 At the same time, proper access will be enforced at the catalog level, during save and add operations, using the pre-add and modify events:
 * Check the current request is an admin request (for either workspace or full admin, depending on the configuration)
 * Check the datastore/coveragestore in question has a parameter pointing to the file system. In this context, we'll reuse the heuristics in [ResourcePool.getParams](https://github.com/geoserver/geoserver/blob/60463daca2e08602a44ea4b4c3f74136ce9a328e/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L842) for vector stores, and modify the [CoverageReaderFileConverter](https://github.com/geoserver/geoserver/blob/0ab715486a958632e9e7d54ad5746a4858189f3b/src/main/src/main/java/org/geoserver/catalog/CoverageReaderFileConverter.java#L25) for raster data.
+* Check that file upload related activities in the REST API are restricted to the sandbox, by modifying the [RESTUploadExternalPathMapper](https://github.com/geoserver/geoserver/blob/main/src/rest/src/main/java/org/geoserver/rest/util/RESTUploadExternalPathMapper.java) accordingly (enforcing the configured sandbox)
 
 The above should cover both admin modifications from the GUI and the REST API.
+
+### Extensibility
+
+The proposed implementation is expected to cover most common needs, but it might still not cover
+everyone specific requirements. As it's customary for GeoServer, the check and enforcement code will be 
+based on an interface with a default implementation, allowing others to plug their specific logic if needed:
+
+
+```java
+
+public interface FileAdminAccessManager {
+    /** 
+     * Returns the file system roots available for the current user 
+     * (or <code>null</code> if there are no restrictions), eventually taking into account 
+     * the current workspace, if any (optional property) 
+     */
+    public List<File> getAvailableRoots(Authentication auth, WorkspaceInfo ws);
+ 
+    /** Checks if the specified file is accessible in the context of the current request */
+    public boolean checkAccess(Autentication auth, WorkspaceInfo ws, File file);
+}
+```
 
 ### Backwards Compatibility
 
