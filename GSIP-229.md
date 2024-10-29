@@ -64,6 +64,20 @@ However, if a system administrator sets up a ``GEOSERVER_DATA_SANDBOX`` through 
 variable, at that same location, then also the GeoServer full administrator will be limited 
 to the contents of ``/var/lib/geoserver``.
 
+### Implementation
+
+Implementation-wise, we want to keep the GUI friendly while ensuring the file system access checks
+cannot be bypassed.
+
+For a GUI-friendly experience, the [FileInput](https://github.com/geoserver/geoserver/blob/main/src/web/core/src/main/java/org/geoserver/web/wicket/browser/FileInput.java) component, used to indicate the location of a file or directory, will be modified as follows:
+* The [FileRootsFinder](https://github.com/geoserver/geoserver/blob/cd6d167db404642cc687b41bd81206f61f53fd66/src/web/core/src/main/java/org/geoserver/web/wicket/browser/FileRootsFinder.java#L23) will be modified to expose only the accessible roots (e.g., the configured sandbox or the list of workspace specific sub-directories)
+* The [FileProvider](https://github.com/geoserver/geoserver/blob/de184b2f9ed9a844b5291dd163e772132a07689b/src/web/core/src/main/java/org/geoserver/web/wicket/browser/FileProvider.java#L20), enumerating the files and directories in the file chooser popup, will be restricted to the available directories
+
+![image](https://github.com/user-attachments/assets/18c73178-1fe7-4ed9-861e-3f3adaa48ed4)
+
+At the same time, proper access will be enforced at the catalog level, during save and add operations, using the pre-add and modify events:
+* Check the current request is an admin request (for either workspace or full admin, depending on the configuration)
+* Check the datastore/coveragestore in question has a parameter pointing to the file system. In this context, we'll reuse the heuristics in [ResourcePool.getParams](https://github.com/geoserver/geoserver/blob/60463daca2e08602a44ea4b4c3f74136ce9a328e/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L842) for vector stores, and modify the [CoverageReaderFileConverter](https://github.com/geoserver/geoserver/blob/0ab715486a958632e9e7d54ad5746a4858189f3b/src/main/src/main/java/org/geoserver/catalog/CoverageReaderFileConverter.java#L25) for raster data.
 
 
 ### Backwards Compatibility
