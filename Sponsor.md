@@ -19,3 +19,12 @@ Specific activities seeking funding are:
 * Responding to Security Vulnerabilities as they are reported
 * OGCAPI Community Module
 * [[Restore CITE Certification]] for OGC Open Web Services
+
+### GeoServer 3 Crowdfunding
+
+Consortium of Camptocamp, GeoSolutions and GeoCat have responded to the above sponsorship priorities with a [GeoServer 3 Call for Crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3).
+
+This is a bold response to the [roadmap challenges](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html),express interest or pledge support using [email](https://geoserver.org/gs3-funding@googlegroups.com) or [form](https://forms.gle/EFML8NSJSCtzjWUY6).
+
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vRDiW5o0JloWBboIF2ENwWfmQwCJesfQ_MXgNB5iWuB45oQpy_zktRhaO-ZAQaEcMMO27H68exIhkwh/pubchart?oid=626067055&format=image)
+
