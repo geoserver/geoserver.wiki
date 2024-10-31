@@ -152,13 +152,13 @@ Backporting to older, no longer supported branches, may become harder.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
 * Nuno Oliveira: +1
 * Peter Smythe: 
