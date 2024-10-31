@@ -115,7 +115,7 @@ The administrators enabling this on existing data directories might find it won'
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
