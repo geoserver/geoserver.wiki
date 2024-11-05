@@ -8,7 +8,8 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP-226 - GeoServer 3](GSIP-226)
 * [GSIP-227 - Content-Security-Policy Headers](GSIP-227)
 * [GSIP-228 - 120 columns format with Palantir formatter](GSIP-228)
-* [GSIP-229 - OGCAPI Features Extension](GSIP-229)
+* [GSIP 229 - File system access isolation](GSIP-229)
+* [GSIP-230 - OGCAPI Features Extension](GSIP-230)
 
 Active Proposals
 ================
