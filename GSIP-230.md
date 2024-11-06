@@ -36,9 +36,9 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 2. The module has a designated and active maintainer
    
-   * [ ] Andrea
-   * [ ] Jody is willing to act in this capacity
-   * [ ] Gabe
+   * [ ] Andrea Aime
+   * [ ] Jody Garnett (GeoCat) is willing to act in this capacity
+   * [ ] Gabriel Roldan
    
    The communication burden of a new categories of services will be intensive during the transition to OGCAPI services. The functionality of this module, and the integration of OGCAPI services with the GeoServer codebase, should be a goal for all GeoServer developers.
 
@@ -65,11 +65,50 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 7. The maintainer has signed the GeoServer Contributor Agreement
    
-   
+   * [ ] Andrea Aime covered under GeoSolutions CLA, registered with OSGeo secretary
+   * [ ] Jody Garnett covered under GeoCat CLA, registered with OSGeo secretary
+   * [ ] Gabriel Roldan covered by Camptocamp CLA, registered with OSGeo secretary
 
 ### Backwards Compatibility
 
+#### OGC API Core
+
+Supports the creation of OGCAPI web services and integration with GeoServer Dispatcher.
+
+* OGCAP Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
+
+* Addition of ServiceModule to clearly represent optional functionality.  
+  This is a general purpose approach, similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
+  This addition reflects the modular nature of OGC API services.
+
+Supports the configuration of service modules integrated with GeoServer Catalog:
+
+* OGCAPI Services make use of existing ServiceInfo configuration when working with the same content.
+* OGCAPI Services may create their own SerivceInfo when introducing a new type of content.
+* Addition of ServiceModuleInfo, makes use of ServiceInfo metadata map, and other properties to enable/disable and configure ServiceModule.
+
+The use of this additive in nature extending the abilities of the GeoServer Dispatcher, and has no effect on backwards compatibility.
+  
+#### OGC API Features
+
+This extension is additive in nature and does not affect the existing Open Web Services.
+
+* OGCAPI Features reuses the WFSServiceInfo configuration, in effect providing an additional protocol to operate alongside WFS 1.0, WFS 1.1 and WFS 2.0.
+* To support the configuration of conformances WFSServiceInfo metadata model is used.
+
+The use of this additive in nature and has no effect on backwards compatibility.
+
 ## Feedback
+
+Q: Can you make a cut down GeoServer that only includes OGCAPI Features?
+
+Yes, although it would not be much smaller in size.
+
+Q: If I disable WFS will OGCAPI Features be disabled?
+
+Yes, this is a feature not a bug.
+
+It would be ideal to enable/disable WFS 1.0.0, WFS 1.1.1 and WFS 2.0.0 using ServiceModule.
 
 ## Voting
 
@@ -88,6 +127,5 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* [[Geoserver-devel] OGC Features to supported status](https://discourse.osgeo.org/t/geoserver-devel-ogc-features-to-supported-status/110173)
+* [OGC API - Features](https://docs.geoserver.org/stable/en/user/community/ogc-api/features/index.html)
