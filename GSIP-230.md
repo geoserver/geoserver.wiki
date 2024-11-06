@@ -69,26 +69,37 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
    * [ ] Jody Garnett covered under GeoCat CLA, registered with OSGeo secretary
    * [ ] Gabriel Roldan covered by Camptocamp CLA, registered with OSGeo secretary
 
-### Backwards Compatibility
-
 #### OGC API Core
 
 Supports the creation of OGCAPI web services and integration with GeoServer Dispatcher.
 
-* OGCAP Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
+* APIDispatcher: OGCAP Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
 
-* Addition of ServiceModule to clearly represent optional functionality.  
-  This is a general purpose approach, similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
-  This addition reflects the modular nature of OGC API services.
+* :ServiceModule: Represent optional functionality to reflect modular nature of OGCAPI Services. This is similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
 
 Supports the configuration of service modules integrated with GeoServer Catalog:
 
-* OGCAPI Services make use of existing ServiceInfo configuration when working with the same content.
+* OGCAPI Services make use of existing ServiceInfo configuration, when working with the same content.
 * OGCAPI Services may create their own SerivceInfo when introducing a new type of content.
 * Addition of ServiceModuleInfo, makes use of ServiceInfo metadata map, and other properties to enable/disable and configure ServiceModule.
 
-The use of this additive in nature extending the abilities of the GeoServer Dispatcher, and has no effect on backwards compatibility.
-  
+
+
+```mermaid
+---
+title: ogcapi-core
+---
+classDiagram
+    class APIDispatcher {
+        List callbacks
+        List documentCallbacks
+        List apiCallbacks
+        List messageConverters
+        initApplicationContext(context)
+        handleRequestInternal(httpRequest,httpResponse) 
+    }
+```
+
 #### OGC API Features
 
 This extension is additive in nature and does not affect the existing Open Web Services.
@@ -96,7 +107,23 @@ This extension is additive in nature and does not affect the existing Open Web S
 * OGCAPI Features reuses the WFSServiceInfo configuration, in effect providing an additional protocol to operate alongside WFS 1.0, WFS 1.1 and WFS 2.0.
 * To support the configuration of conformances WFSServiceInfo metadata model is used.
 
-The use of this additive in nature and has no effect on backwards compatibility.
+### Backwards Compatibility
+
+Backwards compatibility:
+
+* OGC API Core: additive in nature extending the abilities of the GeoServer Dispatcher, and has no effect on backwards compatibility.
+* OGC API Features: Extension is additive in nature with no effect on backwards compatibility.
+
+When installing OGCAPI Features:
+
+* Service module OGCAPI Features is enabled by default, and noted in WFSServiceInfo metadata map.
+* Service module for approved and finalized modules are enabled by default.
+* Service modules for experimental and optional functionality are disabled by default.
+
+When upgrading we wish to avoid providing new functionality with out admin approval:
+
+* Service modules enabled/disabled status remains unchanged.
+* When a standard is approved and finalized it will be noted in the release announcement only.
 
 ## Feedback
 
