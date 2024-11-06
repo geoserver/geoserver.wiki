@@ -107,6 +107,16 @@ This extension is additive in nature and does not affect the existing Open Web S
 * OGCAPI Features reuses the WFSServiceInfo configuration, in effect providing an additional protocol to operate alongside WFS 1.0, WFS 1.1 and WFS 2.0.
 * To support the configuration of conformances WFSServiceInfo metadata model is used.
 
+#### Developers Guide
+
+Add a section to the [Programmers Guide](https://docs.geoserver.org/latest/en/developer/programming-guide/index.html) describing ogcapi-core infrastructure interaction, leaving the details to javadocs.
+
+#### User Guide
+
+Add a page to [Services](https://docs.geoserver.org/latest/en/user/services/index.html#services) for OGCAPI Features.
+
+Add any general background detail, such as configuration of freemarker templates, to [Server configuration](https://docs.geoserver.org/latest/en/user/configuration/index.html#config) to avoid repeating the same content for each service.
+
 ### Backwards Compatibility
 
 Backwards compatibility:
