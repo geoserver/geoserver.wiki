@@ -43,17 +43,23 @@ A consistent theme of "Stored Cross-Site Scripting (XSS)" vulnerabilities being 
    * [REST Services](https://docs.geoserver.org/latest/en/developer/programming-guide/rest-services/index.html) 
    * [Wicket Development In GeoServer](https://docs.geoserver.org/latest/en/developer/programming-guide/wicket-pages/index.html)
 
-3. Add a configurable content-security-policy header 
+3. Add a configurable content-security-policy header.
    
+   The default configuration is fine and all pages are configured to support CSP headers. If you are working with a community module or something that does not yet take these restrictions into account and administrator can add a CSP rule as shown below. The `TestWfsPost` servlet shown below is no longer present in the codebase, so this is only an example.
    
    ![](https://raw.githubusercontent.com/geoserver/geoserver/88d09d27a078536f6e5b000fa0b66a048a85d478/doc/en/user/source/security/images/csp-rule.png)
 
-
 ### Backwards Compatibility
 
-No impact on backwards compatibility.
+No anticipated impact on backwards compatibility.
+
+Administrator may configure a CSP rule if any problem is encountered with community module or similar.
 
 ## Feedback
+
+Confirm with Steve that default functionality is “fine”, and regex is only required if user wants to allow something.
+
+> Steve: Yes, that is correct.
 
 ## Voting
 
