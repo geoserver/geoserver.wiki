@@ -76,6 +76,10 @@ Project Steering Committee:
 * Nuno Oliveira:
 * Peter Smythe: 
 
+Community support:
+
+* Steve Ikeoka 
+
 ## Links
 
 * [[GEOS-11346] Add a configurable Content-Security-Policy header](https://github.com/geoserver/geoserver/pull/7514)
