@@ -66,12 +66,12 @@ Confirm with Steve that default functionality is “fine”, and regex is only r
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
 * Nuno Oliveira:
 * Peter Smythe: 
@@ -82,4 +82,5 @@ Community support:
 
 ## Links
 
+* [How to Set Up a Content Security Policy (CSP)](https://blog.sucuri.net/2023/04/how-to-set-up-a-content-security-policy-csp-in-3-steps.html)
 * [[GEOS-11346] Add a configurable Content-Security-Policy header](https://github.com/geoserver/geoserver/pull/7514)
