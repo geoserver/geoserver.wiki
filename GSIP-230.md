@@ -1,4 +1,4 @@
-# GSIP 230 OGCAPI Features Extension
+# GSIP 230 OGC API Features Extension
 
 ## Overview
 
