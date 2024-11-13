@@ -19,8 +19,8 @@ This proposal is meant for GeoServer 2.27, 2.26 and 2.25 (see also backwards com
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
