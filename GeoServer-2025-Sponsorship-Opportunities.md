@@ -8,7 +8,7 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
 
 * GeoServer 3
   
-  Motivated by the update to Spring-Framework 6 GeoServer 3 is a reset of the technologies GeoServer is built-on resulting in extensive change across a wide range of technologies.
+  Motivated by the update to Spring-Framework 6 GeoServer 3 is a reset of the technologies GeoServer is built-on resulting in extensive change across a wide range of technologies. Consortium of Camptocamp, GeoSolutions and GeoCat have setup a [GeoServer 3 Crowdfunding](http://geoserver.org/sponsor/gs3-crowdfunding) with €250.000 raised towards €550.000 target.
 
   ![](https://geoserver.org/img/posts/2.26/gs3-updates.svg)
   
