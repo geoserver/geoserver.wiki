@@ -23,9 +23,8 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
 The following code sprints are of interest to our community:
 
 * GeoTools Code Sprint - ImageN transition
-* GeoServer Code Sprint - Spring 6 transition
-* OSGeo Code Sprint
-* OGC Code Sprints on standards development
+* GeoServer 3 Code Sprint
+* OGCAPI Code Sprints and standards implementation
 
 GeoServer participation in these activities will be in the context of the sponsorship opportunities defined above.
 
@@ -35,8 +34,8 @@ Open Source Geospatial Foundation guidance for [OSGeo Budget 2024](https://wiki.
 
 | request | activity |
 | ----:| --- |
-| $1000 | Operational |
-| $1000 | Security CRA reporting requirements |
+| $500 | Operational |
+| $1500 | Community meeting |
 | $0 | AGM Attendance |
 
 ### Operational
@@ -45,12 +44,12 @@ $500: Request a small operational budget to facilitate PSC operation.
 
 GeoServer PSC has traditionally used operation funds to support infrastructure changes, or to sponsor libraries and tools that have made our project more successful.
 
-### Security CRA reporting requirements
+### Community meeting
 
-$1500: Request funding to facilitate communication with downstream projects and service providers. Goal is gather requirements, and assemble a proposal to vulnerability reporting and communication requirements.
+$1500: Request funding to facilitate meeting communication with downstream projects and service providers.
 
-Any kind of "phone home" or "monitoring" requirements are expected to be especially bothersome for downstream applications. A sensible response may be to provide a library method downstream applications can use to check for vulnerabilities over time (that would check against an OSGeo website).
+The team has done a good job responding to increased security regulation, serious CVE vulnerability, planning for GeoServer 3. However the project is period of transition operating with greater transparency on project direction, associated expenses, and balancing responsibilities across our community. Setting up a proper community meeting would assist in this communication.
 
 ### AGM Attendance
 
-We do not for see the need for assistance attending the 2024 AGM. One of our leadership will either be present at the event, or we will appoint a delegate to present on our behalf, or the AGM will be held online.
+We do not for see the need for assistance attending the 2025 AGM. One of our leadership will either be present at the event, or we will appoint a delegate to present on our behalf, or the AGM will be held online.
