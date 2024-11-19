@@ -12,11 +12,13 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
 
   ![](https://geoserver.org/img/posts/2.26/gs3-updates.svg)
   
-  This is a major undertaking affecting the entire java foss4g ecosystem.
+  This is a major undertaking affecting the entire java foss4g ecosystem requiring dedicated time and focus to be successful.
 
 * [Restore CITE Certification](https://github.com/geoserver/geoserver/wiki/Restore-CITE-Certification) for OGC Open Web Services
 
   In 2024 Gabe restored CITE tests as GitHub actions to run for each PR! Next step is to make use of [osgeo offer](https://wiki.osgeo.org/wiki/OGC_Certification_Services) to host GeoServer as a reference implementation and agreement with OGC to obtain certification.
+  
+  This activity can be successful with a mix of financial and in-kind contributions.
 
 ## Code sprints
 
