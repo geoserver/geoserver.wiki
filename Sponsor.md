@@ -12,17 +12,15 @@ Specific activities seeking funding are:
   
   Please see [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) blog post for a high level overview of project plans for the year ahead and how to take part with with financial support and in-kind contributions.
 
-* [[Jakarta-EE]]
-
-  * spring-framework-6  
-    * spring-security-6 OIDC client to replace spring-security-oauth and spring-security-keycloak plugins
-  * Java 17
-  * Apache Wicket 10
-  * ImageN 1.0
-
+* Updating to Spring Framework 6, requires a change to [[Jakarta-EE]], Java 17, ImageN, Apache Wicket 10 and more.
+  
+  This is a major undertaking, given the amount of technology change required the result will be called GeoServer 3!
+  
 * Responding to Security Vulnerabilities as they are reported
-* OGCAPI Community Module
+* Implement new OGCAPI Standards
 * [[Restore CITE Certification]] for OGC Open Web Services
+  
+  We have restored CITE tests as GitHub actions to run for each PR! Next step is to make use of [osgeo offer](https://wiki.osgeo.org/wiki/OGC_Certification_Services) to host GeoServer as a reference implementation and agreement with OGC to obtain certification.
 
 ### GeoServer 3 Crowdfunding
 
