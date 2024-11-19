@@ -4,6 +4,8 @@ Information on sponsoring has moved to the GeoServer Website: https://geoserver.
 
 Specific activities seeking funding are:
 
+* Responding to Security Vulnerabilities as they are reported
+
 * [[GeoServer 2025 Sponsorship Opportunities]]
   
   Draft 2025 sponsorship ideas and budget request for Open Source Geospatial Foundation.
@@ -12,11 +14,12 @@ Specific activities seeking funding are:
   
   Please see [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) blog post for a high level overview of project plans for the year ahead and how to take part with with financial support and in-kind contributions.
 
-* Updating to Spring Framework 6, requires a change to [[Jakarta-EE]], Java 17, ImageN, Apache Wicket 10 and more.
+* Updating to Spring Framework 6 is now urgent as Spring Framework 5.3 has reached end-of-life.
+  
+  To accomplish this goal requires a change to [[Jakarta-EE]] environment, Jetty, Tomcat, Java 17, ImageN, Apache Wicket 10 and more.
   
   This is a major undertaking, given the amount of technology change required the result will be called GeoServer 3!
   
-* Responding to Security Vulnerabilities as they are reported
 * Implement new OGCAPI Standards
 * [[Restore CITE Certification]] for OGC Open Web Services
   
