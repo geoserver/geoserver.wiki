@@ -30,7 +30,7 @@ GeoServer participation in these activities will be in the context of the sponso
 
 ## OSGeo Budget Request
 
-Open Source Geospatial Foundation guidance for [OSGeo Budget 2024](https://wiki.osgeo.org/wiki/OSGeo_Budget_2025) planning.
+Open Source Geospatial Foundation guidance for [OSGeo Budget 2025](https://wiki.osgeo.org/wiki/OSGeo_Budget_2025) planning.
 
 | request | activity |
 | ----:| --- |
