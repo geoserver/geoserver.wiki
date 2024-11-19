@@ -10,7 +10,13 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   
   Motivated by the update to Spring-Framework 6 GeoServer 3 is a reset of the technologies GeoServer is built-on resulting in extensive change across a wide range of technologies.
 
- ![](https://geoserver.org/img/posts/2.26/gs3-updates.svg)
+  ![](https://geoserver.org/img/posts/2.26/gs3-updates.svg)
+  
+  This is a major undertaking affecting the entire java foss4g ecosystem.
+
+* [Restore CITE Certification](https://github.com/geoserver/geoserver/wiki/Restore-CITE-Certification) for OGC Open Web Services
+
+  In 2024 Gabe restored CITE tests as GitHub actions to run for each PR! Next step is to make use of [osgeo offer](https://wiki.osgeo.org/wiki/OGC_Certification_Services) to host GeoServer as a reference implementation and agreement with OGC to obtain certification.
 
 ## Code sprints
 
