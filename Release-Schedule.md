@@ -26,6 +26,15 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 # Volunteer Coordination
 
+## 2025
+
+Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
+------------|-----------------|------------------|---------------|----------------------------|-------------
+2025-03-19  | 33.0            | 2.27.0           | 1.27.0        |                            | stable release
+2025-02-18  | 31.6            | 2.25.6           | 1.25.6        |                            | archive release
+2025-01-18  | 32.2            | 2.26.2           | 1.26.2        |                            | stable release
+
+
 ## 2024
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
