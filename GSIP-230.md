@@ -211,5 +211,6 @@ Project Steering Committee:
 
 ## Links
 
+* [GEOS-11627](https://osgeo-org.atlassian.net/browse/GEOS-11627)
 * [[Geoserver-devel] OGC Features to supported status](https://discourse.osgeo.org/t/geoserver-devel-ogc-features-to-supported-status/110173)
 * [OGC API - Features](https://docs.geoserver.org/stable/en/user/community/ogc-api/features/index.html)
