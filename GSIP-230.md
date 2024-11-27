@@ -76,12 +76,14 @@ Supports the creation of OGCAPI web services and integration with GeoServer Disp
   
 * Services are implemented with normal spring-framework @GetMapping for REST API resources.
   
-  Resources are clean Java objects with useful base classes provided:
+  Resources are defined with the help of useful base classes:
   
   * AbstractDocument: provides links
   * AbstractLandingPageDocumentNoConformance: Landing page used as model for json Jackson output, and with @HTMLResponseBody annotation for Freemarker html output
   * OpenAPI: OpenAPI specification document
   
+  The result is a service definition as Java objects:
+
   ```mermaid
   ---
   title: ogcapi-features
