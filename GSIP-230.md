@@ -214,3 +214,6 @@ Project Steering Committee:
 * [GEOS-11627](https://osgeo-org.atlassian.net/browse/GEOS-11627)
 * [[Geoserver-devel] OGC Features to supported status](https://discourse.osgeo.org/t/geoserver-devel-ogc-features-to-supported-status/110173)
 * [OGC API - Features](https://docs.geoserver.org/stable/en/user/community/ogc-api/features/index.html)
+* [CQL2 - implements the Abstract TestSuite (ATS) conformance testsuite](https://github.com/geotools/geotools/pull/4983)
+* [[GEOT-7688] Graduate cql2-text and cql2-json to supported status](https://github.com/geotools/geotools/pull/5000)
+* [Run CITE tests for ogcapi-features 1.0](https://github.com/geoserver/geoserver/pull/8017)
