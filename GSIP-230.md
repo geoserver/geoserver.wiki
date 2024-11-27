@@ -33,6 +33,8 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 1. The module has at least a “handful” of users
 
    * [x] GeoCat has included this community module in GeoCat Map and GeoCat Live products.
+   * [x] GeoSolutions has several deployments using OGC APIs
+   * [x] Camptocamp's customers provided funding for the code sprint towards graduating ogcapi-features to extension status
 
 2. The module has a designated and active maintainer
    
