@@ -123,11 +123,15 @@ This extension is additive in nature and does not affect the existing Open Web S
 
 Add a section to the [Programmers Guide](https://docs.geoserver.org/latest/en/developer/programming-guide/index.html) describing ogcapi-core infrastructure interaction, leaving the details to javadocs.
 
+This will be done when the proposal is approved.
+
 #### User Guide
 
-Add a page to [Services](https://docs.geoserver.org/latest/en/user/services/index.html#services) for OGCAPI Features.
+The existing documentation to be refactored when proposal approved:
 
-Add any general background detail, such as configuration of freemarker templates, to [Server configuration](https://docs.geoserver.org/latest/en/user/configuration/index.html#config) to avoid repeating the same content for each service.
+* Add a page to [Services](https://docs.geoserver.org/latest/en/user/services/index.html#services) for OGCAPI Features.
+
+* Add any general background detail, such as configuration of freemarker templates, to [Server configuration](https://docs.geoserver.org/latest/en/user/configuration/index.html#config) to avoid repeating the same content for each service.
 
 ### Backwards Compatibility
 
@@ -136,16 +140,21 @@ Backwards compatibility:
 * OGC API Core: additive in nature extending the abilities of the GeoServer Dispatcher, and has no effect on backwards compatibility.
 * OGC API Features: Extension is additive in nature with no effect on backwards compatibility.
 
-When installing OGCAPI Features:
+Default Behaviour: 
 
-* Service module OGCAPI Features is enabled by default, and noted in WFSServiceInfo metadata map.
-* Service module for approved and finalized modules are enabled by default.
-* Service modules for experimental and optional functionality are disabled by default.
+* OGCAPI Features is enabled by default (and may not presently be disabled)
+* APIConformance for stable functionality are enabled by default.
+* When in strict mode only official standards are enabled, while community standards are disabled.
+* APIConformance draft / experimental functionality are disabled by default.
 
-When upgrading we wish to avoid providing new functionality with out admin approval:
+The net effect is installing OGCAPI Features the service will pass CITE tests out of the box. 
+
+Configured behavior:
 
 * Service modules enabled/disabled status remains unchanged.
 * When a standard is approved and finalized it will be noted in the release announcement only.
+
+When upgrading we wish to avoid providing new functionality with out admin approval.
 
 ## Feedback
 
