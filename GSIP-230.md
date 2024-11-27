@@ -151,6 +151,17 @@ Add a section to the [Programmers Guide](https://docs.geoserver.org/latest/en/de
 
 This will be done when the proposal is approved.
 
+Se section to the [CITE Test Guide](https://github.com/geoserver/geoserver/blob/main/doc/en/developer/source/cite-test-guide/index.rst#run-ogc-features-1-0-tests) has been added with instructions to build the required artifacts and run ogcapi-features CITE tests locally and for debugging purposes.
+
+#### CITE Tests automation
+
+A Continuous Integration [github actions workflow](https://github.com/geoserver/geoserver/blob/main/.github/workflows/cite.yml) has been added to run the CITE tests on each pull request.
+
+Additionally, the workflow has been enabled also to run the CITE tests for other services.
+
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/bdf3a755-67a3-4efe-9f10-19bd3e6fdb5e">
+
+
 #### User Guide
 
 The existing documentation to be refactored when proposal approved:
