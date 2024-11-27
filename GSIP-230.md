@@ -153,7 +153,7 @@ Add a section to the [Programmers Guide](https://docs.geoserver.org/latest/en/de
 
 This will be done when the proposal is approved.
 
-Se section to the [CITE Test Guide](https://github.com/geoserver/geoserver/blob/main/doc/en/developer/source/cite-test-guide/index.rst#run-ogc-features-1-0-tests) has been added with instructions to build the required artifacts and run ogcapi-features CITE tests locally and for debugging purposes.
+A section to the [CITE Test Guide](https://github.com/geoserver/geoserver/blob/main/doc/en/developer/source/cite-test-guide/index.rst#run-ogc-features-1-0-tests) has been added with instructions to build the required artifacts and run ogcapi-features CITE tests locally and for debugging purposes.
 
 #### CITE Tests automation
 
