@@ -50,8 +50,8 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
    
-   * [ ] ogcapi-core coverage: TBD
-   * [ ] ogcapi-features coverage: TBD
+   * [x] ogcapi-core coverage: 60%
+   * [x] ogcapi-features coverage: 89%
 
 5. The module has no IP violations
    
