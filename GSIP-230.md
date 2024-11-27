@@ -80,8 +80,7 @@ Supports the configuration of service modules integrated with GeoServer Catalog:
 
 * OGCAPI Services make use of existing ServiceInfo configuration, when working with the same content.
 * OGCAPI Services may create their own SerivceInfo when introducing a new type of content.
-* Addition of ServiceModuleInfo, makes use of ServiceInfo metadata map, and other properties to enable/disable and configure ServiceModule.
-
+* Addition of beans for ServiceInfo metadata map, to enable/disable and configure APIConformance and any other service settings.
 
 
 ```mermaid
