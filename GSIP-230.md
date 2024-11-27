@@ -46,7 +46,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
    
    * [x] [OGC API Features](https://ogcapi.ogc.org/features/) is approved.
    * [x] [CQL2](https://www.ogc.org/publications/standard/cql2/) is now approved
-   * [ ] The ogcapi-core has several deep integrations with spring-framework that may be vulnerable to change. This is a caution to be aware of and acknowledge.
+   * [x] The ogcapi-core has several deep integrations with spring-framework that may be vulnerable to change. This is a caution to be aware of and acknowledge.
 
 4. The module maintains 40% test coverage
    
@@ -55,19 +55,18 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 5. The module has no IP violations
    
-   * [ ] ogcapi-core reuses under a hundred lines of spring-framework code, correctly attributed via Apache License.
-   * [x] ogcapi-features
+   * [x] ogcapi-core reuses under a hundred lines of spring-framework code, correctly attributed via Apache License.
+   * [x] ogcapi-features contributors are all covered by OSGeo CLA
 
 6. The module has a page in the user manual
    
    * [x] [OGC API - Features](https://docs.geoserver.org/latest/en/user/community/ogc-api/features/index.html)
 
-
 7. The maintainer has signed the GeoServer Contributor Agreement
    
-   * [ ] Andrea Aime covered under GeoSolutions CLA, registered with OSGeo secretary
-   * [ ] Jody Garnett covered under GeoCat CLA, registered with OSGeo secretary
-   * [ ] Gabriel Roldan covered by Camptocamp CLA, registered with OSGeo secretary
+   * [x] Andrea Aime covered under GeoSolutions CLA, registered with OSGeo secretary
+   * [x] Jody Garnett covered under GeoCat CLA, registered with OSGeo secretary
+   * [x] Gabriel Roldan covered by Camptocamp CLA, registered with OSGeo secretary
 
 #### OGC API Core
 
@@ -75,7 +74,7 @@ Supports the creation of OGCAPI web services and integration with GeoServer Disp
 
 * APIDispatcher: OGCAP Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
 
-* :ServiceModule: Represent optional functionality to reflect modular nature of OGCAPI Services. This is similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
+* APIConformance: Represent optional functionality to reflect modular nature of OGCAPI Services. This is similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
 
 Supports the configuration of service modules integrated with GeoServer Catalog:
 
@@ -104,8 +103,21 @@ classDiagram
 
 This extension is additive in nature and does not affect the existing Open Web Services.
 
-* OGCAPI Features reuses the WFSServiceInfo configuration, in effect providing an additional protocol to operate alongside WFS 1.0, WFS 1.1 and WFS 2.0.
-* To support the configuration of conformances WFSServiceInfo metadata model is used.
+* FeatureService reuses the WFSServiceInfo configuration, in effect providing an additional protocol to operate alongside WFS 1.0, WFS 1.1 and WFS 2.0.
+
+* To support the configuration of conformances WFSServiceInfo metadata model is used:
+  
+  * FeatureConformance - provides configuration for core service
+  * CQL2Conformance - selectively enabled/disable CQL2 Text and CQL JSON options
+  * ECQLConformance - 
+
+* Functionality that is not considered stable is marked by an APIConformance DRAFT_STANDARD and is not enabled by default
+* Functionality that is not official is a COMMUNTY_STANDARD and is not enabled if WFS is strict
+* FeatureServiceAdminPanel provides a AdminPagePanel contribution to the WFS Service user interface for configuration.
+  
+  In the picture below GML3 support is on by default (as a STANDARD) but can be turned off by using the checkbox.
+
+  ![image](https://github.com/user-attachments/assets/cf2472f3-2865-4df3-b99f-19a3759a40de)
 
 #### Developers Guide
 
