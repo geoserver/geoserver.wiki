@@ -79,7 +79,7 @@ Supports the creation of OGCAPI web services and integration with GeoServer Disp
   Resources are clean Java objects with useful base classes provided:
   
   * AbstractDocument: provides links
-  * AbstractLandingPageDocumentNoConformance: Landing page with Jackson for json, and Freemarker for html output
+  * AbstractLandingPageDocumentNoConformance: Landing page used as model for json Jackson output, and with @HTMLResponseBody annotation for Freemarker html output
   * OpenAPI: OpenAPI specification document
   
   ```mermaid
@@ -88,23 +88,32 @@ Supports the creation of OGCAPI web services and integration with GeoServer Disp
   ---
   classDiagram
       class FeatureService {
-          getLandingPage(): FeaturesLandingPage
-          api(): OpenAPI
-          getCollections(): CollectionsDocument
-          collection(): CollectionDocument
-          ...
+          getLandingPage() FeaturesLandingPage
+          api() OpenAPI
+          getCollections() CollectionsDocument
+          collection() CollectionDocument
       }
   ```
   
-
-* @HTMLResponseBody used to apply free marker template to Resource object above
-
-
-
 * APIDispatcher: OGCAPI Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
 
+  ```mermaid
+  ---
+  title: ogcapi-core
+  ---
+  classDiagram
+      class APIDispatcher {
+          List callbacks
+          List documentCallbacks
+          List apiCallbacks
+          List messageConverters
+          initApplicationContext(context)
+          handleRequestInternal(httpRequest,httpResponse) 
+      }
+  ```
+
 * APIConformance: Represent optional functionality to reflect modular nature of OGCAPI Services. This is similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
- 
+
 Supports the configuration of service modules integrated with GeoServer Catalog:
 
 * OGCAPI Services make use of existing ServiceInfo configuration, when working with the same content.
@@ -112,20 +121,7 @@ Supports the configuration of service modules integrated with GeoServer Catalog:
 * Addition of beans for ServiceInfo metadata map, to enable/disable and configure APIConformance and any other service settings.
 
 
-```mermaid
----
-title: ogcapi-core
----
-classDiagram
-    class APIDispatcher {
-        List callbacks
-        List documentCallbacks
-        List apiCallbacks
-        List messageConverters
-        initApplicationContext(context)
-        handleRequestInternal(httpRequest,httpResponse) 
-    }
-```
+
 
 #### OGC API Features
 
