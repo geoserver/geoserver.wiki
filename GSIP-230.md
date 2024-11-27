@@ -72,10 +72,39 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 Supports the creation of OGCAPI web services and integration with GeoServer Dispatcher.
 
-* APIDispatcher: OGCAP Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
+* @APIService annotation used to mark OGCAPI Services.
+  
+* Services are implemented with normal spring-framework @GetMapping for REST API resources.
+  
+  Resources are clean Java objects with useful base classes provided:
+  
+  * AbstractDocument: provides links
+  * AbstractLandingPageDocumentNoConformance: Landing page with Jackson for json, and Freemarker for html output
+  * OpenAPI: OpenAPI specification document
+  
+  ```mermaid
+  ---
+  title: ogcapi-features
+  ---
+  classDiagram
+      class FeatureService {
+          getLandingPage(): FeaturesLandingPage
+          api(): OpenAPI
+          getCollections(): CollectionsDocument
+          collection(): CollectionDocument
+          ...
+      }
+  ```
+  
+
+* @HTMLResponseBody used to apply free marker template to Resource object above
+
+
+
+* APIDispatcher: OGCAPI Services are mapped to Dispatcher friendly Service and Operations subject to the security, control flow, and monitoring.
 
 * APIConformance: Represent optional functionality to reflect modular nature of OGCAPI Services. This is similar to WFS Service Level which selectively enables/disables the WFS Transaction operation.
-
+ 
 Supports the configuration of service modules integrated with GeoServer Catalog:
 
 * OGCAPI Services make use of existing ServiceInfo configuration, when working with the same content.
