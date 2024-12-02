@@ -224,7 +224,8 @@ Project Steering Committee:
 
 ## Links
 
-* [GEOS-11627](https://osgeo-org.atlassian.net/browse/GEOS-11627)
+* [GEOS-11627 Jira](https://osgeo-org.atlassian.net/browse/GEOS-11627)
+* [GEOS-11627 Pull request](https://github.com/geoserver/geoserver/pull/8070)
 * [[Geoserver-devel] OGC Features to supported status](https://discourse.osgeo.org/t/geoserver-devel-ogc-features-to-supported-status/110173)
 * [OGC API - Features](https://docs.geoserver.org/stable/en/user/community/ogc-api/features/index.html)
 * [CQL2 - implements the Abstract TestSuite (ATS) conformance testsuite](https://github.com/geotools/geotools/pull/4983)
