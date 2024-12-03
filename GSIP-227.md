@@ -74,7 +74,7 @@ Project Steering Committee:
 * Simone Giannecchini: +0
 * Torben Barsballe: +1
 * Nuno Oliveira:
-* Peter Smythe: 
+* Peter Smythe: +1
 
 Community support:
 
