@@ -211,7 +211,7 @@ It would be ideal to enable/disable WFS 1.0.0, WFS 1.1.1 and WFS 2.0.0 using Ser
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
