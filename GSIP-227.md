@@ -14,8 +14,8 @@ This proposal is a quality assurance target to be addressed over the course of s
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
