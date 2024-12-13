@@ -40,14 +40,14 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
 ------------|-----------------|------------------|---------------|----------------------------|-------------
 2024-12-18  | 31.5            | 2.25.5           | 1.25.5        | Andrea Aime                | maintenance release
-2024-11-18  | 32.1            | 2.26.1           | 1.26.1        | Peter                      | stable release
+2024-11-18  | 32.1            | 2.26.1           | 1.26.1        | Peter Smythe               | stable release
 2024-10-29  | 31.4            | 2.25.4           | 1.25.4        | Jody                       | maintenance release
 2024-09-18  | 32.0            | 2.26.0           | 1.26.0        | Peter, Jody                | stable release
 2024-08-18  | 30.5            | 2.24.5           | 1.24.5        | Andrea Aime                | archive release
 2024-07-18  | 31.3            | 2.25.3           | 1.25.3        | Ian                        | stable release
 2024-06-18  | 31.2            | 2.25.2           | 1.25.2        | Jody                       | stable release
 2024-06-18  | 29.6            | 2.23.6           | 1.23.6        | Jody                       | 
-2024-06-18  | 30.4            | 2.24.4           | 1.24.4        | Peter                      | maintenance release
+2024-06-18  | 30.4            | 2.24.4           | 1.24.4        | Peter Smythe               | maintenance release
 2024-05-18  | 31.1            | 2.25.1           | 1.25.1        | Jody                       | stable release
 2024-04-18  | 30.3            | 2.24.3           | 1.24.3        | Andrea Aime                | maintenance release
 2024-03-19  | 31.0            | 2.25.0           | 1.25.0        | Peter (Andrea for GWC)     | stable release
@@ -64,7 +64,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2023-10-30  | 29.3            | 2.23.3           | 1.23.2        | Peter (Andrea for GWC)     | maintenance release
 2023-10-12  | 30.0            | 2.24.0           | 1.24.0        | Peter + Jody               | initial release
 2023-09-22  | 30-RC           | 2.24-RC          | 1.24-RC       | Andrea + Alessandro + Jody | release candidate
-2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter                      | archive release
+2023-08-30  | 28.5            | 2.22.5           | 1.22.3        | Peter Smythe               | archive release
 2023-07-18  | 29.2            | 2.23.2           | 1.23.1        | Ian (AA GWC, JG announce)  | stable release
 2023-06-18  | 28.4            | 2.22.4           | --            | Jody, Peter Smythe         | maintenance release
 2023-05-18  | 29.1            | 2.23.1           | --            | Ian, (Andrea for GWC)      | stable release
