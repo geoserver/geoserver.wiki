@@ -6,7 +6,7 @@ Specific activities seeking funding are:
 
 * Responding to Security Vulnerabilities as they are reported
 
-* [GeoServer 3 Crowdfunding](https://geoserver.org/sponsor/gs3-crowdfunding)
+* [GeoServer 3](https://geoserver.org/sponsor/gs3-crowdfunding)
 
   Updating to Spring Framework 6 is now urgent as Spring Framework 5.3 has reached end-of-life. To accomplish this goal requires a change to [[Jakarta-EE]] environment, Jetty, Tomcat, Java 17, ImageN, Apache Wicket 10 and more.
   
