@@ -4,7 +4,7 @@ Sponsorship is used to stretch towards goals beyond the reach of a single develo
 
 ## Sponsorship Opportunities
 
-GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via the OpenSource Geospatial Foundation. The [GeoSever website](https://geoserver.org/sponsor/) and [OSGeo website](http://osgeo.org/sponsors/) provide public recognition of financial contributions.
+GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via the OpenSource Geospatial Foundation. The [GeoServer website](https://geoserver.org/sponsor/) and [OSGeo website](http://osgeo.org/sponsors/) provide public recognition of financial contributions.
 
 * GeoServer 3
   
