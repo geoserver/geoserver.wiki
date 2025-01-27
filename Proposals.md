@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP-226 - GeoServer 3](GSIP-226)
-* [GSIP-227 - Content-Security-Policy Headers](GSIP-227)
 
 
 Active Proposals
@@ -14,7 +13,7 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP-221 - MkDocs](GSIP-221)
-* [GSIP-228 - 120 columns format with Palantir formatter](GSIP-228)
+* [GSIP-227 - Content-Security-Policy Headers](GSIP-227)
 * [GSIP-230 - OGCAPI Features Extension](GSIP-230)
 
 
@@ -29,6 +28,7 @@ public release.
 GeoServer 2.27
 
 * [GSIP 229 - File system access isolation](GSIP-229)
+* [GSIP-228 - 120 columns format with Palantir formatter](GSIP-228)
 
 GeoServer 2.26
 
