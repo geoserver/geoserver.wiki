@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP-230 - Promote data dir catalog loader to core](GSIP-230)
 * [GSIP-226 - GeoServer 3](GSIP-226)
 
 
