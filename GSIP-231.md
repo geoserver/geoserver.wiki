@@ -2,12 +2,15 @@
 
 ## Overview
 
+Performance improvements with: single directory traversal to read catalog and configuration; deferred password decryption (avoiding deadlocks); and parallel loading of files and xml parsing.
 
 ### Proposed By
 
+Gabriel Roldan
 
 ### Assigned to Release
 
+2.27.0
 
 ### State
 
@@ -19,8 +22,17 @@
 
 ### Motivation
 
-The module provides common functionality already supported by GDAL and also available in QGIS via dedicated plugins.
+This community module offers improved startup time and is a drop-in replacement.
 
+* Improved Startup Times:
+
+  * For catalogs stored on a local disk performance improvement can exceed 30%, reducing initialization times.
+  * On network filesystems (e.g., NFS), the improvement can reach one order of magnitude, as the module optimizes I/O operations that are inefficient on such storage systems.
+  * In a real-world case involving a catalog with approximately 80,000 layers, hundreds of workspaces, and workspace-specific service configurations, the startup time was reduced from 40 minutes to just 4 minutes using this module.
+
+* Optimized for NFS: Single directory traversal minimizes the number of file operations, addressing inefficiencies in network filesystems.
+
+* Scalable Solution for Large Catalogs: Handles catalogs with thousands of configurations without compromising performance.
 ## Proposal
 
 Actions needed for graduation:
@@ -28,6 +40,7 @@ Actions needed for graduation:
 * Moving the module code from community to core
 * Moving community documentation to configuration section
 * Adding a note to update instructions
+* Document environmental variables ``DATADIR_LOADER_ENABLED`` and ``DATADIR_LOAD_PARALLELISM`` on application properties configuration page.
 
 ### Extension status requirements
 
