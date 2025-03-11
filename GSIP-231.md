@@ -93,4 +93,5 @@ Project Steering Committee:
 
 ## Links
 
-https://osgeo-org.atlassian.net/browse/GEOS-1234
+- https://osgeo-org.atlassian.net/browse/GEOS-11284
+- https://github.com/geoserver/geoserver/pull/8370
