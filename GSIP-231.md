@@ -2,7 +2,7 @@
 
 ## Overview
 
-Performance improvements with: single directory traversal to read catalog and configuration; deferred password decryption (avoiding deadlocks); and parallel loading of files and xml parsing.
+Enhance GeoServer's core catalog loading by integrating the `datadir-catalog-loader` community module, delivering faster startup times, improved scalability for large data directories, and reliable operation across diverse storage systems. Key improvements include a single directory traversal, parallel parsing with a work-stealing thread pool, sequential addition of unsafe catalog objects to prevent deadlocks, and optimized I/O for network filesystems like NFS.
 
 ### Proposed By
 
@@ -22,25 +22,28 @@ Gabriel Roldan
 
 ### Motivation
 
-This community module offers improved startup time and is a drop-in replacement.
+The `datadir-catalog-loader` community module offers significant improvements to GeoServer’s startup performance, particularly for large catalogs and deployments on network filesystems (e.g., NFS, Samba). Building on the solid foundation of the existing DefaultGeoServerLoader, it introduces optimizations that make it an attractive drop-in replacement for a wide range of use cases. Key benefits include:
 
-* Improved Startup Times:
+* **Improved Startup Times**:
+  * Local SSD/NVMe: Up to 3x faster catalog loading (e.g., 85.2s to 28.0s for 100K layers, 792s to 276s for 1M layers).
+  * Network Filesystems: Order-of-magnitude improvements (depending on network bandwidth), due to optimized I/O and single directory traversal.
+  * Real-world Example: A catalog with ~80,000 layers and hundreds of workspaces reduced startup from 40 minutes to 4 minutes.
+* **Scalability**: Efficiently handles catalogs with thousands to millions of configuration objects, leveraging parallel parsing and work-stealing thread pools.
+* **Reliability**: Prevents Spring-related deadlocks (e.g., from `GeoServerExtensions.bean()`) by parsing in parallel and adding unsafe objects (stores, resources, layers) sequentially in the main thread.
+* **Proven in Production**: Since 2022, GeoServer Cloud has used datadir-catalog-loader as the default data directory loader in several production deployments. These include environments with thousands of workspaces and hundreds of thousands of layers, backing applications that implement multitenancy, demonstrating its stability and scalability in real-world, enterprise-grade scenarios.
 
-  * For catalogs stored on a local disk performance improvement can exceed 30%, reducing initialization times.
-  * On network filesystems (e.g., NFS), the improvement can reach one order of magnitude, as the module optimizes I/O operations that are inefficient on such storage systems.
-  * In a real-world case involving a catalog with approximately 80,000 layers, hundreds of workspaces, and workspace-specific service configurations, the startup time was reduced from 40 minutes to just 4 minutes using this module.
+This proposal aligns with GeoServer's goal of enhancing performance and reliability for enterprise-scale deployments while complementing the capabilities of the current loader.
 
-* Optimized for NFS: Single directory traversal minimizes the number of file operations, addressing inefficiencies in network filesystems.
-
-* Scalable Solution for Large Catalogs: Handles catalogs with thousands of configurations without compromising performance.
 ## Proposal
+
+Promote the `datadir-catalog-loader` from a community module to GeoServer's core (`gs-main`) as the default catalog loader, offering an optimized alternative to the existing `DefaultGeoServerLoader` for most scenarios. Specific actions include:
 
 Actions needed for graduation:
 
 * Moving the module code from community to core
 * Moving community documentation to configuration section
 * Adding a note to update instructions
-* Document environmental variables ``DATADIR_LOADER_ENABLED`` and ``DATADIR_LOAD_PARALLELISM`` on application properties configuration page.
+* Document environmental variables `GEOSERVER_DATA_DIR_LOADER_ENABLED` and `GEOSERVER_DATA_DIR_LOADER_THREADS` on application properties configuration page.
 
 ### Extension status requirements
 
@@ -60,11 +63,11 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [ ] Not sure
+   * [x] 81% according to `mvn clean install -Pjacoco` on `gs-main`
 
 5. The module has no IP violations
 
-   * [ ] The code was developed by Gabe from core
+   * [x] The code was developed by Gabriel Roldan under Camptocamp support contracts
 
 6. The module has a page in the user manual
 
