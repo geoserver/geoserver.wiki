@@ -1,4 +1,4 @@
-# GSIP 232- Promote data_dir catalog loader to core 
+# GSIP 231- Promote data_dir catalog loader to core 
 
 ## Overview
 
