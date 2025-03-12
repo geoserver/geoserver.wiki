@@ -63,7 +63,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [x] 81% according to `mvn clean install -Pjacoco` on `gs-main`
+   * [x] 85% according to `mvn clean install -Pjacoco` on `gs-main`
 
 5. The module has no IP violations
 
