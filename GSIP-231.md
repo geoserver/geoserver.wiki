@@ -84,7 +84,7 @@ Finally, while not on the checklist, the module passes the QA checks.
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ian Turton: 
 * Jody Garnett: 
 * Jukka Rahkonen: 
@@ -98,3 +98,4 @@ Project Steering Committee:
 
 - https://osgeo-org.atlassian.net/browse/GEOS-11284
 - https://github.com/geoserver/geoserver/pull/8370
+- https://discourse.osgeo.org/t/geos-11284-promote-community-module-datadir-catalog-loader-to-core/113312
