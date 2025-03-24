@@ -5,7 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-231 - Promote data dir catalog loader to core](GSIP-231)
 * [GSIP-226 - GeoServer 3](GSIP-226)
 
 
@@ -30,6 +29,7 @@ GeoServer 2.27
 
 * [GSIP 229 - File system access isolation](GSIP-229)
 * [GSIP-228 - 120 columns format with Palantir formatter](GSIP-228)
+* [GSIP-231 - Promote data dir catalog loader to core](GSIP-231)
 
 GeoServer 2.26
 
