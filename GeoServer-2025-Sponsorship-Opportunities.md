@@ -20,6 +20,9 @@ GeoServer [sponsorship](https://geoserver.org/sponsor/) is managed by the via th
   
   This activity can be successful with a mix of financial and in-kind contributions.
 
+  
+  GeoServer 2.27.0 Update: Done! Thanks to Andrea, Peter, Gabe, and OSGeo support for accomplishing this goal.
+
 ## Code sprints
 
 The following code sprints are of interest to our community:
