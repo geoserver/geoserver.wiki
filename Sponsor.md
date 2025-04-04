@@ -2,9 +2,9 @@ Information on sponsoring has moved to the GeoServer Website: https://geoserver.
 
 ## Sponsorship Opportunities
 
-Specific activities seeking funding are:
+Specific activities seeking funding and resources are:
 
-* Responding to Security Vulnerabilities as they are reported
+* Responding to Security Vulnerabilities as they are reported.
 
 * [GeoServer 3](https://geoserver.org/sponsor/gs3-crowdfunding)
 
@@ -22,7 +22,7 @@ Specific activities seeking funding are:
   
   We have restored CITE tests as GitHub actions to run for each PR! Next step is to make use of [osgeo offer](https://wiki.osgeo.org/wiki/OGC_Certification_Services) to host GeoServer as a reference implementation and agreement with OGC to obtain certification.
   
-  This activity is accomplished as of 2.27.0 release.
+  Done: This activity is accomplished as of 2.27.0 release.
 
 ### GeoServer 3 Crowdfunding
 
