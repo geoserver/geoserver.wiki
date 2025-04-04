@@ -1,5 +1,7 @@
 Follow up to [[CITE Test Upgrade]], with testing in place we can now work on passing CITE tests and restoring certification.
 
+Done: This activity is accomplished with the 2.27.0 release.
+
 ## Sponsors
 
 Please see our [[Sponsor]] page for details on how to financially supporting this activity.
