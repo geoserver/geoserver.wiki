@@ -11,7 +11,7 @@ The following have been highlighted from [2025 roadmap](https://geoserver.org/be
   * [ ] [[Migrate to spring-security 6]]
   * [ ] [[Remove spring-security-oauth plugin]]
   * [ ] [[Remove spring-security-keycloak plugin]]
-  * [ ] [[Migrate to Jakarta Enterprise Edition]]
+  * [ ] [[Migrate to Jakarta Enterprise Edition]] / [[Jakarta-EE]]
   * [ ] [[Upgrade to Apache Wicket 10]]
   * [ ] [[Upgrade to Java 17]]
   * [ ] [[Migrate to ImageN 1.0]]
@@ -27,7 +27,6 @@ In addition to these projects, these users have volunteered to assist with testi
 Maintenance:
 
 * [[Upgrade H2 1.x to 2.x]]
-* [[Jakarta-EE]]
 
 Architecture and API:
 
