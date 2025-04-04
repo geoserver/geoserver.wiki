@@ -4,11 +4,8 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 
 The following have been highlighted from [2025 roadmap](https://geoserver.org/behind%20the%20scenes/2025/01/13/roadmap.html):
 
-* [[GSIP-230]]:
-  * [x] OGC API Core - support framework for implementing OGC API Services
-  * [x] OGC API - Features
-* CITE Certification
-  * [x] [[Restore CITE Certification]]
+* [x] [[GSIP-230]] OGC API - Features
+* [x] [[Restore CITE Certification]]
 * [GeoSever 3](https://geoserver.org/sponsor/gs3-crowdfunding)
   * [ ] [[Migrate to spring-framework-6]]
   * [ ] [[Migrate to spring-security 6]]
@@ -18,22 +15,9 @@ The following have been highlighted from [2025 roadmap](https://geoserver.org/be
   * [ ] [[Upgrade to Apache Wicket 10]]
   * [ ] [[Upgrade to Java 17]]
   * [ ] [[Migrate to ImageN 1.0]]
+* [ ] [[Migrate documentation to mkdocs]]
 
 Please visit each activities wiki page to coordinate the activity.
-
-# 2024 Roadmap
-
-The following projects have been taken from [2024 roadmap](https://geoserver.org/behind+the+scenes/2024/01/03/roadmap.html).
-
-* [[Migrate documentation to mkdocs]] `<--` **Needs ordinary users to review!**
-* [[Migrate to spring-framework-6]]
-* [[Migrate to spring-security 6]]
-* [[Remove spring-security-oauth plugin]]
-* [[Remove spring-security-keycloak plugin]]
-* [[Migrate to Jakarta Enterprise Edition]]
-* [[Upgrade to Apache Wicket 10]]
-* [[Upgrade to Java 17]]
-* [[Migrate to ImageN 1.0]]
 
 In addition to these projects, these users have volunteered to assist with testing.  Lead developers, please feel free to call upon them as needed:
 * [[Testing volunteers]]
@@ -44,10 +28,6 @@ Maintenance:
 
 * [[Upgrade H2 1.x to 2.x]]
 * [[Jakarta-EE]]
-
-Quality assurance:
-
-* [[Restore CITE Certification]]
 
 Architecture and API:
 
@@ -60,6 +40,10 @@ User experience:
 If you have capacity to work on any of the following we welcome the assistance. The GeoServer PSC has access to a small amount of funding via OSGeo and [sponsorship](sponsor) to work on these activities.
 
 # Completed
+
+## GeoServer 2.27
+
+* [[Restore CITE Certification]]
 
 ## GeoServer 2.21
 
