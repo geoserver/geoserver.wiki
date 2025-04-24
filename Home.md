@@ -9,6 +9,7 @@ Contents:
 * [[GSOC Ideas]]
 * [[Maintenance & Roadmap]]
 * [[Sponsor]]
+* [[Correspondence]]
 
 ## Wiki Tips and Instructions
 
