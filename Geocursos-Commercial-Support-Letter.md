@@ -1,6 +1,7 @@
 The following letter is provided at request of Fernando Quadro to acknowledge the role Geocursos plays in offering [GeoServer Commercial Support](https://geoserver.org/support/):
 
-* PDF Pending
+* [Geocursos Commercial Support Letter.pdf](https://github.com/user-attachments/files/19912789/Geocursos.Commercial.Support.Letter.pdf)
+
 
 Draft Letter:
 
