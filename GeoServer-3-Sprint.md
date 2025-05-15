@@ -1,4 +1,4 @@
-This is the key activity of Milestone 2 Migration! 
+This is the key activity of Milestone 2 Migration! The goal is to perform the key refactor, and have the software compiling at the end of the sprint. 
 
 When:
 
@@ -13,9 +13,11 @@ When:
 
 If you are in position to attend the sprint, please add your name to the list below. We can confirm details and indicate travel or accommodation costs are covered.
 
-| Developer | Organization | Accommodation | Travel | Confirmed |
+| Name | Organization | Accommodation | Travel | Confirmed |
 | --------- | ------------ | ------------- | ------ | --------- |
 | Jody Garnett | GeoCat | | | |
+
+This sprint is focused on Java Developers. We do not expect to have running software at the end of the sprint.
 
 ## Planning
 
