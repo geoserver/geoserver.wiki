@@ -3,16 +3,13 @@ GeoServer 3 project is underway, updating key technologies and components over t
 ## About GeoServer 3
 
 * [GeoServer 3 Crowdfunding](https://geoserver.org/sponsor/gs3-crowdfunding) (Includes FAQ)
-* [Project Plan](https://docs.google.com/document/d/1EmI1kDsqeoxB9GANiiaZy56RY0pWbl6GqD4fq8EJ4oo/edit?tab=t.0#heading=h.u9va0zovek8y)
-* [[GSIP-226]]
-
-### Communication
-
+  * [Project Plan](https://docs.google.com/document/d/1EmI1kDsqeoxB9GANiiaZy56RY0pWbl6GqD4fq8EJ4oo/edit?tab=t.0#heading=h.u9va0zovek8y)
+  * [[GSIP-226]]
 * [2024 roadmap plans](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html)
-* [GeoServer 2024 Q3 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/07/22/developer-update.html)
-* [GeoServer 2024 Q4 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/10/04/developer-update.html)
+  * [GeoServer 2024 Q3 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/07/22/developer-update.html)
+  * [GeoServer 2024 Q4 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/10/04/developer-update.html)
 * [GeoServer 2025 Roadmap](https://geoserver.org/behind%20the%20scenes/2025/01/13/roadmap.html)
-* [GeoServer 2025 Q2 Developer Update](https://geoserver.org/behind%20the%20scenes/2025/05/13/developer-update.html)
+  * [GeoServer 2025 Q2 Developer Update](https://geoserver.org/behind%20the%20scenes/2025/05/13/developer-update.html)
 
 ### Technoogy Update
 
