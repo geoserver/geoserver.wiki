@@ -1,4 +1,4 @@
-This is the key activity of Milestone 2 Migration! The goal is to perform the key refactor, and have the software compiling at the end of the sprint. 
+This is the key activity of the [[GeoServer 3]] Milestone 2 Migration! The goal is to perform the key refactor, and have the software compiling at the end of the sprint. 
 
 When:
 
