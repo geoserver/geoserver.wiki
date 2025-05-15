@@ -26,6 +26,8 @@ Development activities:
 * ImageN Online Code Sprint (May 26-30)
 * Milestone 1 deliverables to be included in GeoServer 2.28.0 release in September (following GeoServer time boxed release cycle).
 
+<img width="839" alt="image" src="https://github.com/user-attachments/assets/53fe307c-de57-4eae-a4e5-83a9e5825e03" />
+
 Progress:
 
 * [ ] [[Upgrade to Java 17]]
@@ -38,6 +40,9 @@ The migration to spring-framework-6 is a carefully coordinated activity across n
 Development activities:
 
 * [[GeoServer 3 Sprint]] - in person code sprint in September/October after the release of GeoServer 2.28.0.
+* Milestone 2 deliverables compile and function well enough to be run locally in a development environemnt 
+
+<img width="840" alt="image" src="https://github.com/user-attachments/assets/1f26dab6-5445-4232-a5d9-14fa8f446f29" />
 
 Progress:
 
@@ -55,7 +60,10 @@ With the core projects updated and the end of the “code-freeze” integration 
 
 Development activities:
 
-* Milestone 3 activities available early-access by end of the year, and slated for wider use in March (following GeoServer's time-boxed schedule).
+* Milestone 3 deliverables available via nightly builds by end of the year for testing
+* GeoSever 3.0 would be slated for wider use in March (following GeoServer's time-boxed schedule).
+
+<img width="851" alt="image" src="https://github.com/user-attachments/assets/b3d26c72-1f89-4358-95e7-2cb060ab0320" />
 
 Progress:
 
