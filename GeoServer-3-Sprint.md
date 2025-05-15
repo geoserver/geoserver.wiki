@@ -11,13 +11,17 @@ When:
 
 ## Attending
 
-If you are in position to attend the sprint, please add your name to the list below. We can confirm details and indicate travel or accommodation costs are covered.
+This sprint is focused on Java Developers - as we do not expect to have running software during the course of the sprint.
 
-| Name | Organization | Accommodation | Travel | Confirmed |
+If you are in position to attend the sprint, please add your name to the list below. 
+
+| Developer | Location | Accommodation | Travel | Confirmed |
 | --------- | ------------ | ------------- | ------ | --------- |
-| Jody Garnett | GeoCat | | | |
+| Jody Garnett (GeoCat) | Canada | | | |
 
-This sprint is focused on Java Developers. We do not expect to have running software at the end of the sprint.
+Once sprint date and location is established, we can update the table to confirm your attendance, travel and accommodation.
+
+
 
 ## Planning
 
