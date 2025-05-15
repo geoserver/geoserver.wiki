@@ -6,7 +6,7 @@ The following have been highlighted from [2025 roadmap](https://geoserver.org/be
 
 * [x] [[GSIP-230]] OGC API - Features
 * [x] [[Restore CITE Certification]]
-* [[GeoSever 3]]
+* [[GeoServer 3]]
   * [ ] [[Migrate to spring-framework-6]]
   * [ ] [[Migrate to spring-security 6]]
   * [ ] [[Remove spring-security-oauth plugin]]
