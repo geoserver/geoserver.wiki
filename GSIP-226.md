@@ -106,6 +106,11 @@ Project Steering Committee:
 
 ## Links
 
+* [[GeoSever 3]]
+* [GeoServer 3 Crowdfunding](https://geoserver.org/sponsor/gs3-crowdfunding) (Includes FAQ)
+  * [GeoServer 3 Call for Crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3.html)
 * [GeoServer 2024 Roadmap Planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html)
-* [GeoServer 2024 Q3 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/07/22/developer-update.html)
-* [GeoServer 3 Call for Crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3.html)
+  * [GeoServer 2024 Q3 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/07/22/developer-update.html)
+  * [GeoServer 2024 Q4 Developer Update](https://geoserver.org/behind%20the%20scenes/2024/10/04/developer-update.html)
+* [GeoServer 2025 Roadmap](https://geoserver.org/behind%20the%20scenes/2025/01/13/roadmap.html)
+  * [GeoServer 2025 Q2 Developer Update](https://geoserver.org/behind%20the%20scenes/2025/05/13/developer-update.html)
