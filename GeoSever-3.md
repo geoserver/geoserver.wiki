@@ -37,7 +37,7 @@ The migration to spring-framework-6 is a carefully coordinated activity across n
 
 Development activities:
 
-* In person code sprint in September/March after the release of GeoServer 2.28.0.
+* [[GeoServer 3 Sprint]] - in person code sprint in September/October after the release of GeoServer 2.28.0.
 
 Progress:
 
