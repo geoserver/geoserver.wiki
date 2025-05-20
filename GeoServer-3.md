@@ -11,7 +11,7 @@ GeoServer 3 project is underway, updating key technologies and components over t
 * [GeoServer 2025 Roadmap](https://geoserver.org/behind%20the%20scenes/2025/01/13/roadmap.html)
   * [GeoServer 2025 Q2 Developer Update](https://geoserver.org/behind%20the%20scenes/2025/05/13/developer-update.html)
 
-### Technoogy Update
+### Technology Update
 
 The following updates are required for spring-framework-6, each update requiring several others to occur at the same time.
 
@@ -40,7 +40,7 @@ The migration to spring-framework-6 is a carefully coordinated activity across n
 Development activities:
 
 * [[GeoServer 3 Sprint]] - in person code sprint in September/October after the release of GeoServer 2.28.0.
-* Milestone 2 deliverables compile and function well enough to be run locally in a development environemnt 
+* Milestone 2 deliverables compile and function well enough to be run locally in a development environment 
 
 <img width="840" alt="image" src="https://github.com/user-attachments/assets/1f26dab6-5445-4232-a5d9-14fa8f446f29" />
 
@@ -61,7 +61,7 @@ With the core projects updated and the end of the “code-freeze” integration 
 Development activities:
 
 * Milestone 3 deliverables available via nightly builds by end of the year for testing
-* GeoSever 3.0 would be slated for wider use in March (following GeoServer's time-boxed schedule).
+* GeoServer 3.0 would be slated for wider use in March (following GeoServer's time-boxed schedule).
 
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/b3d26c72-1f89-4358-95e7-2cb060ab0320" />
 
