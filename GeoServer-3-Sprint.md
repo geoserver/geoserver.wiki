@@ -18,6 +18,8 @@ If you are in position to attend the sprint, please add your name to the list be
 | Developer | Location | Accommodation | Travel | Confirmed |
 | --------- | ------------ | ------------- | ------ | --------- |
 | Jody Garnett (GeoCat) | Canada | | | |
+| Pierre Mauduit (camptocamp) | France | | | |
+| Cécile Vuilleumier (camptocamp) | Switzerland | | | |
 
 Once sprint date and location is established, we can update the table to confirm your attendance, travel and accommodation.
 
