@@ -128,4 +128,4 @@ Project Steering Committee:
 
 ## Links
 
-* [Pull Requests GSIP-229](https://github.com/geoserver/geoserver/pulls?q=is%3Apr+GSIP+229+is%3Aclosed)
+* [Pull Requests GSIP-229](https://github.com/geoserver/geoserver/pulls?q=is%3Apr+GSIP+229)
