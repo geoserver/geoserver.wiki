@@ -10,7 +10,8 @@ Gabriel Roldan
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.28.0
+* GeoServer 2.28.0
+* GeoWebCache 1.28.0
 
 ### State
 
