@@ -10,7 +10,7 @@ Gabriel Roldan
 
 ### Assigned to Release
 
-This proposal is for GeoServer 3.0.
+This proposal is for GeoServer 2.28.0
 
 ### State
 
