@@ -32,7 +32,8 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|----------------------------|-------------
 2025-08-18  | 32.5            | 2.26.5           | 1.26.5        |                            | maintenance release
 2025-07-18  | 33.2            | 2.27.2           | 1.27.2        |                            | stable release
-2025-06-18  | 32.4            | 2.26.4           | 1.26.4        |                            | maintenance release
+2025-06-18  | 32.4            | 2.26.4           | 1.26.4        | Peter                      | maintenance release
+2025-06-18  | not needed      | not needed       | not needed    | Peter                      | maintenance release
 2025-05-13  | 33.1            | 2.27.1           | 1.27.1        | Jody, Andrea, Peter        | stable release
 2025-05-13  | 32.3            | 2.26.3           | 1.26.3        | Jody, Andrea, Peter        | maintenance release
 2025-05-13  | 31.7            |                  | 1.25.6        | Jody, Andrea, Peter        | archive release
