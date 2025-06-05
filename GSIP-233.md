@@ -1,0 +1,65 @@
+# GSIP 233 - Unsupported Extensions
+
+## Overview
+
+We have a category of community modules (included in the nightly build) which are stable in practical terms.
+Publish these as "unsupported" use for "as-is" use.
+
+### Proposed By
+
+Jody
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.28.0 release.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+## Proposal
+
+1. Create We have a number of modules in community/pom.xml `release` profile short-listed to be compiled with nightly builds.
+2. Follow GeoTools lead in creating "unsupported extensions", to be used "as-is".
+3. Community module contact can ask share their work as "unsupported":
+
+   * require: documentation page
+   * module status entry indicating unsupported
+   * recommended: welcome page warning for administrator (perhaps one warning if any module status marked unsupported)
+   * recommended: github workflow to run tests, without failing PRs)
+
+4. Modify release script to upload these to SF in an "unsupported" folder.
+   * benefit: provides a stable version number for geoserver docker and kartoza docker to use
+     (allows docker image to be stable, even if it is downloading extensions on startup)
+
+### Backwards Compatibility
+
+* Additional feature only
+* geoserver docker, and kartoza docker images will need to know about the new download location
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett: +1 initial motion
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+* Peter Smythe: 
+
+## Links
+
+* https://github.com/geoserver/docker/pull/102 
