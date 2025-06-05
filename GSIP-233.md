@@ -23,6 +23,8 @@ This proposal is for GeoServer 2.28.0 release.
 
 ### Motivation
 
+On going point of friction.
+
 ## Proposal
 
 1. Create We have a number of modules in community/pom.xml `release` profile short-listed to be compiled with nightly builds.
