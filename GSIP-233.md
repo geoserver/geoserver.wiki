@@ -42,8 +42,9 @@ On going point of friction.
 
 ### Backwards Compatibility
 
-* Additional feature only
-* geoserver docker, and kartoza docker images will need to know about the new download location
+* This is a new feature for GeoServer, so no backwards compatibility issue for the Application
+* Nightly builds will continue to publish to "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
+* geoserver docker, and kartoza docker images can be updated to take advantage of new release location
 
 ## Feedback
 
