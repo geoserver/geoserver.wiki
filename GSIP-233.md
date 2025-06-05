@@ -31,13 +31,24 @@ On going point of friction.
 2. Follow GeoTools lead in creating "unsupported extensions", to be used "as-is".
 3. Community module contact can ask share their work as "unsupported":
 
-   * require: documentation page
+   * require: user guide documentation page
    * module status entry indicating unsupported
    * recommended: welcome page warning for administrator (perhaps one warning if any module status marked unsupported)
-   * recommended: github workflow to run tests, without failing PRs)
+   * recommended: github workflow to run tests, configured to run without failing PRs
 
-4. Modify release script to upload these to SF in an "unsupported" folder.
-   * benefit: provides a stable version number for geoserver docker and kartoza docker to use
+4. Modify release script to upload these to SF in an "unsupported" folder:
+   
+   ```
+   GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
+   GeoServer/2.28.0/extensions/...
+   GeoServer/2.28.0/unsupported/geoserver-2.28.0-acl-plugin.zip
+   GeoServer/2.28.0/unsupported/...
+   GeoServer/2.28.0/geoserver-28.28.0-bin.zip
+   GeoServer/2.28.0/geoserver-28.28.0-war.zip
+   GeoServer/2.28.0/...
+   ```
+    
+   benefit: provides a stable version number for geoserver docker and kartoza docker to use
      (allows docker image to be stable, even if it is downloading extensions on startup)
 
 ### Backwards Compatibility
