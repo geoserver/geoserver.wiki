@@ -45,11 +45,11 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    | contact | developer | active developer | active maintainer | Active developer to review PRs |
    | stable |  |  | required | |
    | test coverage | | 30% | 60% |  |
-   | QA checks |  |  | required |  |
+   | QA checks |  | formatting | full-qa |  |
    | IP Review | | required | required | headers + code providence |
-   | User manual | | page | page | Function, and limitations to address for graduation |
+   | User manual | | page | page | Function + limitations to address for graduation |
    | CLA | required | required | required | |
-   | module status | | required | required | note: new requirement |
+   | module status | | required | required | see below |
    | license notice | | required | required |  |
    | assembly | | required | required |  |
 
