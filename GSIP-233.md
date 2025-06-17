@@ -92,7 +92,7 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
 
    Contact each "communityRelease" module author to ask if they wish to share their support "as-is" for release.
 
-   The following list 
+   The following list is the initial target (if developer agrees).
    
    | community module | release | notes |
    | ---------------- | ------- | ----- |
