@@ -58,9 +58,9 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
    
      Assemnly packages module for distribution, including license information identified during providence review.
 
-  * Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
+   * Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
    
-    While these tests are not run during the release process it allows community module maintainer.
+     While these tests are not run during the release process it allows community module maintainer.
 
 4. Welcome page warning for administrator indicating when community modules used.
    
