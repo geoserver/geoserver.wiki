@@ -73,7 +73,7 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
          EXTENSION;
          COMMUNITY
        }
-       ModuleClass getClass();
+       ModuleClass getModuleClass();
    }
    ```
 
