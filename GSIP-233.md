@@ -63,6 +63,8 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
     While these tests are not run during the release process it allows community module maintainer.
 
 4. Welcome page warning for administrator indicating when community modules used.
+   
+   *This notice can clearly indicate these modules require resources to be successful.*
 
    ModuleStatus API change:
    
@@ -93,7 +95,12 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
    GeoServer/2.28.0/...
    ```
 
-7. Update geoserver docker script with the new location above.
+7. Update the release template with a clear "Community" heading:
+   
+   *The following community modules are provided for you to try-out and are seeking additional funding to be completed.*
+   *If you find these useful, please support their development directly or via sponsorship*.
+
+8. Update geoserver docker script with the new location above.
 
    This approach provides a stable URL to use when downloading extension modules
    and community modules during image startup. Allowing community modules to be used
