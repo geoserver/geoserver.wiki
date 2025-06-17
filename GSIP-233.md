@@ -45,7 +45,8 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
    | User manual | | page | page | Page documenting function and usage |
    | CLA | required | required | required | |
    | module status | | required | required | note: new requirement |
-   | assembly | | required | required | 
+   | license notice | | required | required |  |
+   | assembly | | required | required |  |
 
 3. Welcome page warning for administrator indicating when community modules used.
 
