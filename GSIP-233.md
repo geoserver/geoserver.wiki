@@ -82,6 +82,68 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
 5. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
 
    Contact each "communityRelease" module author to ask if they wish to share their support "as-is" for release.
+
+   The following list 
+   
+   | community module | release | notes |
+   | ---------------- | ------- | ----- |
+   | acl | yes | geoserver-cloud |
+   | backup-restore |  |  |
+   | cog | yes | | gs3 |
+   | colormap |  |  |
+   | cov-json |  |  |
+   | dds |  |  |
+   | dyndimension | no | wicket 9 regression |
+   | elasticsearch | yes | gs3 |
+   | features-autopopulate |  |  |
+   | features-templating | yes | gs3 |
+   | flatgeobuf |  |  |
+   | gdal |  |  |
+   | geoparquet | yes | gs3 |
+   | geopkg |  |  |
+   | gpxppio |  |  |
+   | graticule | yes | gs3 |
+   | gsr |  |  |
+   | gwc-azure-blob | yes | gs3 |
+   | gwc-mbtiles |  |  |
+   | gwc-sqlite |  |  |
+   | hz-cluster | yes | gs3 |
+   | importer-jdbc |  |  |
+   | jdbcconfig | yes | gs3 |
+   | jdbcstore | yes | gs3 |
+   | jms-cluster | yes | gs3 |
+   | jwt-headers | yes | gs3 |
+   | libdeflate | yes | gs3 |
+   | mbtiles |  |  |
+   | mbtiles-store |  |  |
+   | monitor-kafka |  |  |
+   | monitor-micrometer |  |  |
+   | ncwms | yes | gs3 |
+   | netcdf-ghrsst |  |  |
+   | notification |  |  |
+   | notification-common |  |  |
+   | notification-geonode |  |  |
+   | ogcapi | yes | gs3 |
+   | oseo | yes | gs3 |
+   | proxy-base-ext | yes | gs3 |
+   | rest-openapi | yes | gs3 |
+   | s3-geotiff |  |  |
+   | schemaless-features | yes | gs3 |
+   | security |  |  |
+   | smart-data-loader | yes | gs3 |
+   | solr |  |  |
+   | spatialjson |  |  |
+   | stac-datastore | yes | gs3 |
+   | taskmanager |  |  |
+   | vector-mosaic | yes | gs3 |
+   | vsi |  |  |
+   | web-ogr |  |  |
+   | web-service-aut |  |  |h
+   | webp |  |  |
+   | wfs-freemarker | yes | gs3 |
+   | wps-download-netcdf  |  |  |
+   | wps-longitudinal-profile | yes | used by GeoOrchestra |
+   | wps-remote |  |  |
    
 6. Modify release script to upload these to SF in an "community" folder:
    
