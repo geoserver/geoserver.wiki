@@ -28,7 +28,7 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
 
 ## Proposal
 
-1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html):
+1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html) in developer guide:
 
    * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
    * **Releasing a community module** - new addition covered by this proposal 
