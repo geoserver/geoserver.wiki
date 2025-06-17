@@ -74,12 +74,17 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    
    ```java
    public interface ModuleStatus {
-       Enum ModuleClass {
+       Enum Category {
          CORE;
          EXTENSION;
          COMMUNITY
        }
-       ModuleClass getModuleClass();
+
+       /** Matches the community module documentation */
+       Category getCategory();
+
+       /** Email address(s) separated by comma, to show to GeoServer Admins */
+       String getModuleContacts();
    }
    ```
 
