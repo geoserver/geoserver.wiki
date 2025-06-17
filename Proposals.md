@@ -5,9 +5,9 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-233 Unsupported Extensions](GSIP-233)
+* [GSIP-233 Community Release Requirements](GSIP-233)
 * [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
-* [GSIP-226 - GeoServer 3](GSIP-226)
+* [GSIP-226 GeoServer 3](GSIP-226)
 
 
 Active Proposals
