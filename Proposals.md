@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP-233 Community Release Requirements](GSIP-233)
-* [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
 * [GSIP-226 GeoServer 3](GSIP-226)
 
 
@@ -14,6 +13,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
+* [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
 * [GSIP-221 - MkDocs](GSIP-221)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
