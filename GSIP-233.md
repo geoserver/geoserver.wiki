@@ -57,11 +57,14 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    
    * Community module maintain independent ``src/assembly/assembly.xml``
    
-     Assemnly packages module for distribution, including license information identified during providence review.
+     Assembly packages module for distribution, including license information identified during providence review.
 
-   * Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
-   
-     While these tests are not run during the release process it allows community module maintainer.
+   * GitHub workflow to run communityRelease tests on pull-request with `fail-at-end` so all community modules are tested.
+     
+     Goal check if an API change (for example) specific community module needs to be fixed or excluded.
+     Please tag author in the PR when excluding a community module, so they have a chance to restore their community module in the future.
+     
+     research: Can workflow provide a nice message, or at least echo a statement? Use add-pr-comment get hub action. 
 
 4. Welcome page warning for administrator indicating when community modules used.
    
