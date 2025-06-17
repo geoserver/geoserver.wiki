@@ -35,7 +35,7 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
 
    The new heading outlines the "extension lite" requirements below. When ready to be released a community module developer
-   submits a pull-request updating the `community/pom.xml` and user guide (including listing your name as active developer).
+   submits a pull-request updating the `community/pom.xml` and user guide (including listing your their name as active developer).
   
 2. The communityRelease "extension lite" requirements:
    
