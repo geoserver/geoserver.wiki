@@ -1,4 +1,4 @@
-# GSIP 233 - Community Release Profile
+# GSIP 233 - Community Release Requirements 
 
 ## Overview
 
@@ -38,7 +38,7 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
   
 2. The "extension lite" requirements:
    
-   | requirement | community | community release | extension | notes |
+   | requirement | community | communityRelease | extension | notes |
    | -- | -- | -- | -- |  -- | 
    | general interest | required | required | required | not site-specific |
    | contact | developer | active developer | active maintainer | Active developer to review PRs |
