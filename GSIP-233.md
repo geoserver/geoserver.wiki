@@ -32,23 +32,37 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
   * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
   * **Releasing a community module** - new addition covered by this proposal 
   * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
+
+  The new heading outlines the "extension lite" requirements below, the proposal is to submit a PR meeting the requirements
+  (including listing your name as active developer).
   
 2. The "extension lite" requirements:
    
-   | requirement | community-devel | community-release | extension | notes |
+   | requirement | community | community release | extension | notes |
    | -- | -- | -- | -- |  -- | 
    | general interest | required | required | required | not site-specific |
-   | contact | developer | active developer | active maintainer | Developer contact to review PRs, fix build |
+   | contact | developer | active developer | active maintainer | Active developer to review PRs |
    | stable |  |  | required | |
-   | test coverage | | 40% | 60% | note: increase of test coverage for extension |
+   | test coverage | | 30% | 60% |  |
+   | QA checks |  |  | required |  |
    | IP Review | | required | required | Not just headers, check the code providence |
-   | User manual | | page | page | Page documenting function and usage |
+   | User manual | | page | page | Page documenting function, and limitations to address for graduation |
    | CLA | required | required | required | |
    | module status | | required | required | note: new requirement |
    | license notice | | required | required |  |
    | assembly | | required | required |  |
 
-3. Welcome page warning for administrator indicating when community modules used.
+3. Build:
+   
+   * Community module maintain independent ``src/assembly/assembly.xml``
+   
+     Assemnly packages module for distribution, including license information identified during providence review.
+
+  * Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
+   
+    While these tests are not run during the release process it allows community module maintainer.
+
+4. Welcome page warning for administrator indicating when community modules used.
 
    ModuleStatus API change:
    
@@ -64,20 +78,11 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
        ...
    }
 
-4. Community module maintains its own independent src/assembly/assembly.xml
+5. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
+
+   Contact each "communityRelease" module author to ask if they wish to share their support "as-is" for release.
    
-   Package module for distribution, including license information identified during providence review.
-
-5. Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
-   
-   While these tests are not run during the release process it allows community module maintainer.
-
-
-3. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
-
-   We can contact each community module author to ask if they wish to share their support "as-is" for release.
-   
-4. Modify release script to upload these to SF in an "community" folder:
+6. Modify release script to upload these to SF in an "community" folder:
    
    ```
    GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
@@ -89,7 +94,7 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
    GeoServer/2.28.0/...
    ```
 
-5. Update geoserver docker script with the new location above.
+7. Update geoserver docker script with the new location above.
 
    This approach provides a stable URL to use when downloading extension modules
    and community modules during image startup. Allowing community modules to be used
@@ -122,4 +127,5 @@ Project Steering Committee:
 
 ## Links
 
+* https://docs.geoserver.org/latest/en/developer/policies/community-modules.html
 * https://github.com/geoserver/docker/pull/102 
