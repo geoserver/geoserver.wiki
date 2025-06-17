@@ -45,8 +45,8 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
    | stable |  |  | required | |
    | test coverage | | 30% | 60% |  |
    | QA checks |  |  | required |  |
-   | IP Review | | required | required | Not just headers, check the code providence |
-   | User manual | | page | page | Page documenting function, and limitations to address for graduation |
+   | IP Review | | required | required | headers + code providence |
+   | User manual | | page | page | Function, and limitations to address for graduation |
    | CLA | required | required | required | |
    | module status | | required | required | note: new requirement |
    | license notice | | required | required |  |
