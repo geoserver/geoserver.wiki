@@ -1,10 +1,10 @@
-# GSIP 233 - Unsupported Extensions
+# GSIP 233 - Community Release Profile
 
 ## Overview
 
-We have a category of community modules (included in the nightly build) which are stable in practical terms.
-Publish these as "unsupported" use for "as-is" use.
+We have 53 out of 63 community modules included in the same "communityRelease" profile including in the nightly builds.
 
+This proposal tightens up the requirements so we can include a portion of these "as-is" in the release downloads.
 ### Proposed By
 
 Jody
@@ -23,33 +23,76 @@ This proposal is for GeoServer 2.28.0 release.
 
 ### Motivation
 
-On going point of friction.
+Define an "extension lite" minimal requirements allowing distribution. This is specifically to provide downloads for docker images like kartoza which mixing of release and community artifacts.
 
 ## Proposal
 
-1. Create We have a number of modules in community/pom.xml `release` profile short-listed to be compiled with nightly builds.
-2. Follow GeoTools lead in creating "unsupported extensions", to be used "as-is".
-3. Community module contact can ask share their work as "unsupported":
+1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html):
 
-   * require: user guide documentation page
-   * module status entry indicating unsupported
-   * recommended: welcome page warning for administrator (perhaps one warning if any module status marked unsupported)
-   * recommended: github workflow to run tests, configured to run without failing PRs
+  * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
+  * **Releasing a community module** - new addition covered by this proposal 
+  * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
+  
+2. The "extension lite" requirements:
+   
+   | requirement | community-devel | community-release | extension | notes |
+   | -- | -- | -- | -- |  -- | 
+   | general interest | required | required | required | not site-specific |
+   | contact | developer | active developer | active maintainer | Developer contact to review PRs, fix build |
+   | stable |  |  | required | |
+   | test coverage | | 40% | 60% | note: increase of test coverage for extension |
+   | IP Review | | required | required | Not just headers, check the code providence |
+   | User manual | | page | page | Page documenting function and usage |
+   | CLA | required | required | required | |
+   | module status | | required | required | note: new requirement |
+   | assembly | | required | required | 
 
-4. Modify release script to upload these to SF in an "unsupported" folder:
+3. Welcome page warning for administrator indicating when community modules used.
+
+   ModuleStatus API change:
+   
+   ```java
+   public interface ModuleStatus {
+       Enum ModuleClass {
+         CORE;
+         EXTENSION;
+         COMMUNITY
+       }
+       ...
+       ModuleClass getClass();
+       ...
+   }
+
+4. Community module maintains its own independent src/assembly/assembly.xml
+   
+   Package module for distribution, including license information identified during providence review.
+
+5. Optional: GitHub workflow to run community module tests on pull-request, but not the active developer branches.
+   
+   While these tests are not run during the release process it allows community module maintainer.
+
+
+3. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
+
+   We can contact each community module author to ask if they wish to share their support "as-is" for release.
+   
+4. Modify release script to upload these to SF in an "community" folder:
    
    ```
    GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
    GeoServer/2.28.0/extensions/...
-   GeoServer/2.28.0/unsupported/geoserver-2.28.0-acl-plugin.zip
-   GeoServer/2.28.0/unsupported/...
+   GeoServer/2.28.0/community/geoserver-2.28.0-acl-plugin.zip
+   GeoServer/2.28.0/community/...
    GeoServer/2.28.0/geoserver-28.28.0-bin.zip
    GeoServer/2.28.0/geoserver-28.28.0-war.zip
    GeoServer/2.28.0/...
    ```
-    
-   benefit: provides a stable version number for geoserver docker and kartoza docker to use
-     (allows docker image to be stable, even if it is downloading extensions on startup)
+
+5. Update geoserver docker script with the new location above.
+
+   This approach provides a stable URL to use when downloading extension modules
+   and community modules during image startup. Allowing community modules to be used
+   even when they are under active development.
 
 ### Backwards Compatibility
 
@@ -58,6 +101,8 @@ On going point of friction.
 * geoserver docker, and kartoza docker images can be updated to take advantage of new release location
 
 ## Feedback
+
+* https://discourse.osgeo.org/t/discussion-gsip-233-unsupported-extensions/147488
 
 ## Voting
 
