@@ -4,7 +4,8 @@
 
 We have 53 out of 63 community modules included in the same "communityRelease" profile including in the nightly builds.
 
-This proposal tightens up the requirements so we can include a portion of these "as-is" in the release downloads.
+This proposal tightens up the requirements so we can include a portion of these "as-is" in the release downloads, both to secure funds and gather real world experience required to be promoted to an extension.
+
 ### Proposed By
 
 Jody
@@ -23,18 +24,18 @@ This proposal is for GeoServer 2.28.0 release.
 
 ### Motivation
 
-Define an "extension lite" minimal requirements allowing distribution. This is specifically to provide downloads for docker images like kartoza which mix of release and community artifacts together.
+Define an "extension lite" minimal requirements allowing distribution of a community module. This is specifically to provide downloads for docker images like kartoza which mix of release and community artifacts together.
 
 ## Proposal
 
 1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html):
 
-  * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
-  * **Releasing a community module** - new addition covered by this proposal 
-  * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
+   * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
+   * **Releasing a community module** - new addition covered by this proposal 
+   * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
 
-  The new heading outlines the "extension lite" requirements below, the proposal is to submit a PR meeting the requirements
-  (including listing your name as active developer).
+   The new heading outlines the "extension lite" requirements below. When ready to be released a community module developer
+   submits a pull-request updating the `community/pom.xml` and user guide (including listing your name as active developer).
   
 2. The communityRelease "extension lite" requirements:
    
