@@ -23,7 +23,7 @@ This proposal is for GeoServer 2.28.0 release.
 
 ### Motivation
 
-Define an "extension lite" minimal requirements allowing distribution. This is specifically to provide downloads for docker images like kartoza which mixing of release and community artifacts.
+Define an "extension lite" minimal requirements allowing distribution. This is specifically to provide downloads for docker images like kartoza which mix of release and community artifacts together.
 
 ## Proposal
 
@@ -36,7 +36,7 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
   The new heading outlines the "extension lite" requirements below, the proposal is to submit a PR meeting the requirements
   (including listing your name as active developer).
   
-2. The "extension lite" requirements:
+2. The communityRelease "extension lite" requirements:
    
    | requirement | community | communityRelease | extension | notes |
    | -- | -- | -- | -- |  -- | 
@@ -73,10 +73,9 @@ Define an "extension lite" minimal requirements allowing distribution. This is s
          EXTENSION;
          COMMUNITY
        }
-       ...
        ModuleClass getClass();
-       ...
    }
+   ```
 
 5. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
 
