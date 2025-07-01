@@ -4,7 +4,9 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | Tomcat\*\*\*      
 ----------|-------------|----------|---------|---------|-----------|----------|-------------
-2.27.x ?  | 1.27.x      | 33.x     | 2025-03 | 2025-10 | 2026-04   | ?        | ?
+3.0.x     | 1.3.x       | 34.x     | 2026-03 | Main-10 | 2027-04   | 17,21    | 11
+2.28.x    | 1.28.x      | 34.x     | 2025-09 | 2026-04 | 2026-09   | 17,21    | 9
+2.27.x    | 1.27.x      | 33.x     | 2025-03 | 2025-10 | 2026-04   | 11,17    | 9
 2.26.x    | 1.26.x      | 32.x     | 2024-09 | 2025-04 | 2025-09   | 11,17    | 8.5, 9
 2.25.x    | 1.25.x      | 31.x     | 2024-03 | 2024-10 | 2025-04   | 11       | 8.5, 9
 2.24.x    | 1.24.x      | 30.x     | 2023-09 | 2024-04 | 2024-08   | 11       | 8.5, 9
@@ -22,7 +24,7 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | 
 
 \*\*\* GeoServer is a J2EE web-application as supported by Apache Tomcat. The Apache Tomcat 9.x is the last branch providing J2EE prior migrating to [[Jakarta-EE]]. Apache Tomcat 9.x has not yet provided an [end-of-life date](https://tomcat.apache.org/whichversion.html).
 
-As a server project GeoServer upgrade plans focus on stable long-term-support releases. Our [planning](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html) is due to the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org) among others).
+As a server project GeoServer upgrade plans focus on stable long-term-support releases. Our [[Maintenance & Roadmap]] is driven by the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org) among others).
 
 # Volunteer Coordination
 
@@ -30,7 +32,7 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible                | Notes
 ------------|-----------------|------------------|---------------|----------------------------|-------------
-2025-07-18  | 33.3            | 2.27.3           | 1.27.3        |                            | maintenance release
+2025-10-18  | 33.3            | 2.27.3           | 1.27.3        |                            | maintenance release
 2025-09-18  | 34.0            | 2.28.0           | 1.28.0        |                            | initial release 
 2025-08-18  | 32.4            | 2.26.4           | 1.26.4        |                            | maintenance release
 2025-07-16  | 33.2            | 2.27.2           | 1.27.2        | Peter                      | stable release
