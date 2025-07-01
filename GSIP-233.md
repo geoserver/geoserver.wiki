@@ -91,8 +91,63 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
 5. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
 
    Contact each "communityRelease" module author to ask if they wish to share their support "as-is" for release.
+   
+6. Modify release script to upload these to SF in an "community" folder:
+   
+   ```
+   GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
+   GeoServer/2.28.0/extensions/...
+   GeoServer/2.28.0/community/geoserver-2.28.0-acl-plugin.zip
+   GeoServer/2.28.0/community/...
+   GeoServer/2.28.0/geoserver-28.28.0-bin.zip
+   GeoServer/2.28.0/geoserver-28.28.0-war.zip
+   GeoServer/2.28.0/...
+   ```
 
-   The following list is the initial target (if developer agrees).
+7. Update the release template with a clear "Community" heading:
+   
+   *The following community modules are provided for you to try-out and are seeking additional funding to be completed.*
+   *If you find these useful, please support their development directly or via sponsorship*.
+
+8. Update geoserver docker script with the new location above.
+
+   This approach provides a stable URL to use when downloading extension modules
+   and community modules during image startup. Allowing community modules to be used
+   even when they are under active development.
+
+### Backwards Compatibility
+
+* This is a new feature for GeoServer, so no backwards compatibility issue for the Application
+* Nightly builds will continue to publish to "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
+* geoserver docker, and kartoza docker images can be updated to take advantage of new release location
+
+## Feedback
+
+* https://discourse.osgeo.org/t/discussion-gsip-233-unsupported-extensions/147488
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani:
+* Andrea Aime:
+* Ian Turton:
+* Jody Garnett: +1 initial motion
+* Jukka Rahkonen:
+* Kevin Smith:
+* Simone Giannecchini:
+* Torben Barsballe:
+* Nuno Oliveira:
+* Peter Smythe: 
+
+## Links
+
+* https://docs.geoserver.org/latest/en/developer/policies/community-modules.html
+* https://github.com/geoserver/docker/pull/102 
+
+## POTENTIAL CANDIDATES
+
+* The following candidates are considered, with a note if the GS3 project has plans to migrate to GeoServer 3.
    
    | community module | release | notes |
    | ---------------- | ------- | ----- |
@@ -154,55 +209,3 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    | wps-longitudinal-profile | yes | used by GeoOrchestra |
    | wps-remote |  |  |
    
-6. Modify release script to upload these to SF in an "community" folder:
-   
-   ```
-   GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
-   GeoServer/2.28.0/extensions/...
-   GeoServer/2.28.0/community/geoserver-2.28.0-acl-plugin.zip
-   GeoServer/2.28.0/community/...
-   GeoServer/2.28.0/geoserver-28.28.0-bin.zip
-   GeoServer/2.28.0/geoserver-28.28.0-war.zip
-   GeoServer/2.28.0/...
-   ```
-
-7. Update the release template with a clear "Community" heading:
-   
-   *The following community modules are provided for you to try-out and are seeking additional funding to be completed.*
-   *If you find these useful, please support their development directly or via sponsorship*.
-
-8. Update geoserver docker script with the new location above.
-
-   This approach provides a stable URL to use when downloading extension modules
-   and community modules during image startup. Allowing community modules to be used
-   even when they are under active development.
-
-### Backwards Compatibility
-
-* This is a new feature for GeoServer, so no backwards compatibility issue for the Application
-* Nightly builds will continue to publish to "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
-* geoserver docker, and kartoza docker images can be updated to take advantage of new release location
-
-## Feedback
-
-* https://discourse.osgeo.org/t/discussion-gsip-233-unsupported-extensions/147488
-
-## Voting
-
-Project Steering Committee:
-
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
-* Jody Garnett: +1 initial motion
-* Jukka Rahkonen:
-* Kevin Smith:
-* Simone Giannecchini:
-* Torben Barsballe:
-* Nuno Oliveira:
-* Peter Smythe: 
-
-## Links
-
-* https://docs.geoserver.org/latest/en/developer/policies/community-modules.html
-* https://github.com/geoserver/docker/pull/102 
