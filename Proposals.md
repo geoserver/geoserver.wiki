@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP-233 Community Release Requirements](GSIP-233)
+* [GSIP-233 Community Publish Profile](GSIP-233)
 * [GSIP-226 GeoServer 3](GSIP-226)
 
 
