@@ -1,10 +1,14 @@
-# GSIP 233 - Community Release Requirements 
+# GSIP 233 - Community Release Downloads
 
 ## Overview
 
 We have 53 out of 63 community modules included in the same "communityRelease" profile including in the nightly builds.
 
-This proposal tightens up the requirements so we can include a portion of these "as-is" in the release downloads, both to secure funds and gather real world experience required to be promoted to an extension.
+This proposal tightens up the requirements so we can include a portion of these "as-is" in the source forge release downloads, both to secure funds and gather real world experience required to be promoted to an extension.
+
+It also acknowledges that the developers have given us permission to share some community modules directly from build server by a) including in `communityRelease` profile (to compile) and b) including an assembly for public to download and/or use in docker image.
+
+The welcome page will produce a warning if community modules are installed, reminding administrators that these plugins need support to be completed.
 
 ### Proposed By
 
@@ -12,7 +16,7 @@ Jody
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.28.0 release.
+Weekend community ❤️ proposal, so no real schedule.
 
 ### State
 
@@ -24,18 +28,21 @@ This proposal is for GeoServer 2.28.0 release.
 
 ### Motivation
 
-Define an "extension lite" minimal requirements allowing distribution of a community module. This is specifically to provide downloads for docker images like kartoza which mix of release and community artifacts together.
+Define an "extension lite" minimal requirements allowing pre-release distribution of a community module. This is specifically to provide downloads for docker images like kartoza which mix of release and community artifacts together.
+
+This is resolved with some technical changes (welcome page feeback for GeoServer admin) and social changes, acknowledging how `communityRelease` profile already works and is in use by community. 
 
 ## Proposal
 
 1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html) in developer guide:
 
    * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
-   * **Releasing a community module** - new addition covered by this proposal 
+   * **Community Release Profile** - new addition covered by this proposal 
    * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
 
    The new heading outlines the "extension lite" requirements below. When ready to be released a community module developer
-   submits a pull-request updating the `community/pom.xml` and user guide (including listing your their name as active developer).
+   submits a pull-request updating the `community/pom.xml` and user guide (including listing your their name as active developer)
+   and a second pull-request updating the website `nightlyLatest.html` template.
   
 2. The communityRelease "extension lite" requirements:
    
@@ -53,13 +60,20 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    | license notice | | required | required |  |
    | assembly | | required | required |  |
 
-3. Build:
+3. Build: Developer can opt-in depending on level of exposure desired:
+   
+   * `communityRelease` profile: includes module in nightly build compilation.
+     
+     While this does not run tests, it does check if your community module compiles.
    
    * Community module maintain independent ``src/assembly/assembly.xml``
    
      Assembly packages module for distribution, including license information identified during providence review.
+     
+     This makes community module available on build server for public download and feedback. Be advised
+     that community module may be mixed-in with public releases.
 
-   * GitHub workflow to run communityRelease tests on pull-request with `fail-at-end` so all community modules are tested.
+   * GitHub workflow to run `communityRelease` tests on pull-request with `fail-at-end` so all community modules are tested.
      
      Goal check if an API change (for example) specific community module needs to be fixed or excluded.
      Please tag author in the PR when excluding a community module, so they have a chance to restore their community module in the future.
@@ -88,11 +102,11 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    }
    ```
 
-5. Review `community/pom.xml` and update `communityRelease` profile to shorter list for distribution.
-
-   Contact each "communityRelease" module author to ask if they wish to share their support "as-is" for release.
+5. Review `community/pom.xml` and introduce `communityReleasePublish` profile to shorter list for distribution alongside each release.
    
-6. Modify release script to upload these to SF in an "community" folder:
+   This is opt-in, so community module developer will need to make a PR to be included.
+   
+   Modify release script to upload these to SF in an "community" folder:
    
    ```
    GeoServer/2.28.0/extensions/geoserver-2.28.0-app-schema-plugin.zip
@@ -104,10 +118,12 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
    GeoServer/2.28.0/...
    ```
 
-7. Update the release template with a clear "Community" heading:
+7. Update the website release download pages with a clear "Community" heading:
    
    *The following community modules are provided for you to try-out and are seeking additional funding to be completed.*
    *If you find these useful, please support their development directly or via sponsorship*.
+   
+   Listing community modules here is opt-in and community module developer can make the PR.
 
 8. Update geoserver docker script with the new location above.
 
@@ -118,8 +134,8 @@ Define an "extension lite" minimal requirements allowing distribution of a commu
 ### Backwards Compatibility
 
 * This is a new feature for GeoServer, so no backwards compatibility issue for the Application
-* Nightly builds will continue to publish to "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
-* geoserver docker, and kartoza docker images can be updated to take advantage of new release location
+* Nightly builds will continue to publish to build server "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
+* geoserver docker, and kartoza docker images can be updated to take advantage of community publish location
 
 ## Feedback
 
@@ -144,68 +160,3 @@ Project Steering Committee:
 
 * https://docs.geoserver.org/latest/en/developer/policies/community-modules.html
 * https://github.com/geoserver/docker/pull/102 
-
-## POTENTIAL CANDIDATES
-
-* The following candidates are considered, with a note if the GS3 project has plans to migrate to GeoServer 3.
-   
-   | community module | release | notes |
-   | ---------------- | ------- | ----- |
-   | acl | yes | geoserver-cloud |
-   | backup-restore |  |  |
-   | cog | yes | | gs3 |
-   | colormap |  |  |
-   | cov-json |  |  |
-   | dds |  |  |
-   | dyndimension | no | wicket 9 regression |
-   | elasticsearch | yes | gs3 |
-   | features-autopopulate |  |  |
-   | features-templating | yes | gs3 |
-   | flatgeobuf |  |  |
-   | gdal |  |  |
-   | geoparquet | yes | gs3 |
-   | geopkg |  |  |
-   | gpxppio |  |  |
-   | graticule | yes | gs3 |
-   | gsr |  |  |
-   | gwc-azure-blob | yes | gs3 |
-   | gwc-mbtiles |  |  |
-   | gwc-sqlite |  |  |
-   | hz-cluster | yes | gs3 |
-   | importer-jdbc |  |  |
-   | jdbcconfig | yes | gs3 |
-   | jdbcstore | yes | gs3 |
-   | jms-cluster | yes | gs3 |
-   | jwt-headers | yes | gs3 |
-   | libdeflate | yes | gs3 |
-   | mbtiles |  |  |
-   | mbtiles-store |  |  |
-   | monitor-kafka |  |  |
-   | monitor-micrometer |  |  |
-   | ncwms | yes | gs3 |
-   | netcdf-ghrsst |  |  |
-   | notification |  |  |
-   | notification-common |  |  |
-   | notification-geonode |  |  |
-   | ogcapi | yes | gs3 |
-   | oseo | yes | gs3 |
-   | proxy-base-ext | yes | gs3 |
-   | rest-openapi | yes | gs3 |
-   | s3-geotiff |  |  |
-   | schemaless-features | yes | gs3 |
-   | security |  |  |
-   | smart-data-loader | yes | gs3 |
-   | solr |  |  |
-   | spatialjson |  |  |
-   | stac-datastore | yes | gs3 |
-   | taskmanager |  |  |
-   | vector-mosaic | yes | gs3 |
-   | vsi |  |  |
-   | web-ogr |  |  |
-   | web-service-aut |  |  |h
-   | webp |  |  |
-   | wfs-freemarker | yes | gs3 |
-   | wps-download-netcdf  |  |  |
-   | wps-longitudinal-profile | yes | used by GeoOrchestra |
-   | wps-remote |  |  |
-   
