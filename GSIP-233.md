@@ -1,4 +1,4 @@
-# GSIP 233 - Community Download Profile
+# GSIP 233 - Community Publish Profile
 
 ## Overview
 
