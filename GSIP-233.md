@@ -45,9 +45,14 @@ Any changes are opt-in by community module developers.
    submits a pull-request updating the `community/pom.xml` and user guide (including listing your their name as active developer)
    and a second pull-request updating the website `nightlyLatest.html` template for download link.
 
-2. Welcome page warning for administrator indicating when community modules used.
+2. Welcome page warning for administrator indicating when community modules used. This notice can clearly indicate these modules require resources to be successful.
    
-   *This notice can clearly indicate these modules require resources to be successful.*
+   > ⚠️ This GeoServer includes community modules shared "as-is" by developers seeking both:
+   > the funding and volunteers to complete development;
+   > along with the feedback and testing to be recognized as a stable extension.
+   > See **module status** for details.
+   >
+   > * **GeoServer Access Control List authorization**, 2.28-SNAPSHOT, gabriel.roldan@camptocamp.com
 
    ModuleStatus API change:
    
