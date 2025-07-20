@@ -1,14 +1,14 @@
-# GSIP 233 - Community Release Downloads
+# GSIP 233 - Community Download Profile
 
 ## Overview
 
-We have 53 out of 63 community modules included in the same "communityRelease" profile including in the nightly builds.
+We have 53 out of 63 community modules included in the same `communityRelease` profile including in the nightly builds.
 
-This proposal tightens up the requirements so we can include a portion of these "as-is" in the source forge release downloads, both to secure funds and gather real world experience required to be promoted to an extension.
+This proposal defines a `communityDownload` profile, allowing community module developer to share their work "as-is" on the website, and alongside source forge release download. This increased visibility is intended to share what is needed to complete the module (secure funds and development), and gather real world experience required to be promoted to an extension.
 
-It also acknowledges that the developers have given us permission to share some community modules directly from build server by a) including in `communityRelease` profile (to compile) and b) including an assembly for public to download and/or use in docker image.
+This proposal also acknowledges that the community module developer have given us permission to share some community modules directly from build server by a) including in `communityRelease` profile (to compile) and b) including an assembly for public to download and/or use in docker image.
 
-The welcome page will produce a warning if community modules are installed, reminding administrators that these plugins need support to be completed.
+The `ModuleStatus` data structure has a new flag, allowing the welcome page will produce a warning if community modules are installed, reminding administrators that these plugins need support to be completed.
 
 ### Proposed By
 
@@ -37,16 +37,17 @@ This is resolved with some technical changes (welcome page feeback for GeoServer
 1. The [community module process](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html) in developer guide:
 
    * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
-   * **Community Release Profile** - new addition covered by this proposal 
+   * **Community Release Profile** - documentation updated
+   * **Community Download Profile** - new documentation
    * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
 
    The new heading outlines the "extension lite" requirements below. When ready to be released a community module developer
    submits a pull-request updating the `community/pom.xml` and user guide (including listing your their name as active developer)
    and a second pull-request updating the website `nightlyLatest.html` template.
   
-2. The communityRelease "extension lite" requirements:
+2. The communityDownload "extension lite" requirements:
    
-   | requirement | community | communityRelease | extension | notes |
+   | requirement | communityRelease | communityDownload | extension | notes |
    | -- | -- | -- | -- |  -- | 
    | general interest | required | required | required | not site-specific |
    | contact | developer | active developer | active maintainer | Active developer to review PRs |
