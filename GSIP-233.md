@@ -106,8 +106,10 @@ Any changes are opt-in by community module developers.
      
      This makes community module available on build server for public download and feedback. Be advised
      that community module may be mixed-in with public releases.
+  
+   * ``communityPublish`` profile: Community module developer opt-in to include module on website for download.
 
-5. Review `community/pom.xml` and introduce `communityPublish` profile for publication distribution alongside each release.
+5. Update `community/pom.xml` and introduce `communityPublish` profile for publication distribution alongside each release.
    
    This is opt-in, so community module developer will need to make a PR to be included.
    
@@ -151,7 +153,7 @@ Any changes are opt-in by community module developers.
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
