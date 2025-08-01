@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 235 User Profile Properties in UI & OIDC Mapping](GSIP-235)
 * [GSIP-233 Community Publish Profile](GSIP-233)
 * [GSIP-226 GeoServer 3](GSIP-226)
 
