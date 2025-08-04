@@ -1,5 +1,5 @@
 # GSIP 235 – User Profile Properties in UI & OIDC Mapping
-**Disclosure:** _This document includes text edited with OpenAI’s ChatGPT and AI-generated images used solely for demonstration. The project maintainers are responsible for validating accuracy and fitness for purpose. The mock-ups are non-binding and may not reflect the final UI. © Respective authors. “ChatGPT” is a trademark of OpenAI._
+
 ## Overview
 
 This proposal introduces first‑class support for **user profile properties** in GeoServer.  
