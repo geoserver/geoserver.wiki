@@ -130,15 +130,15 @@ This solution will be aimed to maintain the following:
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 * Peter Smythe:
 
 ## Links
