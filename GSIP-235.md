@@ -11,13 +11,15 @@ Specifically, we will:
 - Show **first_name**, **last_name**, **preferred_username**, and **email** as additional columns in the **Users list**.
 - Add a **Global Setting** to choose which property (or combination) GeoServer uses to display the “logged in as …” label in the UI.
 
-**What is changing:** GeoServer already stores users and genercic `properties` (key-value pairs that can contain any kind of text). This proposal makes a few common profile fields—*first name, last name, preferred username, email*—first‑class. These values can appear
+**What is changing:** GeoServer already stores users. This proposal makes a few common
+profile fields—*first name, last name, preferred username, email*—first‑class. These values can appear
 in the **Users** list and in the header (“Logged in as …”). In OIDC deployments, GeoServer can
 (optionally) copy these values from the identity provider at login.
 
 **Scope and defaults:** The feature is **off by default** and does not change authentication, roles, or
 permissions. Storage relies on the existing `GeoServerUser.properties` bag; we simply recognize a small
 set of reserved keys for display and search.
+
 
 This GSIP is intentionally minimal in scope and backwards compatible.
 
@@ -62,8 +64,7 @@ GeoServer currently displays only the `username` in the admin header and the sec
 
 ## Proposal
 
-
-### Model & Reserved User Properties
+### 1) Model & Reserved User Properties
 
 `GeoServerUser` already contains a generic key–value bag:
 
@@ -105,7 +106,7 @@ apply special behavior (UI display, search, mapping from IdP claims):
   Add tests to confirm round‑trip for these keys.
 
 
-### 1) Authentication: map OIDC claims → `GeoServerUser.properties`
+### 2) Authentication: map OIDC claims → `GeoServerUser.properties`
 
 **Scope:** OIDC authentication filters only (no change to BASIC/LDAP in this GSIP).
 
@@ -177,7 +178,7 @@ public final class UserProfileMapper {
 
 
 
-### 2) Admin UI: show fixed profile columns in **Users list**
+### 3) Admin UI: show fixed profile columns in **Users list**
 
 **Scope:** `UserGroupService` pages, specifically the **Users list**.
 
@@ -205,8 +206,7 @@ are rendered; otherwise the cells are blank.
   acceptable for small installations.
 
 
-
-### 3) Global Setting: choose how the UI shows the logged‑in name
+### 4) Global Setting: choose how the UI shows the logged‑in name
 
 **Scope:** Global Settings → *WebUI Settings* and `GeoServerBasePage` header.
 
@@ -271,6 +271,25 @@ The “Logged in as …” header continues to use the configured strategy with
 fallback to **username** when the selected values are missing.
 
 
+**Email privacy controls in Users list**
+
+**Email display mode (applies when Email column is shown):**
+1. **Hidden** – do not render the Email column.  
+2. **Domain only (recommended default)** – show only the email domain (e.g., `example.com`).  
+3. **Masked** – mask the local part (e.g., `p***@example.com`).  
+4. **Full** – show the full email address.
+
+**Reveal behavior (for Domain only / Masked):**
+- **On click or keyboard focus**, replace the cell contents via AJAX with the **full email** for that row.  
+- Optional **hover/focus tooltip** can be enabled, but click/focus is preferred for accessibility and reduced shoulder‑surfing.  
+- Do **not** preload the full email in the DOM and hide via CSS; fetch it on demand to minimize casual scraping.
+
+**Search behavior:**
+- Searching by email matches the **full** address, even if the table shows only domain/masked.
+
+**Email display mode control**  
+Add a **WebUI** selector for **Email display mode** with options: *Hidden*, *Domain only (default)*, *Masked*, *Full*.
+This setting governs how the Email column is rendered in the Users list **when the “Show profile columns in Users list” option is enabled**.
 
 ## Backwards Compatibility
 
@@ -320,6 +339,11 @@ fallback to **username** when the selected values are missing.
   and (c) the active User/Group store is writable (runtime gating).  
 - Users list toggle hides/shows the four columns correctly.
 
+- **Email display mode**: verify Hidden/Domain only/Masked/Full behaviors; ensure reveal-on-click/focus fetches the full
+  address on demand (not present in the DOM before reveal) and works with keyboard navigation; tooltip (if enabled) appears
+  on hover/focus.
+
+- **Search vs display**: confirm that search matches the **full** email even when the table shows only domain/masked.
 
 
 ## Documentation
@@ -344,8 +368,6 @@ fallback to **username** when the selected values are missing.
 - **Configurable mapping:** a follow‑up GSIP could allow custom claim→property mappings.
 - **REST/audit exposure:** out of scope here; if introduced later, treat fields as PII and keep disabled by default.
 
-
-
 ## Acceptance Criteria
 
 1. After OIDC login, `GeoServerUser.properties` contains the mapped claims when present.  
@@ -364,6 +386,11 @@ fallback to **username** when the selected values are missing.
 ### Global Settings → WebUI Settings showing “Logged‑in display name” option and header using the selected strategy.  
 
 <img width="512" height="512" alt="GelobalSettings-WebUI-mockup" src="https://github.com/user-attachments/assets/120c649d-9859-414a-b5b4-3feb9a6275d4" />
+
+### Global Settings → WebUI Settings showing “Email display mode” option using the selected strategy.  
+
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d9fc8b41-a5e8-4a23-8d28-51f681dd676d" />
+
 
 ## Feedback
 
