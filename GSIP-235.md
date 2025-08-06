@@ -11,7 +11,7 @@ Specifically, we will:
 - Show **first_name**, **last_name**, **preferred_username**, and **email** as additional columns in the **Users list**.
 - Add a **Global Setting** to choose which property (or combination) GeoServer uses to display the “logged in as …” label in the UI.
 
-**What is changing:** GeoServer already stores users. This proposal makes a few common
+**What is changing:** GeoServer already stores users' properties (see below for more details). This proposal makes a few common
 profile fields—*first name, last name, preferred username, email*—first‑class. These values can appear
 in the **Users** list and in the header (“Logged in as …”). In OIDC deployments, GeoServer can
 (optionally) copy these values from the identity provider at login.
