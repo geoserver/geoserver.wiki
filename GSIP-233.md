@@ -152,16 +152,16 @@ Any changes are opt-in by community module developers.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
-* Torben Barsballe:
+* Simone Giannecchini: +0
+* Torben Barsballe: +1
 * Nuno Oliveira:
-* Peter Smythe: 
+* Peter Smythe: +1
 
 ## Links
 
