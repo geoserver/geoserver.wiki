@@ -1,25 +1,24 @@
-# GSIP 235 – User Profile Properties in UI & OIDC Mapping
+# GSIP 235 – User Profile Properties in UI
 
 ## Overview
 
 This proposal introduces first‑class support for **user profile properties** in GeoServer.  
-The goal is to (1) map additional identity claims coming from authentication (initially OIDC) into `GeoServerUser.properties`, and (2) surface a small, fixed set of these properties in the admin UI and in the logged‑in header.
+The goal is to (1) map additional **optional** identity claims coming from **User Group Services** into `GeoServerUser.properties`, and (2) surface a small, fixed set of these properties in the admin UI and in the logged‑in header.
 
 Specifically, we will:
 
-- Map OIDC claims to `GeoServerUser.properties`.
+- Recognize reserved keys in `GeoServerUser.properties` for display and search.
+- When a user authenticates, security filters **read (inherit)** these properties from the active **User Group Service**, alongside roles, and attach them to the session (read‑only; no writes).
 - Show **first_name**, **last_name**, **preferred_username**, and **email** as additional columns in the **Users list**.
 - Add a **Global Setting** to choose which property (or combination) GeoServer uses to display the “logged in as …” label in the UI.
 
 **What is changing:** GeoServer already stores users' properties (see below for more details). This proposal makes a few common
 profile fields—*first name, last name, preferred username, email*—first‑class. These values can appear
-in the **Users** list and in the header (“Logged in as …”). In OIDC deployments, GeoServer can
-(optionally) copy these values from the identity provider at login.
+in the **Users** list and in the header (“Logged in as …”). (optionally) copy these values from the identity provider at login.
 
 **Scope and defaults:** The feature is **off by default** and does not change authentication, roles, or
 permissions. Storage relies on the existing `GeoServerUser.properties` bag; we simply recognize a small
 set of reserved keys for display and search.
-
 
 This GSIP is intentionally minimal in scope and backwards compatible.
 
@@ -41,7 +40,7 @@ TBD (targeting 2.28+)
 
 ## Motivation
 
-GeoServer currently displays only the `username` in the admin header and the security pages. Modern identity providers (IdPs)—in particular OIDC providers—supply richer profile data such as **given name**, **family name**, **preferred username**, and **email**. Persisting and presenting a small subset of these fields improves:
+GeoServer currently displays only the `username` in the admin header and the security pages. Modern identity providers (IdPs)supply richer profile data such as **given name**, **family name**, **preferred username**, and **email**. Persisting and presenting a small subset of these fields improves:
 
 - **Usability:** administrators immediately recognize people by name.  
 - **Consistency:** the UI can show a friendly display name without changing the actual login name.  
@@ -60,7 +59,6 @@ GeoServer currently displays only the `username` in the admin header and the sec
 - No changes to how users, roles, or groups are granted or resolved.
 - No REST exposure of these properties (can be discussed later).
 - No in‑UI editing of these fields; the identity provider remains the source of truth.
-
 
 ## Proposal
 
@@ -104,80 +102,6 @@ apply special behavior (UI display, search, mapping from IdP claims):
   ```
 - Persistence is unchanged: both XML and JDBC user/group stores already serialize `properties`.
   Add tests to confirm round‑trip for these keys.
-
-
-### 2) Authentication: map OIDC claims → `GeoServerUser.properties`
-
-**Scope:** OIDC authentication filters only (no change to BASIC/LDAP in this GSIP).
-
-**Behavior**
-
-On successful OIDC login, the following standard claims (when present) are copied into `GeoServerUser.properties` with these keys:
-
-| OIDC claim       | Stored as property |
-|------------------|--------------------|
-| `given_name`     | `first_name`       |
-| `family_name`    | `last_name`        |
-| `preferred_username` | `preferred_username` |
-| `email`          | `email`            |
-
-- No change to the canonical `username` or to role/group resolution.  
-- Properties are updated on each successful login (idempotent). Missing claims leave the existing property value unchanged.  
-- Non‑OIDC logins are unaffected.  
-
-**Implementation Notes**
-
-- Extend the OIDC auth filter(s) to extract claims *after* token verification and *before* persisting/updating the `GeoServerUser`.  
-- Both XML and JDBC security stores already support arbitrary user properties; verify serialization and add tests as needed.  
-- Provide a tiny mapping utility with safe normalization (trim, null/blank checks).  
-- Future‑proofing: the mapping can be made configurable in a follow‑up GSIP.
-
-**Configuration (OIDC filter): writable services & UI gating**
-
-- Add a checkbox: **“Update user profile properties from OIDC claims.”**
-- **Enable the checkbox only when the selected GeoServer Role Service is writable.**
-  The filter will still **re‑check at runtime** and update properties **only if** the
-  effective backing store is writable.
-- This keeps behavior safe in mixed setups and avoids write attempts on read‑only stores.
-
-**Runtime flow (sketch)**
-
-```java
-if (settings.isUpdateUserPropsFromOidc()) {
-    UserGroupService ug = securityMgr.getActiveUserGroupService(); // effective store
-    if (ug != null && ug.isWritable()) { // guard writes
-        GeoServerUser u = ug.getUserByUsername(username);
-        if (u != null) {
-            Properties p = u.getProperties();
-            UserProfileMapper.applyOidcClaims(p, claims);
-            ug.updateUser(u); // persist
-        }
-    }
-}
-```
-
-**Shared mapping utility**
-
-```java
-public final class UserProfileMapper {
-    public static void applyOidcClaims(Properties p, Map<String, Object> claims) {
-        setIfPresent(p, UserProfileKeys.FIRST_NAME,         getStr(claims, "given_name"));
-        setIfPresent(p, UserProfileKeys.LAST_NAME,          getStr(claims, "family_name"));
-        setIfPresent(p, UserProfileKeys.PREFERRED_USERNAME, getStr(claims, "preferred_username"));
-        setIfPresent(p, UserProfileKeys.EMAIL,              getStr(claims, "email"));
-    }
-    private static void setIfPresent(Properties p, String key, String val) {
-        if (val != null && !val.trim().isEmpty()) p.setProperty(key, val.trim());
-    }
-    private static String getStr(Map<String,Object> m, String k) {
-        Object v = m.get(k);
-        return v == null ? null : String.valueOf(v);
-    }
-}
-```
-
-
-
 ### 3) Admin UI: show fixed profile columns in **Users list**
 
 **Scope:** `UserGroupService` pages, specifically the **Users list**.
@@ -193,7 +117,7 @@ public final class UserProfileMapper {
 
 - Extend the Wicket table model to fetch the new properties.  
 - Keep column widths modest and layout consistent with current theme.  
-- Optionally add a tooltip clarifying that values come from the IdP when OIDC is enabled.
+- Optionally add a tooltip clarifying where values originate (e.g., identity system or provisioning).
 
 **Global toggle**  
 A **WebUI** global option controls whether these profile columns are shown. When enabled,
@@ -204,8 +128,6 @@ are rendered; otherwise the cells are blank.
 - Extend the search box to match these fields (simple “contains”).  
 - For JDBC stores, prefer server‑side filtering; for XML stores, in‑memory filtering is
   acceptable for small installations.
-
-
 ### 4) Global Setting: choose how the UI shows the logged‑in name
 
 **Scope:** Global Settings → *WebUI Settings* and `GeoServerBasePage` header.
@@ -270,7 +192,6 @@ the Users list renders the four extra columns described above.
 The “Logged in as …” header continues to use the configured strategy with
 fallback to **username** when the selected values are missing.
 
-
 **Email privacy controls in Users list**
 
 **Email display mode (applies when Email column is shown):**
@@ -294,9 +215,8 @@ This setting governs how the Email column is rendered in the Users list **when t
 ## Backwards Compatibility
 
 - Default remains **Username** only; existing installations are unchanged after upgrade.  
-- Non‑OIDC environments will simply see empty values in the extra Users list columns.  
+- Installations that do not populate these properties will simply see empty values in the extra Users list columns.  
 - No change to security semantics (authentication/authorization unaffected).
-
 
 ## Security & Privacy
 
@@ -306,24 +226,20 @@ This setting governs how the Email column is rendered in the Users list **when t
   - Respect current page permissions: only administrators (or equivalent) can view the Users list.  
 - This GSIP does not expose these properties via REST; that can be considered separately.
 
-
 ## Configuration & Persistence
 
 - Reuse existing `GeoServerUser` property persistence in XML/JDBC stores.  
 - Global setting persisted with other global configuration and included in backups.  
 - No migration required.
 
-
 ## Internationalization
 
 - Add i18n keys for new column headers and Global Settings labels/tooltips.  
 - Keep option text concise and consistent with existing UI language.
 
-
 ## Testing
 
 - **Unit tests**
-  - OIDC claim mapping (each field present/absent; idempotent updates).  
   - DisplayNameResolver strategies and fallback logic.  
 
 - **Wicket/UI tests**
@@ -331,11 +247,6 @@ This setting governs how the Email column is rendered in the Users list **when t
   - Search matches on the new fields.  
   - Header shows the correct display name for each strategy.  
 
-- **Integration tests**
-  - End‑to‑end OIDC login populates properties; subsequent page load shows the chosen display name.
-
-**Additional checks**  
-- OIDC property updates happen only when (a) the checkbox is enabled, (b) the selected Role Service is writable (UI gating),
   and (c) the active User/Group store is writable (runtime gating).  
 - Users list toggle hides/shows the four columns correctly.
 
@@ -345,13 +256,13 @@ This setting governs how the Email column is rendered in the Users list **when t
 
 - **Search vs display**: confirm that search matches the **full** email even when the table shows only domain/masked.
 
+- **Authentication context**: verify that, after login, the `Authentication` contains the reserved properties loaded from the active UserGroupService (read‑only), and that the header/display name resolver can use them without additional lookups.
 
 ## Documentation
 
-- **User Manual → Security → Authentication with OIDC**: include a claim‑to‑property mapping table.  
-- **Admin UI → Global Settings → WebUI Settings**: describe the **Logged‑in display name** option and fallbacks.  
-- **Security → Managing Users**: note the four read‑only columns and their origin.  
-
+- **Security → User/Group Services**: document the four reserved properties and how services may populate them.
+- **Admin UI → Global Settings → WebUI Settings**: describe the **Logged‑in display name** option, the **Show profile columns** toggle, and **Email display mode**.
+- **Security → Authentication**: note that filters inherit (read‑only) the reserved properties from the active UserGroupService along with roles; no writes occur.
 
 ## Alternatives Considered
 
@@ -360,22 +271,19 @@ This setting governs how the Email column is rendered in the Users list **when t
 
 ## Future Extensions
 
-- **Other filters** (e.g., BASIC+LDAP, SAML) could adopt the same mapper. While duplicating profile sync
-  in each filter is not ideal, a shared `UserProfileMapper` minimizes drift.
-- **Preferred pattern:** rely on what `UserGroupService` reads from the store; filters should update
-  only when the store is writable. GeoServer will continue to look up the reserved keys in
-  `GeoServerUser.properties` regardless.
-- **Configurable mapping:** a follow‑up GSIP could allow custom claim→property mappings.
-- **REST/audit exposure:** out of scope here; if introduced later, treat fields as PII and keep disabled by default.
+- Optional synchronization or provisioning adapters may populate these reserved properties from external identity systems (e.g., OIDC, LDAP, SAML); **no logic will live in security filters**.
+- Preferred pattern: rely on what `UserGroupService` reads from the store; this GSIP is read-only from the GeoServer UI perspective.
+- Configurable mapping may be proposed in a follow-up GSIP.
+- REST/audit exposure is out of scope here; if introduced later, treat fields as PII and keep disabled by default.
 
 ## Acceptance Criteria
 
-1. After OIDC login, `GeoServerUser.properties` contains the mapped claims when present.  
-2. Users list shows **First name**, **Last name**, **Preferred username**, **Email**; search includes those fields.  
-3. Global setting changes the header display name according to the selected strategy with correct fallbacks.  
-4. Default configuration preserves current behavior (username only).  
-5. Tests and docs updated.  
-
+1. When `GeoServerUser.properties` contains the reserved keys, the Users list displays **First name**, **Last name**, **Preferred username**, **Email** (when enabled) and search matches those fields.
+2. Security filters inherit the reserved properties from the active UserGroupService at authentication time (read‑only) alongside roles.
+3. Global settings change the header display name according to the selected strategy with correct fallbacks.
+4. Default configuration preserves current behavior (username only; no extra columns).
+5. Email privacy controls (domain‑only/masked/reveal) work as specified.
+6. Tests and docs updated.
 
 ## Mockups (non‑normative)
 
@@ -391,25 +299,22 @@ This setting governs how the Email column is rendered in the Users list **when t
 
 <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/d9fc8b41-a5e8-4a23-8d28-51f681dd676d" />
 
-
 ## Feedback
 
 TBD
 
-
 ## Voting (PSC)
 
-- Alessio Fabiani:  
+- Alessio Fabiani:  +1 initial motion
 - Andrea Aime:  
 - Ian Turton:  
 - Jody Garnett:  
 - Jukka Rahkonen:  
 - Kevin Smith:  
-- Simone Giannecchini:  
+- Simone Giannecchini:  +0
 - Torben Barsballe:  
 - Nuno Oliveira:  
 - Peter Smythe:  
-
 
 ## Links
 
