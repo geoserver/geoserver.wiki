@@ -305,15 +305,15 @@ TBD
 
 ## Voting (PSC)
 
-- Alessio Fabiani:  +1 initial motion
+- Alessio Fabiani: +1 initial motion
 - Andrea Aime:  
-- Ian Turton:  
+- Ian Turton: +1
 - Jody Garnett:  
 - Jukka Rahkonen:  
 - Kevin Smith:  
-- Simone Giannecchini:  +0
+- Simone Giannecchini: +0
 - Torben Barsballe:  
-- Nuno Oliveira:  
+- Nuno Oliveira: +1
 - Peter Smythe:  
 
 ## Links
