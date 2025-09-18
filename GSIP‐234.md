@@ -143,4 +143,6 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion (TBD)](https://discourse.osgeo.org/t/proposal-gsip-234-advertise-and-enforce-attribute-restrictions)
+* [Email Discussion](https://discourse.osgeo.org/t/proposal-gsip-234-advertise-and-enforce-attribute-restrictions)
+* [GEOS-11937](https://osgeo-org.atlassian.net/browse/GEOS-11937)
+* [GEOT-7815](https://osgeo-org.atlassian.net/browse/GEOT-7815)
