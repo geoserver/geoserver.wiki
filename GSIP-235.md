@@ -318,4 +318,4 @@ TBD
 
 ## Links
 
-- Discussion thread: TBD  
+- Discussion thread: [Proposal: GSIP 235 – User Profile Properties in UI & OIDC Mapping](https://discourse.osgeo.org/t/proposal-gsip-235-user-profile-properties-in-ui-oidc-mapping/148612)  
