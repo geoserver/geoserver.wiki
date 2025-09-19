@@ -308,7 +308,7 @@ TBD
 - Alessio Fabiani: +1 initial motion
 - Andrea Aime:  
 - Ian Turton: +1
-- Jody Garnett:  
+- Jody Garnett: +1
 - Jukka Rahkonen:  
 - Kevin Smith:  
 - Simone Giannecchini: +0
