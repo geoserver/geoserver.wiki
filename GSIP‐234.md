@@ -20,8 +20,8 @@ This proposal is for GeoServer 2.27.
 ### State
 
 * [ ] Under Discussion
-* [ ] In Progress
-* [X] Completed
+* [X] In Progress
+* [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
 
