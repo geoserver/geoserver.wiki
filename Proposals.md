@@ -12,7 +12,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 234 Advertise and Enforce Attribute Restrictions](GSIP‐234)
 * [GSIP-233 Community Publish Profile](GSIP-233)
 * [GSIP-221 - MkDocs](GSIP-221)
 
@@ -26,6 +25,7 @@ public release.
 
 GeoServer 2.28
 
+* [GSIP 234 Advertise and Enforce Attribute Restrictions](GSIP‐234)
 * [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
 
 GeoServer 2.27
