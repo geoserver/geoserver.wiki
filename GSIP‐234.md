@@ -20,8 +20,8 @@ This proposal is for GeoServer 2.27.
 ### State
 
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [X] Completed
 * [ ] Rejected
 * [ ] Deferred
 
@@ -146,3 +146,4 @@ Project Steering Committee:
 * [Email Discussion](https://discourse.osgeo.org/t/proposal-gsip-234-advertise-and-enforce-attribute-restrictions)
 * [GEOS-11937](https://osgeo-org.atlassian.net/browse/GEOS-11937)
 * [GEOT-7815](https://osgeo-org.atlassian.net/browse/GEOT-7815)
+* [GEOT-7820](https://osgeo-org.atlassian.net/browse/GEOT-7820)
