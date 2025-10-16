@@ -93,6 +93,32 @@ REST API changes:
 
 ## Feedback
 
+Q: I have not seen this before? Any projects that use it...
+
+* https://github.com/geonetwork/core-geonetwork/blob/main/pom.xml
+
+Q: Huh? really 
+
+Yes here are the examples from the [maven docs](https://maven.apache.org/guides/mini/guide-naming-conventions.html):
+
+```
+// Examples
+1.0.0
+2.3.2
+3.5.42
+
+// Pre-releases
+1.0.0-beta
+1.0.0-M1
+1.0.0-rc2
+
+// Snapshots
+1.0.1-SNAPSHOT
+```
+
+
+
+
 ## Voting
 
 Project Steering Committee:
@@ -100,7 +126,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1 initial motion
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
