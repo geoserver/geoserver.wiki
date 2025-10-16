@@ -28,12 +28,20 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 # Volunteer Coordination
 
+## 2026
+
+Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
+-----------|------------------|----------------|---------------|----------------------------|-------------
+2026-02-18 | 2.27.5           | 33.5           | 1.27.5        |                            | maintenance release
+2026-01-18 | 2.28.2           | 34.2           | 1.28.2        |                            | stable release
+
+
 ## 2025
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
 2025-12-18 | 2.27.4           | 33.4           | 1.27.4        |                            | maintenance release
-2025-11-18 | 2.28.1           | 34.1           | 1.28.0        |                            | stable release
+2025-11-18 | 2.28.1           | 34.1           | 1.28.1        |                            | stable release
 2025-10-18 | 2.27.3           | 33.3           | 1.27.3        |                            | maintenance release
 2025-09-29 | 2.28.0           | 34.0           | 1.28.0        | Andrea, Jody               | initial release 
 2025-09-12 | 2.28-M0          | 34-M0          | 1.28-N0       | Jody, Gabe                 | milestone release
