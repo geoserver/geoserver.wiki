@@ -75,6 +75,10 @@ This approach is compatible with maven release plugin:
 mvn --batch-mode release:update-versions -DautoVersionSubmodules=true -DdevelopmentVersion=3.0.0-RC
 ```
 
+Reference:
+
+* https://maven.apache.org/guides/mini/guide-naming-conventions.html
+
 ### Backwards Compatibility
 
 Data directory and configuration:
