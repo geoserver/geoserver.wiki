@@ -42,7 +42,7 @@ Date       | GeoServer        | GeoTools       | GWC           | Responsible    
 -----------|------------------|----------------|---------------|----------------------------|-------------
 2025-12-18 | 2.27.4           | 33.4           | 1.27.4        |                            | maintenance release
 2025-11-18 | 2.28.1           | 34.1           | 1.28.1        |                            | stable release
-2025-10-18 | 2.27.3           | 33.3           | 1.27.3        |                            | maintenance release
+2025-10-18 | 2.27.3           | 33.3           | 1.27.3        | Jody                       | maintenance release
 2025-09-29 | 2.28.0           | 34.0           | 1.28.0        | Andrea, Jody               | initial release 
 2025-09-12 | 2.28-M0          | 34-M0          | 1.28-N0       | Jody, Gabe                 | milestone release
 2025-08-28 | 2.26.4           | 32.4           | 1.26.4        | Peter Smythe               | archive release
