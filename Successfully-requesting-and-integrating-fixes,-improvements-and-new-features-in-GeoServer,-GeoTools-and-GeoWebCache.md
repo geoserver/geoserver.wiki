@@ -1,1 +1,1 @@
-Moved to [[Updated Successfully requesting and integrating fixes, improvements and new features]]
+Moved to [[Successfully requesting and integrating fixes, improvements and new features]].
