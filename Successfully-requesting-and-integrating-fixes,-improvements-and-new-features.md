@@ -3,7 +3,9 @@ This page assumes you want to ask for a bug fix, improvement or new feature in G
 ## Asking for a fix/feature/improvement
 
 When considering a new feature or an improvement to an existing functionality there are two critical items to consider:
+
 * Making sure the request is accepted by the community in terms of the functionality it provides, its interaction with the existing functional bits, the eventual protocol/GUI developments, and internal development
+
 * Putting enough developer resources behind the idea to make it happen
 
 Bug fixing-wise, normally only the second item applies, even though sometimes what looks like a bug some is an intended feature for others, so a bit of discussion never hurts.
@@ -12,16 +14,24 @@ That said, let's have a look at the two necessary steps, discussion, and resourc
 
 ### Discussion
 
-Get on the mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+Get on a forum or mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
 
-Which mailing list works best depends on your background:
+Which forum or mailing list works best depends on your background:
+
 * If you are a developer and will implement the change, probably go directly to the developer list/forum
+  
+  [GeoServer Developer Forum](https://discourse.osgeo.org/c/geoserver/developer/63),
+  [geotools-devel](https://lists.sourceforge.net/lists/listinfo/geotools-devel), ...
+
 * If you are not going to develop the change yourself, best to stick on the users mailing list/forum instead
+  
+  [GeoServer User Forum](https://discourse.osgeo.org/c/geoserver/developer/63),
+  [geotools-gt2-users](https://lists.sourceforge.net/lists/listinfo/geotools-gt2-users), ...
 
 ### Resourcing
 
 Finding development resources is up to you and the other people interested in the fix/improvement/feature. 
-Sharing an idea or a problem, hoping that someone will implement/solve it, in their spare time, within any useful deadline for your consumption, is often a recipe for failure.
+Sharing an idea or a problem, hoping that someone will implement/solve it, in their spare time, within any useful deadline for your consumption, is often a recipe for disappointment and failure.
 
 In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand. These tickets are also systematically closed after one year of inactivity.
 Bug reports are instead welcomed and are kept indefinitely in the issue tracker, just be aware that there is no expected deadline to get a fix for them, once reported.
