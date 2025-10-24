@@ -1,12 +1,12 @@
-# GSIP 233 - Community Publish Profile
+# GSIP 233 - Community Pending Profile
 
 ## Overview
 
 We have 53 out of 63 community modules included in the same `communityRelease` profile including in the nightly builds.
 
-This proposal defines a `communityPublish` profile, allowing community module developer to share their work "as-is" on the website, and alongside source forge release downloads. This increased visibility is intended to share what is needed to complete the module (secure funds and development), and gather real world experience required to be promoted to an extension.
+This proposal defines a `pending` profile, allowing community module developer to share their work "as-is" on the website, and alongside source forge release downloads. This increased visibility is intended to share what is needed to complete the module (secure funds and development), and gather real world experience required to be promoted to an extension.
 
-This proposal also acknowledges that the community module developer have given us permission to share their community modules directly from build server by a) including in `communityRelease` profile (to compile) and b) including an `assembly.xml` for public to download and/or use in docker image.
+This proposal also acknowledges that the community module developer have given us permission to share their community modules directly from build server by a) including in `pending` profile (to compile) and b) including an `assembly.xml` for public to download and/or use in docker image.
 
 The `ModuleStatus` data structure has a new flag, allowing the welcome page to show a note to administrators when community modules are installed, reminding administrators that these plugins need support to be completed.
 
@@ -38,7 +38,7 @@ Any changes are opt-in by community module developers.
 
    * [Creating a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#creating-a-community-module) - unchanged
    * **Community Release Profile** - documentation updated
-   * **Community Publish Profile** - new documentation
+   * **Pending Release Profile** - new documentation
    * [Promoting a community module](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) - unchanged
 
    The new heading outlines the "extension lite" requirements below. When ready to be published a community module developer
@@ -74,13 +74,13 @@ Any changes are opt-in by community module developers.
 
 3. The communityPublish "extension lite" requirements:
    
-   | requirement | communityRelease | communityPublish | extension | notes |
+   | requirement | community | pending | extension | notes |
    | -- | -- | -- | -- |  -- | 
    | general interest | required | required | required | not site-specific |
    | contact | developer | active developer | active maintainer | Active developer to review PRs |
    | stable |  |  | required | |
    | test coverage | | 30% | 60% |  |
-   | QA checks |  | formatting | full-qa |  |
+   | QA checks |  | full-qa | full-qa |  |
    | IP Review | | required | required | headers + code providence |
    | User manual | | page | page | Function + limitations to address for graduation |
    | CLA | required | required | required | |
@@ -107,9 +107,9 @@ Any changes are opt-in by community module developers.
      This makes community module available on build server for public download and feedback. Be advised
      that community module may be mixed-in with public releases.
   
-   * ``communityPublish`` profile: Community module developer opt-in to include module on website for download.
+   * ``pendingRelease`` profile: Community module developer opt-in to include module on website for download.
 
-5. Update `community/pom.xml` and introduce `communityPublish` profile for publication distribution alongside each release.
+5. Update `community/pom.xml` and introduce `pendingRelease` profile for publication distribution alongside each release.
    
    This is opt-in, so community module developer will need to make a PR to be included.
    
@@ -125,7 +125,7 @@ Any changes are opt-in by community module developers.
    GeoServer/2.28.0/...
    ```
 
-6. Update the website release download pages with a clear "Community" heading:
+6. Update the website release download pages with a clear "Pending" heading:
    
    *The following community modules are provided for you to try-out and are seeking additional funding to be completed.*
    *If you find these useful, please support their development directly or via sponsorship*.
@@ -142,11 +142,18 @@ Any changes are opt-in by community module developers.
 
 * This is a new feature for GeoServer, so no backwards compatibility issue for the Application
 * Nightly builds will continue to publish to build server "community" folder preserving compatibility for geoserver docker, and kartoza docker images.
-* geoserver docker, and kartoza docker images can be updated to take advantage of community publish location
+* geoserver docker, and kartoza docker images can be updated to take advantage of pending publish location
 
 ## Feedback
 
 * https://discourse.osgeo.org/t/discussion-gsip-233-unsupported-extensions/147488
+
+* Move from `release`,  `communityRelease` and `communityPublish` profiles (which are an internal build detail),
+  to the more public friendly `extension`, `pending`, and `community` modules.
+
+  The hope is that "pending" asks the question - what else is needed and how can I help?
+
+* Set the QA checks for "pending" to be be "full-qa" rather than just formatting which was automatic
 
 ## Voting
 
