@@ -1,10 +1,10 @@
-# GSIP 233 - Community Pending Profile
+# GSIP 233 - Community Pending Release Profile
 
 ## Overview
 
 We have 53 out of 63 community modules included in the same `communityRelease` profile including in the nightly builds.
 
-This proposal defines a `pending` profile, allowing community module developer to share their work "as-is" on the website, and alongside source forge release downloads. This increased visibility is intended to share what is needed to complete the module (secure funds and development), and gather real world experience required to be promoted to an extension.
+This proposal defines a `pendingRelease` profile, allowing community module developer to share their work "as-is" on the website, and alongside source forge release downloads. This increased visibility is intended to share what is needed to complete the module (secure funds and development), and gather real world experience required to be promoted to an extension.
 
 This proposal also acknowledges that the community module developer have given us permission to share their community modules directly from build server by a) including in `pending` profile (to compile) and b) including an `assembly.xml` for public to download and/or use in docker image.
 
