@@ -33,7 +33,7 @@ TBD (targeting 2.28+)
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
