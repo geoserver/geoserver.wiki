@@ -11,7 +11,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 235 User Profile Properties in UI](GSIP-235)
 * [GSIP-233 Community Pending Profile](GSIP-233)
 * [GSIP-221 - MkDocs](GSIP-221)
 
@@ -27,6 +26,7 @@ GeoServer 2.28
 
 * [GSIP-234 Advertise and Enforce Attribute Restrictions](GSIP-234)
 * [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
+* [GSIP 235 User Profile Properties in UI](GSIP-235)
 
 GeoServer 2.27
 
