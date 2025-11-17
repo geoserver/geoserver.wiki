@@ -80,7 +80,7 @@ Project Steering Committee:
 * Kevin Smith:
 * Simone Giannecchini:
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 * Peter Smythe: 
 
 ## Links
