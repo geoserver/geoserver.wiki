@@ -314,7 +314,7 @@ TBD
 - Simone Giannecchini: +0
 - Torben Barsballe:  
 - Nuno Oliveira: +1
-- Peter Smythe:  
+- Peter Smythe: +0
 
 ## Links
 
