@@ -20,7 +20,7 @@ This proposal is for GeoServer 3 (or possibly 2.28.2).
 
 ### Motivation
 
-The [REST — GeoServer 2.28.0 User Manual](https://docs.geoserver.org/main/en/user/rest/index.html#api) is unmaintained, outdated and inaccurate.
+The [REST — GeoServer 2.28.0 User Manual](https://docs.geoserver.org/main/en/user/rest/index.html#api) (OpenAPI/Swagger spec) is unmaintained, outdated and inaccurate.
 
 ## Proposal
 
