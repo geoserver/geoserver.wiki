@@ -30,6 +30,10 @@ Once we have the OpenAPI specs polished up, we can test them for generating a cl
 
 Back-annotate the code from the updated spec and then add a workflow to generate the specs from the code, comparing against our improvement, and finally use that in place of the static specs that we currently have.
 
+### Annotation details
+
+[Please contribute your ideas here]
+
 ### Backwards Compatibility
 
 This is purely updating the documentation, not intending to change any functionality at all.
@@ -51,10 +55,11 @@ Project Steering Committee:
 * Simone Giannecchini:
 * Torben Barsballe:
 * Nuno Oliveira:
-* Peter Smythe: 
+* Peter Smythe: +1
 
 ## Links
 
-* [Discourse Discussion](https://discourse.osgeo.org/t/geoserver-api/149870/7)
+* [Discourse Discussion](https://discourse.osgeo.org/t/gsip-237-update-openapi-swagger-specs/150800)
+* [Initial Discussion](https://discourse.osgeo.org/t/geoserver-api/149870/7)
 * ~[Pull Request 123](https://github.com/geoserver/geoserver/pull/123)~
 * ~[GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)~
