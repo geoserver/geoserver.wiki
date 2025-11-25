@@ -39,7 +39,7 @@ In addition, the following functionality should be split out to a separate modul
 * GWC TMS support, as a new gwc_tms module
 * GWC WMS-C support, as a new gwc_wms_c module
 * Arcgrid support, as a new arcgrid extension
-* Worldimage support, as a new worldimage extension
+* Worldimage support, as a new worldimage extension (the sample data in these formats will be migrated to GeoTIFF)
 
 Finally, WFS will be split into 3 modules, but will stay in core (WFS 1.0 and 1.1 are still in use):
 
