@@ -36,11 +36,16 @@ The proposal is to move the following existing modules, as they are, down to ext
 
 In addition, the following functionality should be split out to a separate module and made an extension:
 
-* WFS 1.0 and 1.1, as a new wfs1_x module (the two protocols share a good amount of KVP/XML parsing, they are hard to separate further)
 * GWC TMS support, as a new gwc_tms module
 * GWC WMS-C support, as a new gwc_wms_c module
 * Arcgrid support, as a new arcgrid extension
 * Worldimage support, as a new worldimage extension
+
+Finally, WFS will be split into 3 modules, but will stay in core (WFS 1.0 and 1.1 are still in use):
+
+* features-core
+* WFS 1.0 and 1.1 (at implementation time we might try to split them into two separate modules, but it's harder, so no promises)
+* WFS 2.0
 
 In terms of actions needed for all the new extension modules:
 
