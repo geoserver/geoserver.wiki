@@ -78,10 +78,10 @@ While the functionality is preseved, the deployment will be backwards incompatib
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett:
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini: +1
 * Torben Barsballe:
