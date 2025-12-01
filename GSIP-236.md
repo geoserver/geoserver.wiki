@@ -77,10 +77,10 @@ While the functionality is preseved, the deployment will be backwards incompatib
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini: +1
@@ -90,4 +90,4 @@ Project Steering Committee:
 
 ## Links
 
-* TBD
+* [Discourse - GSIP 236 - Lightening up the Core for GeoServer 3](https://discourse.osgeo.org/t/gsip-236-lightening-up-the-core-for-geoserver-3/150785)
