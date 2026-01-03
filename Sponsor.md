@@ -6,23 +6,43 @@ Specific activities seeking funding and resources are:
 
 * Responding to Security Vulnerabilities as they are reported.
 
-* [GeoServer 3](https://geoserver.org/sponsor/gs3-crowdfunding)
+  This is a significant ongoing activity coordinated on geoserver-security email list. Faced with in creasing regulation,
+  and expectations, being in position to respond to security vulnerabilities report is a challenge for the project.
 
-  Updating to Spring Framework 6 is now urgent as Spring Framework 5.3 has reached end-of-life. To accomplish this goal requires a change to [[Jakarta-EE]] environment, Jetty, Tomcat, Java 17, ImageN, Apache Wicket 10 and more.
+  US requires the publication of a [software-bill-of-materials](https://www.cisa.gov/sbom).
+
+  European [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) is enacting reporting requirements in September 2026.
+
+  While we have updated our project procedures
+
+* Implement additional OGC API Standards
+
+  Several OGCAPI standards have now been finalized. GeoServer is seeking additional resources to implement, or complete
+  an implementation already in progress on a case-by-case basis.
+
+* Pending Community Modules
+
+  New for 2026 GeoServer is introducing the idea of "pending" community modules which need additional resources
+  (completion, financial, documentation, quality assurance, hands-on-testing, and real world feedback) to meet
+  the requirements for publication.
+
+  In each case the author has identified specific support required as part of making the module available for wider use.
   
-  This is a major undertaking, given the amount of technology change required the result will be called GeoServer 3!
+  Reference: [Community Modules](https://docs.geoserver.org/latest/en/user/community/index.html)
 
-* [[GeoServer 2025 Sponsorship Opportunities]]
+* [[GeoServer 2026 Sponsorship Opportunities]]
     
-  2025 sponsorship ideas and budget request for Open Source Geospatial Foundation.
+  2026 sponsorship ideas and budget request for Open Source Geospatial Foundation.
+
+* [GeoServer 3](https://geoserver.org/sponsor/gs3-crowdfunding) (Funded)
   
-* Implement new OGC API Standards
+  This is a major undertaking, currently underway.
   
-* [[Restore CITE Certification]] for OGC Open Web Services
-  
-  We have restored CITE tests as GitHub actions to run for each PR! Next step is to make use of [osgeo offer](https://wiki.osgeo.org/wiki/OGC_Certification_Services) to host GeoServer as a reference implementation and agreement with OGC to obtain certification.
-  
-  Done: This activity is accomplished as of 2.27.0 release.
+* CITE 2026 Certification (Funded)
+
+  We have restored GeoSever CITE certification resulting in an annual cost of approximately $1000 USD.
+
+CITE Sponsorship offers excellent visibility to potential sponsors with your logo appearing on the home page, and on project updates when the standards are discussed.
 
 ### GeoServer 3 Crowdfunding
 
