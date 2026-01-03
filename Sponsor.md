@@ -49,6 +49,3 @@ CITE Sponsorship offers excellent visibility to potential sponsors with your log
 Consortium of Camptocamp, GeoSolutions and GeoCat have [responded](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3) to the above GeoServer 3 priorities with a [GeoServer 3 Crowdfunding](http://geoserver.org/sponsor/gs3-crowdfunding).
 
 This is a bold response to the [roadmap challenges](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html),express interest or pledge support using [email](https://geoserver.org/gs3-funding@googlegroups.com) or [form](https://forms.gle/EFML8NSJSCtzjWUY6).
-
-![](https://docs.google.com/spreadsheets/d/e/2PACX-1vRDiW5o0JloWBboIF2ENwWfmQwCJesfQ_MXgNB5iWuB45oQpy_zktRhaO-ZAQaEcMMO27H68exIhkwh/pubchart?oid=626067055&format=image)
-
