@@ -6,10 +6,10 @@ Specific activities seeking funding and resources are:
 
 * Responding to Security Vulnerabilities as they are reported.
 
-  This is a significant ongoing activity coordinated on geoserver-security email list. Faced with in creasing regulation,
+  This is a significant ongoing activity coordinated on geoserver-security email list. Faced with increasing regulation,
   and expectations, being in position to respond to security vulnerabilities report is a challenge for the project.
 
-  US requires the publication of a [software-bill-of-materials](https://www.cisa.gov/sbom).
+  The US requires the publication of a [software-bill-of-materials](https://www.cisa.gov/sbom).
 
   European [Cyber Resilience Act](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) is enacting reporting requirements in September 2026.
 
@@ -40,7 +40,7 @@ Specific activities seeking funding and resources are:
   
 * CITE 2026 Certification (Funded)
 
-  We have restored GeoSever CITE certification resulting in an annual cost of approximately $1000 USD.
+  We have restored GeoServer CITE certification resulting in an annual cost of approximately $1000 USD.
 
 CITE Sponsorship offers excellent visibility to potential sponsors with your logo appearing on the home page, and on project updates when the standards are discussed.
 
@@ -48,4 +48,4 @@ CITE Sponsorship offers excellent visibility to potential sponsors with your log
 
 Consortium of Camptocamp, GeoSolutions and GeoCat have [responded](https://geoserver.org/behind%20the%20scenes/2024/09/10/gs3) to the above GeoServer 3 priorities with a [GeoServer 3 Crowdfunding](http://geoserver.org/sponsor/gs3-crowdfunding).
 
-This is a bold response to the [roadmap challenges](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html),express interest or pledge support using [email](https://geoserver.org/gs3-funding@googlegroups.com) or [form](https://forms.gle/EFML8NSJSCtzjWUY6).
+This is a bold response to the [roadmap challenges](https://geoserver.org/behind%20the%20scenes/2024/01/03/roadmap.html), express interest or pledge support using [email](https://geoserver.org/gs3-funding@googlegroups.com) or [form](https://forms.gle/EFML8NSJSCtzjWUY6).
