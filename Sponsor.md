@@ -18,7 +18,14 @@ Specific activities seeking funding and resources are:
 * Implement additional OGC API Standards
 
   Several OGCAPI standards have now been finalized. GeoServer is seeking additional resources to implement, or complete
-  an implementation already in progress on a case-by-case basis.
+  an implementation already in progress on a case-by-case basis. In particular, at the time of writing:
+
+  - OGC API Features: implement extra conformance classes like CRUD and schema.
+  - OGC API Tiles: complete conformance class configuration and graduate to extension.
+  - OGC API Processes: complete conformance class configuration and graduate to extension.
+  - OGC API Maps: complete the existing implementation, align to the current stable spec.
+  - OGC API Coverages: complete the existing implementation, align to the current draft spec.
+  - OGC API Records: this one needs to be implemented from scratch (but it can reuse some of the CSW module machinery).
 
 * Pending Community Modules
 
