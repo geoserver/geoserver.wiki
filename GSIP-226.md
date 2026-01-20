@@ -52,22 +52,22 @@ Assuming [crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/g
   Tagging off the branch:
   
   ```
-  2.22.x: 2.22-SNAPSHOT -- 2.22-SNAPSHOT
-               \              \
-               2.22-RC        2.22.0
-                (tag)          (tag)
+  2.22.x: 2.22-SNAPSHOT -- 2.22-SNAPSHOT -- 2.22-SNAPSHOT
+               \              \                \
+               2.22-RC        2.22.0          2.22.1
+               (tag)          (tag)           (tag)
   ``` 
   
   While the tag is not included in the 2.22.x commit history, the tag is available to start a new patch branch
   for emergency 2.22.0 fix. There is a small conflict with `2.22-SNAPSHOT` being used on two active branches.
   ``` 
-                               (tag) 
+                              (tag) 
                               2.22.0
                                  \
   2.22.0.x:                     2.22-SNAPSHOT -- fixes -- 2.22-SNAPSHOT
-                                                             \
+                                                            \
                                                            2.22.0-1
-                                                            (tag)
+                                                           (tag)
   ```
   
   Note: The patch release takes the place of the existing 2.22.0 release on the download page.
@@ -79,8 +79,8 @@ Assuming [crowdfunding](https://geoserver.org/behind%20the%20scenes/2024/09/10/g
   Tagging a release on the branch:
   
   ```
-  3.0.x: 3.0.0-SNAPSHOT -- 3.0.0-RC -- 3.0.0-SNAPSHOT -- 3.0.0 -- 3.0.1-SNAPSHOT
-                            (tag)                         (tag)
+  3.0.x: 3.0.0-SNAPSHOT -- 3.0.0-RC -- 3.0.0-SNAPSHOT -- 3.0.0 -- 3.0.1-SNAPSHOT -- 3.0.1 -- 3.0.2-SNAPSHOT
+                           (tag)                         (tag)                      (tag)
   ```
   
   If a patch branch is required `3.0.0` tag branches to continue with the `3.0.0-SNAPSHOT`:
