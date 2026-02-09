@@ -6,15 +6,14 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
-* [GSIP-236 - Lightening up the Core for GeoServer 3](GSIP-236)
-* [GSIP-226 - GeoServer 3](GSIP-226)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP-233 - Community Pending Profile](GSIP-233)
+* [GSIP-238 - UI / UX Refresh](GSIP-238)
 * [GSIP-221 - MkDocs](GSIP-221)
+* [GSIP-226 - GeoServer 3](GSIP-226)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -23,6 +22,11 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 3.00
+
+* [GSIP-233 - Community Pending Profile](GSIP-233)
+* [GSIP-236 - Lightening up the Core for GeoServer 3](GSIP-236)
 
 GeoServer 2.28
 
