@@ -29,7 +29,9 @@ GeoServer 3 also looks ahead to the change to OGCAPI protcols and adjusting the 
 
 ## Proposal
 
-Simplify the `html`, and define explicit `geoserver.css` classes that behave in a response manner.
+Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
+
+Updte the user experience so services are grouped by type.
 
 ### Backwards Compatibility
 
@@ -59,6 +61,4 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* [GeoServer 3 User Interface](https://docs.google.com/document/d/1T3N2FCt7xZ7NKmDrj60s5efGhb0J00ysIhqSbadzXxE/edit?usp=sharing)
