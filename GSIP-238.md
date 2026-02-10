@@ -58,9 +58,9 @@ Update the user interface implementation, simplifying the `html` to use explicit
 ```html
 <wicket:panel>
   <fieldset>
-      <legend><wicket:message key="contactOrganization">Organization</wicket:message></legend>
-      <div wicket:id="contactOrganization"/>
-      <div wicket:id="onlineResource"/>
+    <legend><wicket:message key="contactOrganization">Organization</wicket:message></legend>
+    <div wicket:id="contactOrganization"/>
+    <div wicket:id="onlineResource"/>
 ```
 
 Update the user experience so services are grouped by type.
