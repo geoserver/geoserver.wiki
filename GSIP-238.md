@@ -27,6 +27,7 @@ This proposal is for GeoServer 3.0.
 GeoServer 3 provides opportunity to update the GeoServer User Interface Theme and collect new screen snaps for the documentation. This is due to the large number of changes to the codebase, requiring extensive screen by screen testing and documentation updates.
 
 The existing wicket snippets are hard to maintain due to:
+
 * Use of tables, and nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
   ```html
   <wicket:panel>
@@ -42,41 +43,33 @@ The existing wicket snippets are hard to maintain due to:
 
 * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
 
-  ```
-  legend {
-    width: 100%;
-    margin-bottom: 0.5rem;
-    border-bottom: 1px solid var(--gs-green-light);
-  }
-  ```
+* Consistent user experience feedback on Layer Preview
 
-GeoServer 3 also looks ahead to the change to OGCAPI protocols and adjusting the User Experience with this in mind, for a larger number of smaller services grouped by topic.
+* Planning for user experience changes ahead of an influx of OGCAPI protocols
 
 ## Proposal
 
-### Theme: User Interface Simplification
+* Theme: User Interface Simplification  
+  Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
-Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
+  ```html
+  <wicket:panel>
+    <div class="group">
+      <div class="legend"><wicket:message key="contactOrganization">Organization</wicket:message></div>
+      <div class="field" wicket:id="contactOrganization"/>
+      <div class="field" wicket:id="onlineResource"/>
+  ```
 
-```html
-<wicket:panel>
-  <div class="group">
-    <div class="legend"><wicket:message key="contactOrganization">Organization</wicket:message></div>
-    <div class="field" wicket:id="contactOrganization"/>
-    <div class="field" wicket:id="onlineResource"/>
-```
+  The result focuses on providing a responsive user interface, with strict class types.
 
-### Theme: SVG Icons
+* Theme: SVG Icons:  
+  The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
-The existing [geosilk icon](https://github.com/planetfederal/geosilk) conventions can be reworked as SVG images.
+* User Experience: Layer Preview  
+  Adjust for full screen, and make room for the increasing number of display options.
 
-### User Experience: Layer Preview
-
-Adjust for full screen.
-
-### User Experience: Services
-
-Arrange services by type, using tabs for each protocol support.
+* User Experience: Services:  
+  Make room for OGCAPI services, arrange services by type, using tabs for each protocol support.
 
 ### Backwards Compatibility
 
