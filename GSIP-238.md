@@ -37,7 +37,7 @@ The existing wicket snippets are hard to maintain due to:
       <li>
         <div wicket:id="onlineResource"/>
       </li>
-```
+  ```
 
 * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
 
@@ -55,7 +55,15 @@ GeoServer 3 also looks ahead to the change to OGCAPI protocols and adjusting the
 
 Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
-Updte the user experience so services are grouped by type.
+```html
+<wicket:panel>
+  <fieldset>
+      <legend><wicket:message key="contactOrganization">Organization</wicket:message></legend>
+      <div wicket:id="contactOrganization"/>
+      <div wicket:id="onlineResource"/>
+```
+
+Update the user experience so services are grouped by type.
 
 ### Backwards Compatibility
 
@@ -66,7 +74,7 @@ This change is not backwards compatible:
 
 ## Feedback
 
-Initial research focused on simpling the html and either use bootstrap or tailwind for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. History has shown that this is error prone to maintain resulting in the current proposal with clear classes.
+Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
 
 ## Voting
 
