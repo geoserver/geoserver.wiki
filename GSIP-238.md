@@ -25,7 +25,31 @@ This proposal is for GeoServer 3.0.
 
 GeoServer 3 provides opportunity to update the GeoServer User Interface Theme and collect new screen snaps for the documentation. This is due to the large number of changes to the codebase, requiring extensive screen by screen testing and documentation updates.
 
-GeoServer 3 also looks ahead to the change to OGCAPI protcols and adjusting the User Experience with this in mind, for a larger number of smaller services grouped by topic.
+The existing wicket snippets are hard to maintain due to:
+* Use of tables, and nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
+  ```html
+  <wicket:panel>
+    <fieldset>
+      <legend><span><wicket:message key="contactOrganization">Organization</wicket:message></span></legend>
+      <li>
+        <div wicket:id="contactOrganization"/>
+      </li>
+      <li>
+        <div wicket:id="onlineResource"/>
+      </li>
+```
+
+* Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
+
+  ```
+  legend {
+    width: 100%;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--gs-green-light);
+  }
+  ```
+
+GeoServer 3 also looks ahead to the change to OGCAPI protocols and adjusting the User Experience with this in mind, for a larger number of smaller services grouped by topic.
 
 ## Proposal
 
@@ -42,7 +66,7 @@ This change is not backwards compatible:
 
 ## Feedback
 
-An initial proposal was to simplify the html and either use bootstrap or tailwind for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. History has shown that this is error prone to maintain resulting in the current proposal with clear classes.
+Initial research focused on simpling the html and either use bootstrap or tailwind for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. History has shown that this is error prone to maintain resulting in the current proposal with clear classes.
 
 ## Voting
 
