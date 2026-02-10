@@ -86,7 +86,6 @@ Theme changes are not backwards compatible for developers:
 
 - Plugins that have created wicket pages using the previous html conventions and bootstrap will need to be migrated
 - HeaderContribution providing css overrides will need to be updated
-- 
 
 ## Feedback
 
