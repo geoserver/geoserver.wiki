@@ -2,7 +2,8 @@
 
 ## Overview
 
-As part of GeoServer 3 activity we have the opportunity refresh the user interface. There are also several user experience changes to plan for.
+As part of GeoServer 3 activity we have the opportunity refresh the user interface to address feedback on usability and maintainability. 
+There are also several user experience challenges to address.
 
 ### Proposed By
 
@@ -53,24 +54,39 @@ GeoServer 3 also looks ahead to the change to OGCAPI protocols and adjusting the
 
 ## Proposal
 
+### Theme: User Interface Simplification
+
 Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
 ```html
 <wicket:panel>
-  <fieldset>
-    <legend><wicket:message key="contactOrganization">Organization</wicket:message></legend>
-    <div wicket:id="contactOrganization"/>
-    <div wicket:id="onlineResource"/>
+  <div class="group">
+    <div class="legend"><wicket:message key="contactOrganization">Organization</wicket:message></div>
+    <div class="field" wicket:id="contactOrganization"/>
+    <div class="field" wicket:id="onlineResource"/>
 ```
 
-Update the user experience so services are grouped by type.
+### Theme: SVG Icons
+
+The existing [geosilk icon](https://github.com/planetfederal/geosilk) conventions can be reworked as SVG images.
+
+### User Experience: Layer Preview
+
+Adjust for full screen.
+
+### User Experience: Services
+
+Arrange services by type, using tabs for each protocol support.
 
 ### Backwards Compatibility
 
-This change is not backwards compatible:
+This change does not affect backwards compatibility for end-users.
+
+Theme changes are not backwards compatible for developers:
 
 - Plugins that have created wicket pages using the previous html conventions and bootstrap will need to be migrated
 - HeaderContribution providing css overrides will need to be updated
+- 
 
 ## Feedback
 
