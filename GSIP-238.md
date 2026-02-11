@@ -84,6 +84,14 @@ Theme changes are not backwards compatible for developers:
 
 Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
 
+> **NOTE**
+> 
+> Private feedback is very strong both on **this is confusing change everything** and **this is stable change nothing** 😆
+>
+> The priority here is updating the user interface for maintainability (given our team size), and planning for growth given transition to OGCAPI Services.
+> 
+> Future work, funding and proposals are welcome on improving user experience in other areas.
+
 ## Voting
 
 Project Steering Committee:
