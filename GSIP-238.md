@@ -82,15 +82,25 @@ Theme changes are not backwards compatible for developers:
 
 ## Feedback
 
-Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position divs and establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
+Discussion and feedback:
 
-> **NOTE**
-> 
-> Private feedback is very strong both on **this is confusing change everything** and **this is stable change nothing** 😆
->
-> The priority here is updating the user interface for maintainability (given our team size), and planning for growth given transition to OGCAPI Services.
-> 
-> Future work, funding and proposals are welcome on improving user experience in other areas.
+* [[Geoserver-devel] Some thoughts on a layer preview page update](https://discourse.osgeo.org/t/geoserver-devel-some-thoughts-on-a-layer-preview-page-update/109625)
+
+### Setting Expectations
+ 
+Private feedback very strong both with **GeoServer is confusing change everything** and **GeoServer is is stable change nothing** 😆
+
+The priority with GSIP 238 is updating the user interface theme for maintainability (given our team size), and planning for growth given transition to OGCAPI Services.
+ 
+Future work, funding and proposals are welcome on improving user experience in other areas.
+
+
+
+### Bootstrap and Tailwind Considered
+
+Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position `div` elements to establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
+
+Tailwind precompile step requires access to `html` content to generate a minimal `css`. GeoServer extensions and community modules also provide `html`, we do not have complete access to the `html` content until application startup.
 
 ## Voting
 
@@ -109,5 +119,4 @@ Project Steering Committee:
 
 ## Links
 
-* [[Geoserver-devel] Some thoughts on a layer preview page update](https://discourse.osgeo.org/t/geoserver-devel-some-thoughts-on-a-layer-preview-page-update/109625)
 * [GeoServer 3 User Interface](https://docs.google.com/document/d/1T3N2FCt7xZ7NKmDrj60s5efGhb0J00ysIhqSbadzXxE/edit?usp=sharing)
