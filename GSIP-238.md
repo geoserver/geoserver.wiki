@@ -82,19 +82,15 @@ Theme changes are not backwards compatible for developers:
 
 ## Feedback
 
+> **CAUTION**
+>
+> Private feedback very strong both with **GeoServer is confusing change everything** and **GeoServer is is stable change nothing** 😆
+> 
+> The priority with GSIP 238 is updating the user interface theme for maintainability (given our team size), and planning for growth given transition to OGCAPI Services. Future work, funding and proposals are welcome on improving user experience in other areas.
+
 Discussion and feedback:
 
 * [[Geoserver-devel] Some thoughts on a layer preview page update](https://discourse.osgeo.org/t/geoserver-devel-some-thoughts-on-a-layer-preview-page-update/109625)
-
-### Setting Expectations
- 
-Private feedback very strong both with **GeoServer is confusing change everything** and **GeoServer is is stable change nothing** 😆
-
-The priority with GSIP 238 is updating the user interface theme for maintainability (given our team size), and planning for growth given transition to OGCAPI Services.
- 
-Future work, funding and proposals are welcome on improving user experience in other areas.
-
-
 
 ### Bootstrap and Tailwind Considered
 
