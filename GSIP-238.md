@@ -26,9 +26,10 @@ This proposal is for GeoServer 3.0.
 
 GeoServer 3 provides opportunity to update the GeoServer User Interface Theme and collect new screen snaps for the documentation. This is due to the large number of changes to the codebase, requiring extensive screen by screen testing and documentation updates.
 
-The existing wicket snippets are hard to maintain due to:
+The existing wicket snippets are **hard to maintain** due to:
 
-* Use of tables, and nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
+* Use of tables for layout
+* Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
   ```html
   <wicket:panel>
     <fieldset>
@@ -49,7 +50,14 @@ The existing wicket snippets are hard to maintain due to:
 
 ## Proposal
 
-* Theme: User Interface Simplification  
+* Theme: Guidance
+  
+  * Keep the look professional and restrained (this is an admin console)
+  * Modernize layout and interaction patterns where feasible
+  * Support smaller screens (responsive design)
+  * reduce unused space
+
+* Theme: User Interface Simplification 
   Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
   ```html
@@ -62,7 +70,8 @@ The existing wicket snippets are hard to maintain due to:
 
   The result focuses on providing a responsive user interface, with strict class types.
 
-* Theme: SVG Icons:  
+* Theme: SVG Icons
+  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
 * User Experience: Layer Preview  
