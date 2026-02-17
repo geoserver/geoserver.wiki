@@ -4,7 +4,7 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | Tomcat\*\*\*      
 ----------|-------------|----------|---------|---------|-----------|----------|-------------
-3.0.x     | ? ~1.3.x~       | ? 35.x     | 2026-03 | Main-10 | 2027-04   | 17,21    | 11
+3.0.x     | 2.0.x       | 35.x     | 2026-03 | 2026-10 | 2027-04   | 17,21    | 11
 2.28.x    | 1.28.x      | 34.x     | 2025-09 | 2026-04 | 2026-09   | 17,21    | 9
 2.27.x    | 1.27.x      | 33.x     | 2025-03 | 2025-10 | 2026-04   | 11,17    | 9
 2.26.x    | 1.26.x      | 32.x     | 2024-09 | 2025-04 | 2025-09   | 11,17    | 8.5, 9
@@ -22,7 +22,7 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | 
 
 \*\* OpenJDK Java 11 reaches end-of-life October 2024 for [Temurin](https://adoptium.net/support/) and [RedHat](https://access.redhat.com/articles/1299013) distributions subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a little longer then the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
 
-\*\*\* GeoServer is a J2EE web-application as supported by Apache Tomcat. The Apache Tomcat 9.x is the last branch providing J2EE prior migrating to [[Jakarta-EE]]. Apache Tomcat 9.x has not yet provided an [end-of-life date](https://tomcat.apache.org/whichversion.html). Apache TOmcat 11.x works with both Java and 17 and Jakarta-EE.
+\*\*\* GeoServer is a J2EE web-application as supported by Apache Tomcat. The Apache Tomcat 9.x is the last branch providing J2EE prior migrating to [[Jakarta-EE]]. Apache Tomcat 9.x has not yet provided an [end-of-life date](https://tomcat.apache.org/whichversion.html). Apache Tomcat 11.x works with both Java and 17 and Jakarta-EE.
 
 As a server project GeoServer upgrade plans focus on stable long-term-support releases. Our [[Maintenance & Roadmap]] is driven by the availability of maintenance and security patches for the libraries we use (such as the [spring-framework](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions) and [Apache Wicket](https://wicket.apache.org) among others).
 
@@ -32,8 +32,8 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
-2026-03-15 | 3.0.0            | 35.0           | 1.29.0        |                            | stable release
-2026-02-18 | 2.27.5           | 33.5           | 1.27.5        | Peter Smythe               | maintenance release
+2026-03-15 | 3.0.0            | 35.0           | 1.29.0        |                            | initial release
+2026-02-18 | 2.27.5           | 33.5           | 1.27.5        | Peter Smythe               | maintenance release, end-of-life
 2026-01-18 | 2.28.2           | 34.2           | 1.28.2        | Gabe                       | stable release
 
 ## 2025
