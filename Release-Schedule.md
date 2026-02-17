@@ -20,7 +20,7 @@ GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | 
 
 \* GeoServer branches that have reached end-of-life may still be updated by support providers on behalf of their customers (often this is done to address security vulnerabilities). As a member of the GeoServer community you may volunteer to make an additional release (there is a build server and a release guide to help you).
 
-\*\* OpenJDK Java 11 reaches end-of-life October 2024 for [Temurin](https://adoptium.net/support/) and [RedHat](https://access.redhat.com/articles/1299013) distributions subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a little longer then the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
+\*\* OpenJDK Java 11 reaches end-of-life Oct 2027 for [Temurin](https://adoptium.net/support/) distribution, and October 2024 [RedHat](https://access.redhat.com/articles/1299013) distributions, subject to upstream [OpenJDK releases](https://www.java.com/releases/) . This is a little longer then the OpenJDK Java 11 September 2023 date provided by Oracle (which also offers extended support).
 
 \*\*\* GeoServer is a J2EE web-application as supported by Apache Tomcat. The Apache Tomcat 9.x is the last branch providing J2EE prior migrating to [[Jakarta-EE]]. Apache Tomcat 9.x has not yet provided an [end-of-life date](https://tomcat.apache.org/whichversion.html). Apache Tomcat 11.x works with both Java and 17 and Jakarta-EE.
 
