@@ -7,12 +7,12 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
 * [GSIP-238 - UI / UX Refresh](GSIP-238)
+* [GSIP 239 ‐ Promote OIDC Community Module to Extension](https://github.com/geoserver/geoserver/wiki/GSIP-239-%E2%80%90-Promote-OIDC-Community-Module-to-Extension)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 239 ‐ Promote OIDC Community Module to Extension](https://github.com/geoserver/geoserver/wiki/GSIP-239-%E2%80%90-Promote-OIDC-Community-Module-to-Extension)
 * [GSIP-221 - MkDocs](GSIP-221)
 * [GSIP-226 - GeoServer 3](GSIP-226)
 
