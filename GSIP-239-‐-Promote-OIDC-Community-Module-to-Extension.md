@@ -171,7 +171,7 @@ Key differences from the previous implementation:
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: 👍 (author of this proposal)
 * Andrea Aime:
 * Ian Turton:
 * Jody Garnett:
