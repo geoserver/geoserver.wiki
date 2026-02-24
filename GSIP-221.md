@@ -1,4 +1,4 @@
-# GSIP 221 - MkDocs
+# GSIP 221 - MkDocs Migration
 
 ## Overview
 
@@ -22,13 +22,13 @@ Change from sphinx-build and reStructuredText to mkdocs and MarkDown.
 
 ### Proposed By
 
-Jody Garnett (geocat.net)
+Initial Jody Garnett (geocat.net) and Krishna Lodha (rottengrapes.tech).
 
-Krishna Lodha (rottengrapes.tech)
+Update resumed with Peter Smythe (AfriGIS)
 
 ### Assigned to Release
 
-This proposal is for all active branches (GeoServer 2.25, 2.24.x, 2.23.x).
+This proposal is for all new branches GeoServer 3.0, and GeoServer 3.1, allowing GeoServer 2.28.x to remain on sphinx.
 
 ### State
 
@@ -79,19 +79,24 @@ To mitigate the effects of this change the proposal is to update all active bran
 
 Q: Do we do all active branches?
 
-Yes we can do that, it will require a documentation freeze for 1-2 days to convert the content.
+It is possible, if we do that we could make use of the version selector.
+However it appears some manual simplification of rst files would be worthwhile to reduce glitches; and it may be too much work.
+
+Instead lets do the change with GeoServer 3.x when we need to update all the docs and screen snaps already.
 
 Q: Can we use a the version selector?
 
 The version selector is provided by `mike` which is a tool to publish to GitHub pages; but we may be able to mirror the same directory structure:
 
 - versions.json
-- 2.25/
+- 3.1/
 - latest/
-- 2.24/
+- 3.0/
 - stable/
-- 2.23/
-- maintenance/
+- 2.28/
+- maintenance/ 
+
+Including 2.28.x above would require updating the older 2.28.x branch.
 
 Q: Can we have a preview?
 
