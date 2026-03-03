@@ -50,14 +50,14 @@ The existing wicket snippets are **hard to maintain** due to:
 
 ## Proposal
 
-* Theme: Guidance
+* Theme: Visual Guidance
   
   * Keep the look professional and restrained (this is an admin console)
   * Modernize layout and interaction patterns where feasible
   * Support smaller screens (responsive design)
-  * reduce unused space
+  * Reduce unused space
 
-* Theme: User Interface Simplification 
+* Theme: Maintainability  
   Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
   ```html
@@ -70,15 +70,22 @@ The existing wicket snippets are **hard to maintain** due to:
 
   The result focuses on providing a responsive user interface, with strict class types.
 
-* Theme: SVG Icons
-  
+* Theme: SVG Icons  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
 * User Experience: Layer Preview  
   Adjust for full screen, and make room for the increasing number of display options.
 
-* User Experience: Services:  
-  Make room for OGCAPI services, arrange services by type, using tabs for each protocol support.
+* User Experience: Publication  
+  Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.
+
+* User Experience: Context driven  
+  Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
+  
+  Building on the work of [[GSIP-202]] incorporate context into the configuration experience. So when you are configuring
+  a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
+  
+  By using context we can reduce the number of options presented, and place the things you need close at hand.
 
 ### Backwards Compatibility
 
@@ -103,9 +110,11 @@ Discussion and feedback:
 
 * [[GSIP-202]: Illustrates the idea of updating the welcome page based on context (to better make virtual web services visible to the public, rather than asking people to hand edit URLs).
 
-* Initial private feedback was *robustly negative* with folks expecting "a lot more"!
+* Initial private feedback was *robustly negative* with folks expecting ***a lot more***!
   
-  Context: This GSIP-238 proposal above has stated clearly that GS3 anticipated minor improvements to theme maintainability, and some urgent improvements to publication (to make room for OGCAPI services over the lifespan of GeoServer 3 version).
+  > **CAUTION**
+  >
+  > This GSIP-238 proposal states clearly that GS3 anticipated minor improvements to theme maintainability, and some urgent improvements to publication (to make room for OGCAPI services over the lifespan of GeoServer 3 version).
   
   Still we are taking this feedback to heart, and will try and **update this proposal with a fundamental user experience change**.
   Similar to [[GSIP-202]] taking the idea of "context" and making it available to all pages, rather than just the welcome page.
