@@ -108,7 +108,7 @@ Discussion and feedback:
 
 * [[Geoserver-devel]: Some thoughts on a layer preview page update](https://discourse.osgeo.org/t/geoserver-devel-some-thoughts-on-a-layer-preview-page-update/109625)
 
-* [[GSIP-202]: Illustrates the idea of updating the welcome page based on context (to better make virtual web services visible to the public, rather than asking people to hand edit URLs).
+* [[GSIP 202]: Illustrates the idea of updating the welcome page based on context (to better make virtual web services visible to the public, rather than asking people to hand edit URLs).
 
 * Initial private feedback was *robustly negative* with folks expecting ***a lot more***!
   
@@ -117,7 +117,7 @@ Discussion and feedback:
   > This GSIP-238 proposal states clearly that GS3 anticipated minor improvements to theme maintainability, and some urgent improvements to publication (to make room for OGCAPI services over the lifespan of GeoServer 3 version).
   
   Still we are taking this feedback to heart, and will try and **update this proposal with a fundamental user experience change**.
-  Similar to [[GSIP-202]] taking the idea of "context" and making it available to all pages, rather than just the welcome page.
+  Similar to [[GSIP 202]] taking the idea of "context" and making it available to all pages, rather than just the welcome page.
   
   We still **strongly need to temper expectations** as March is late in the project update cycle for such a change. We have 2-3 weeks
   before documentation begins in earnest ahead April 15th GeoServer 3.0 release date.  If successful the user-experience change will
