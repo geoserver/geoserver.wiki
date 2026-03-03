@@ -108,7 +108,7 @@ Discussion and feedback:
 
 * [[Geoserver-devel]: Some thoughts on a layer preview page update](https://discourse.osgeo.org/t/geoserver-devel-some-thoughts-on-a-layer-preview-page-update/109625)
 
-* [[GSIP 202]: Illustrates the idea of updating the welcome page based on context (to better make virtual web services visible to the public, rather than asking people to hand edit URLs).
+* [[GSIP 202]]: Illustrates the idea of updating the welcome page based on context (to better make virtual web services visible to the public, rather than asking people to hand edit URLs).
 
 * Initial private feedback was *robustly negative* with folks expecting ***a lot more***!
   
