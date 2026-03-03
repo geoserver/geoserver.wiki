@@ -167,6 +167,11 @@ Key differences from the previous implementation:
 
 *(Community feedback will be collected here during the discussion period.)*
 
+* Q: Does it have sufficient real-world experience to be an extension?
+
+  This module has been available for use in 2.28.x series, so there may very well be production use to report.
+  There is also the option of marking the plugin as "pending", which publishes the plugin alongside GeoServer 3.
+
 ## Voting
 
 Project Steering Committee:
