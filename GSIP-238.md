@@ -96,6 +96,15 @@ User experience:
   a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
   
   By using context we can reduce the number of options presented, and place the things you need close at hand.
+  
+  <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
+
+
+* Global top menus  
+  The existing menu structure is preserved along the top of the screen.
+
+  <img width="960" height="106" alt="top menus" src="https://github.com/user-attachments/assets/db1cce2c-1437-4703-9ec4-c45f07672327" />
+
 
 ### Backwards Compatibility
 
