@@ -44,11 +44,19 @@ The existing wicket snippets are **hard to maintain** due to:
 
 * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
 
-* Consistent user experience feedback on Layer Preview
+User experience:
 
 * Planning for user experience changes ahead of an influx of OGCAPI protocols
 
+* Context-driven user experience:
+
+  * Search for a workspace or layer to establish context
+  * Page content reflects reflects context
+  * Easy access to context actions
+
 ## Proposal
+
+### Theme
 
 * Theme: Visual Guidance
   
@@ -73,13 +81,15 @@ The existing wicket snippets are **hard to maintain** due to:
 * Theme: SVG Icons  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
-* User Experience: Layer Preview  
+### User experience
+
+* Open Layers Preview  
   Adjust for full screen, and make room for the increasing number of display options.
 
-* User Experience: Publication  
+* Publication  
   Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.
 
-* User Experience: Context driven  
+* Context driven  
   Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
   
   Building on the work of [[GSIP-202]] incorporate context into the configuration experience. So when you are configuring
@@ -89,7 +99,7 @@ The existing wicket snippets are **hard to maintain** due to:
 
 ### Backwards Compatibility
 
-This change does not affect backwards compatibility for end-users.
+This change does not affect backwards compatibility for end-users, data directory additions are additive.
 
 Theme changes are not backwards compatible for developers:
 
@@ -136,7 +146,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1 Initial Motion
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
