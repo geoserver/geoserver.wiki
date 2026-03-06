@@ -91,6 +91,9 @@ User experience:
 * Open Layers Preview  
   Adjust for full screen, and make room for the increasing number of display options.
 
+  <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
+
+
 * Publication  
   Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.
 
