@@ -87,12 +87,8 @@ Address theme layout limitations, and hard to maintain:
   * Search for a workspace or layer to establish context
   * Page content reflects reflects context
   * Easy access to context actions
-  
-  Building on the work of [[GSIP 202]] incorporate context into the configuration experience. So when you are configuring
-  a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
-
-  <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/fb5a1a28-6260-46ef-9f65-0ae2a202d092" />
-  
+  * New menu
+    
   Use interactive breadcrumbs to show current context at the top of the page, with a context menu to place actions close at hand.  
   Video showing main interactions between search, workspaces tree and interactive breadcrumbs.
 
