@@ -93,10 +93,7 @@ Address theme layout limitations, and hard to maintain:
 
   <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/fb5a1a28-6260-46ef-9f65-0ae2a202d092" />
   
-  Use breadcrumbs to show current context at the top of the page, with a a context menu to place the things you need close at hand.
-  
-  <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
-
+  Use interactive breadcrumbs to show current context at the top of the page, with a context menu to place actions close at hand.  
   Video showing main interactions between search, workspaces tree and interactive breadcrumbs.
 
   https://github.com/user-attachments/assets/9b2a2849-2aba-42b1-99a3-87f2843b77b7
