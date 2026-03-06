@@ -124,6 +124,10 @@ Address theme layout limitations, and hard to maintain:
 * Theme: SVG Icons  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
+  
+  <img width="2348" height="247" alt="image" src="https://github.com/user-attachments/assets/fb6a0bcd-bf8d-401c-8a46-cb277b1034e7" />
+
+
 ### Backwards Compatibility
 
 This change does not affect backwards compatibility for end-users, data directory additions are additive.
