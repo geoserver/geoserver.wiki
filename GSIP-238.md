@@ -8,7 +8,7 @@ There are also several user experience challenges to address.
 ### Proposed By
 
 * Jody Garnett (GeoCat)
-* Stephano Bovio (GeoSolutions)
+* Stefano Bovio (GeoSolutions)
 
 ### Assigned to Release
 
@@ -97,6 +97,9 @@ Address theme layout limitations, and hard to maintain:
   
   <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
 
+  Video showing main interactions between search, workspaces tree and interactive breadcrumbs.
+
+  https://github.com/user-attachments/assets/9b2a2849-2aba-42b1-99a3-87f2843b77b7
 
 ### Theme changes
 
