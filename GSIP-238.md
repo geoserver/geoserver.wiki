@@ -164,11 +164,11 @@ Discussion and feedback:
   before documentation begins in earnest ahead April 15th GeoServer 3.0 release date.  If successful the user-experience change will
   be there to affect navigation, and additional pages can be made "context aware" over subsequent releases.
 
-### Bootstrap and Tailwind Considered
+* Bootstrap and Tailwind Considered
 
-Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position `div` elements to establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
+  Initial research focused on simpling the html and either use bootstrap `<div class=”c-6”>` or tailwind `<div class=”w-[100px]”>` for page layout. Both of these approaches use somewhat complicated conventions to position `div` elements to establish a layout. Project experience with bootstrap has shown that this is error prone to maintain resulting in the current proposal with clear classes.
 
-Tailwind precompile step requires access to `html` content to generate a minimal `css`. GeoServer extensions and community modules also provide `html`, we do not have complete access to the `html` content until application startup.
+  Tailwind precompile step requires access to `html` content to generate a minimal `css`. GeoServer extensions and community modules also provide `html`, we do not have complete access to the `html` content until application startup.
 
 ## Voting
 
