@@ -93,9 +93,23 @@ User experience:
 
   <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
 
+* Responsive UI with Global top menus  
+  The existing menu structure is preserved along the top of the screen.
+
+  <img width="401" height="92" alt="image" src="https://github.com/user-attachments/assets/520863eb-7714-449b-a058-fb029cd67ddb" />
+
+  Login and Language also drop down as required, providing more space for these interactions without complicating every page.
+
+  <img width="407" height="83" alt="image" src="https://github.com/user-attachments/assets/0fe3532c-c5ed-4f1c-906b-9d0cc8cfb39d" />
+
+  When screen is narrow the top-level menus are also presented as drop down:
+    
+  <img width="352" height="177" alt="image" src="https://github.com/user-attachments/assets/1966769a-3cf2-4b68-bb8c-0ecdac10e636" />
 
 * Publication  
-  Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.
+  Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.  
+  
+  <img width="401" height="80" alt="image" src="https://github.com/user-attachments/assets/249dd2f7-43ac-4a77-a474-1d6fbfcd6f3d" />
 
 * Context driven  
   Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
@@ -110,12 +124,6 @@ User experience:
   By using context we can reduce the number of options presented, and place the things you need close at hand.
   
   <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
-
-
-* Global top menus  
-  The existing menu structure is preserved along the top of the screen.
-
-  <img width="960" height="106" alt="top menus" src="https://github.com/user-attachments/assets/db1cce2c-1437-4703-9ec4-c45f07672327" />
 
 
 ### Backwards Compatibility
