@@ -125,7 +125,7 @@ Address theme layout limitations, and hard to maintain:
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
 
   
-  <img width="2348" height="247" alt="image" src="https://github.com/user-attachments/assets/fb6a0bcd-bf8d-401c-8a46-cb277b1034e7" />
+  <img width="234" height="247" alt="image" src="https://github.com/user-attachments/assets/fb6a0bcd-bf8d-401c-8a46-cb277b1034e7" />
 
 
 ### Backwards Compatibility
