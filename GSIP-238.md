@@ -24,37 +24,81 @@ This proposal is for GeoServer 3.0.
 
 ### Motivation
 
-GeoServer 3 provides opportunity to update the GeoServer User Interface Theme and collect new screen snaps for the documentation. This is due to the large number of changes to the codebase, requiring extensive screen by screen testing and documentation updates.
-
-The existing wicket snippets are **hard to maintain** due to:
-
-* Use of tables for layout
-* Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
-  ```html
-  <form wicket:id="form">
-    <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
-    <fieldset>
-      <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
-      <ul>
-        <li>
-          <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
-          <input id="proxyBaseUrl" class="field text" type="text" wicket:id="proxyBaseUrl" />
-        </li>
-  ```
-
-* Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
+GeoServer 3 provides opportunity to update the GeoServer User Interface and collect new screen snaps for the documentation. This is due to the large number of changes to the codebase, requiring extensive screen by screen testing and documentation updates.
 
 User experience:
 
-* Planning for user experience changes ahead of an influx of OGCAPI protocols
+* Planning for user experience changes ahead of an influx of OGCAPI protocols.
 
-* Context-driven user experience:
+* Request for a more modern application with search.
+
+Theme:
+
+* Responsive layout to better take advantage of screen real estate, use from a phone or tablet.
+
+* The existing wicket snippets are **hard to maintain** due to:
+
+  * Use of tables for layout
+  * Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
+
+    ```html
+    <form wicket:id="form">
+      <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
+      <fieldset>
+        <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
+        <ul>
+          <li>
+            <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
+            <input id="proxyBaseUrl" class="field text" type="text" wicket:id="proxyBaseUrl" />
+          </li>
+  ```
+
+  * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
+
+## Proposal
+
+### User experience
+
+* Open Layers Preview  
+  Adjust for full screen, and make room for the increasing number of display options.
+
+  <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
+
+* Responsive UI with Global top menus  
+  The existing menu structure is preserved along the top of the screen.
+
+  <img width="401" height="92" alt="image" src="https://github.com/user-attachments/assets/520863eb-7714-449b-a058-fb029cd67ddb" />
+
+  Login and Language drop down, providing more space for these interactions without complicating every page.
+
+  <img width="407" height="83" alt="image" src="https://github.com/user-attachments/assets/0fe3532c-c5ed-4f1c-906b-9d0cc8cfb39d" />
+
+  When screen is narrow the top-level menus are presented as drop down:
+    
+  <img width="352" height="177" alt="image" src="https://github.com/user-attachments/assets/1966769a-3cf2-4b68-bb8c-0ecdac10e636" />
+
+* Publication  
+  Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.  
+  
+  <img width="401" height="80" alt="image" src="https://github.com/user-attachments/assets/249dd2f7-43ac-4a77-a474-1d6fbfcd6f3d" />
+
+* Context driven  
+  Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
 
   * Search for a workspace or layer to establish context
   * Page content reflects reflects context
   * Easy access to context actions
+  
+  Building on the work of [[GSIP-202]] incorporate context into the configuration experience. So when you are configuring
+  a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
 
-## Proposal
+  <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/fb5a1a28-6260-46ef-9f65-0ae2a202d092" />
+
+  
+  By using context we can reduce the number of options presented, and place the things you need close at hand.
+  
+  <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
+
 
 ### Theme
 
@@ -85,46 +129,6 @@ User experience:
 
 * Theme: SVG Icons  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
-
-### User experience
-
-* Open Layers Preview  
-  Adjust for full screen, and make room for the increasing number of display options.
-
-  <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
-
-* Responsive UI with Global top menus  
-  The existing menu structure is preserved along the top of the screen.
-
-  <img width="401" height="92" alt="image" src="https://github.com/user-attachments/assets/520863eb-7714-449b-a058-fb029cd67ddb" />
-
-  Login and Language also drop down as required, providing more space for these interactions without complicating every page.
-
-  <img width="407" height="83" alt="image" src="https://github.com/user-attachments/assets/0fe3532c-c5ed-4f1c-906b-9d0cc8cfb39d" />
-
-  When screen is narrow the top-level menus are also presented as drop down:
-    
-  <img width="352" height="177" alt="image" src="https://github.com/user-attachments/assets/1966769a-3cf2-4b68-bb8c-0ecdac10e636" />
-
-* Publication  
-  Make room for OGCAPI services, arrange publication by service type, using tabs for each protocol support.  
-  
-  <img width="401" height="80" alt="image" src="https://github.com/user-attachments/assets/249dd2f7-43ac-4a77-a474-1d6fbfcd6f3d" />
-
-* Context driven  
-  Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
-  
-  Building on the work of [[GSIP-202]] incorporate context into the configuration experience. So when you are configuring
-  a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
-
-  
-  <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/fb5a1a28-6260-46ef-9f65-0ae2a202d092" />
-
-  
-  By using context we can reduce the number of options presented, and place the things you need close at hand.
-  
-  <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
-
 
 ### Backwards Compatibility
 
