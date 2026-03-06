@@ -30,39 +30,33 @@ User experience:
 
 * Planning for user experience changes ahead of an influx of OGCAPI protocols.
 
-* Request for a more modern application with search.
-
-Theme:
-
 * Responsive layout to better take advantage of screen real estate, use from a phone or tablet.
 
-* The existing wicket snippets are **hard to maintain** due to:
+* Request for a more modern application with search.
 
-  * Use of tables for layout
-  * Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
+Address theme layout limitations, and hard to maintain:
 
-    ```html
-    <form wicket:id="form">
-      <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
-      <fieldset>
-        <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
-        <ul>
-          <li>
-            <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
-            <input id="proxyBaseUrl" class="field text" type="text" wicket:id="proxyBaseUrl" />
-          </li>
+* Use of tables for layout
+
+* Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
+
+  ```html
+  <form wicket:id="form">
+    <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
+    <fieldset>
+      <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
+      <ul>
+        <li>
+          <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
+          <input id="proxyBaseUrl" class="field text" type="text" wicket:id="proxyBaseUrl" />
+        </li>
   ```
 
-  * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
+* Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
 
 ## Proposal
 
-### User experience
-
-* Open Layers Preview  
-  Adjust for full screen, and make room for the increasing number of display options.
-
-  <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
+### User experience changes
 
 * Responsive UI with Global top menus  
   The existing menu structure is preserved along the top of the screen.
@@ -82,6 +76,11 @@ Theme:
   
   <img width="401" height="80" alt="image" src="https://github.com/user-attachments/assets/249dd2f7-43ac-4a77-a474-1d6fbfcd6f3d" />
 
+* Open Layers Preview  
+  Responsive design, adjusting for full screenuse. This also makes room for the increasing number of display options.
+
+  <img width="700" height="362" alt="image" src="https://github.com/user-attachments/assets/b6923205-6982-4a8d-93bf-97101ad009e6" />
+
 * Context driven  
   Based on **strong feedback below** this proposal is being extended for a **fundamental user experience change**.
 
@@ -93,14 +92,13 @@ Theme:
   a layer, you have easy access to the space (where the layer is published) and the store (providing the content).
 
   <img width="247" height="160" alt="image" src="https://github.com/user-attachments/assets/fb5a1a28-6260-46ef-9f65-0ae2a202d092" />
-
   
-  By using context we can reduce the number of options presented, and place the things you need close at hand.
+  Provide a context menu to place the things you need close at hand.
   
   <img width="833" height="354" alt="context" src="https://github.com/user-attachments/assets/185e6170-7ed8-4334-8719-6a2e2b751a51" />
 
 
-### Theme
+### Theme changes
 
 * Theme: Visual Guidance
   
