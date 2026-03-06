@@ -31,15 +31,15 @@ The existing wicket snippets are **hard to maintain** due to:
 * Use of tables for layout
 * Use of nested html `<li>` lists to provide page layout: [ContactPanel.html](https://github.com/geoserver/geoserver/blob/2.28.x/src/web/core/src/main/java/org/geoserver/web/admin/ContactPanel.html)
   ```html
-  <wicket:panel>
+  <form wicket:id="form">
+    <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
     <fieldset>
-      <legend><span><wicket:message key="contactOrganization">Organization</wicket:message></span></legend>
-      <li>
-        <div wicket:id="contactOrganization"/>
-      </li>
-      <li>
-        <div wicket:id="onlineResource"/>
-      </li>
+      <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
+      <ul>
+        <li>
+          <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
+          <input id="proxyBaseUrl" class="field text" type="text" wicket:id="proxyBaseUrl" />
+        </li>
   ```
 
 * Longstanding use of bootstrap from Internet Explorer Era until now. This has been supplemented by extensive tweaks and customization captured in [geoserver.css](https://github.com/geoserver/geoserver/blob/2.28.x/src/extension/ogcapi/ogcapi-core/src/main/resources/apicss/geoserver.css).
@@ -69,14 +69,19 @@ User experience:
   Update the user interface implementation, simplifying the `html` to use explicit `geoserver.css` classes that behave in a responsive manner.
 
   ```html
-  <wicket:panel>
-    <div class="group">
-      <div class="legend"><wicket:message key="contactOrganization">Organization</wicket:message></div>
-      <div class="field" wicket:id="contactOrganization"/>
-      <div class="field" wicket:id="onlineResource"/>
+  <form wicket:id="form">
+    <h3><span><wicket:message key="ogcServices">OGC Services</wicket:message></span></h3>
+    <fieldset>
+      <legend><span><wicket:message key="serviceSettings">Services Settings</wicket:message></span></legend>
+      <div class="gs-unordered-list-class">
+        <div class="gs-list-item-class">
+          <label for="proxyBaseUrl"><wicket:message key="proxyBaseUrl">Proxy Base URL</wicket:message></label>
+          <input id="proxyBaseUrl" class="field" type="text" wicket:id="proxyBaseUrl" />
+        </div>
   ```
 
-  The result focuses on providing a responsive user interface, with strict class types.
+  The `div` classes do not inherit layout from `li`. This places layout under `css` control which helps
+  provide flexibility as we refactor to a responsive layout.
 
 * Theme: SVG Icons  
   The existing [geosilk icon](https://github.com/planetfederal/geosilk) are low resolution, rework as SVG icons.
