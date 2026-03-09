@@ -174,15 +174,15 @@ Discussion and feedback:
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ian Turton: +1 (Though since the work is now done this seems redundant)
 * Jody Garnett: +1 Initial Motion
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 * Peter Smythe: +1
 
 Community support:
