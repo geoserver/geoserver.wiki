@@ -181,7 +181,7 @@ Project Steering Committee:
 * Alessio Fabiani: 👍 (author of this proposal)
 * Andrea Aime: +1
 * Ian Turton: +1
-* Jody Garnett: +1
+* Jody Garnett: -0
 * Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
