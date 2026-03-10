@@ -8,7 +8,7 @@ Alessio Fabiani (afabiani)
 
 ### Assigned to Release
 
-This proposal is for GeoServer 3.0-beta.
+This proposal is for GeoServer 3.0.
 
 ### State
 
