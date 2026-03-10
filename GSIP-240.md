@@ -5,7 +5,7 @@
 
 ## Overview
 
-Migrate GeoServer documentation builds from Jenkins to GitHub Actions following the approved GSIP 221 (MkDocs Migration). Jenkins can continue building after RST removal with additional reconfiguration work, but GitHub Actions provides superior maintainability through version-controlled configuration and eliminates SSH credential management.
+Migrate GeoServer documentation builds from Jenkins to GitHub Actions following the approved [GSIP 221](GSIP 221) (MkDocs Migration). Jenkins can continue building after RST removal with additional reconfiguration work, but GitHub Actions provides superior maintainability through version-controlled configuration and eliminates SSH credential management.
 
 **Key Benefits:**
 - **Version-controlled configuration:** YAML in Git (reviewable, auditable) vs Jenkins UI (manual)
