@@ -1,5 +1,3 @@
-# GSIP 239 - Promote OIDC Community Module to Extension
-
 ## Overview
 
 ### Proposed By
@@ -177,7 +175,7 @@ Key differences from the previous implementation:
 Project Steering Committee:
 
 * Alessio Fabiani: 👍 (author of this proposal)
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
@@ -185,7 +183,7 @@ Project Steering Committee:
 * Simone Giannecchini:
 * Torben Barsballe:
 * Nuno Oliveira: +1
-* Peter Smythe:
+* Peter Smythe: +1
 
 ## Links
 
