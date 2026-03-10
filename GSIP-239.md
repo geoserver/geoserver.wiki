@@ -167,8 +167,7 @@ Key differences from the previous implementation:
 
 *(Community feedback will be collected here during the discussion period.)*
 
-* User Forum: https://discourse.osgeo.org/t/gsip-239-promote-oidc-community-module-to-extension/152404
-* Developer Forum: https://discourse.osgeo.org/t/gsip-239-promote-oidc-community-module-to-extension/152404
+* Forum: https://discourse.osgeo.org/t/gsip-239-promote-oidc-community-module-to-extension/152404
 
 * Q: Does it have sufficient real-world experience to be an extension?
 
