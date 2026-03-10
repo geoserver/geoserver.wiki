@@ -1,7 +1,4 @@
----
-**GSIP 240 - GitHub Actions for Documentation Deployment**
-
----
+## GSIP 240 - GitHub Actions for Documentation Deployment
 
 ## Overview
 
