@@ -11,7 +11,6 @@ Migrate GeoServer documentation builds from Jenkins to GitHub Actions following 
 - **Version-controlled configuration:** YAML in Git (reviewable, auditable) vs Jenkins UI (manual)
 - **No credential management:** GitHub tokens (automatic) vs SSH keys (manual rotation)
 - **Faster deployment:** Immediate trigger (<10s) vs polling (0-5 min delay)
-- **Better maintenance:** Git-tracked changes vs manual Jenkins UI edits
 
 ---
 
