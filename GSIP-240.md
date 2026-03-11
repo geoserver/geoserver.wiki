@@ -147,7 +147,7 @@ A: Yes, but requires manual reconfiguration and continued SSH credential managem
 - Alessio Fabiani:
 - Andrea Aime:
 - Ian Turton:
-- Jody Garnett:
+- Jody Garnett: +1
 - Jukka Rahkonen:
 - Kevin Smith:
 - Simone Giannecchini:
