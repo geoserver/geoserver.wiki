@@ -181,7 +181,7 @@ Project Steering Committee:
 * Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira: +1
 * Peter Smythe: +1
 
