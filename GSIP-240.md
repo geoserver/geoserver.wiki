@@ -85,7 +85,7 @@ Migrate documentation builds from Jenkins to GitHub Actions with the following c
 - **GitHub Pages:** 2.28.x (stable), main (latest), all future releases
 - **OSGeo Archive:** 2.27.x and earlier (frozen, no updates)
 
-**URLs remain unchanged:** `docs.geoserver.org` (CNAME to GitHub Pages), `docs-archive.geoserver.org` (CNAME to OSGeo)
+**URLs remain unchanged:** `docs.geoserver.org` (CNAME to GitHub Pages `geoserver.github.io.`), `docs-archive.geoserver.org` (CNAME to OSGeo `geo-docs.osgeo.org.`)
 
 ---
 
