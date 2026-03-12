@@ -131,13 +131,14 @@ A: Archive versions (2.27.x and earlier) remain on OSGeo server, accessible via 
 
 **Q: What happens to 2.28 maintenance?**
 
-Maintenance branch mostly collects fixes, rather than new functionality causing UI / documentation change.
+Maintenance branch mostly collects fixes, rather than new functionality causing UI / documentation screensnap change.
 
-If you are back porting functionality causing UI / documentation change:
+Due to significant differences documentation on 2.28.x requires its own screen snaps.
+
+If you are back porting functionality causing UI / documentation screensnap change:
 
 * Option: Make two commits, one for the change, and one for the docs. The backport `main` to `3.0.x` will work. Manual backport to `2.28.x` required (cherrypick the change, and update the RST content by hand)
 * Option: Make one PR for fix, which can use the backport bot. Make separate PRs for mkdocs (main and 3.0.x) and rst (2.28.x).
-
 
 **Q: Will this break existing links?**  
 A: No. All URLs remain the same with CNAME redirects.
