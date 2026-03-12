@@ -179,7 +179,7 @@ Project Steering Committee:
 * Ian Turton: +1 (Though since the work is now done this seems redundant)
 * Jody Garnett: +1 Initial Motion
 * Jukka Rahkonen: +1
-* Kevin Smith:
+* Kevin Smith: +1
 * Simone Giannecchini:
 * Torben Barsballe: +1
 * Nuno Oliveira: +1
