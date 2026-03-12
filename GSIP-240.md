@@ -25,8 +25,8 @@ Peter Smythe
 
 This proposal applies to:
 - **GeoServer 3.0** (main branch) - New MkDocs documentation
-- **GeoServer 2.28.x** - New MkDocs documentation
-- **Archive versions (2.27.x and earlier)** - Remain on OSGeo server (frozen, no updates)
+- **GeoServer 2.28.x** - ~New MkDocs documentation~ Old Jenkins job publishing to OSGeo docs server (effectively frozen, unless double work is performed for RST)
+- **Archive versions (2.27.x and earlier)** - Remain on OSGeo docs server (frozen, no updates)
 
 ---
 
@@ -82,8 +82,8 @@ Migrate documentation builds from Jenkins to GitHub Actions with the following c
 **GitHub Actions** triggers immediately on push, builds with MkDocs, and deploys to GitHub Pages using mike for version management.
 
 **Hosting strategy:**
-- **GitHub Pages:** 2.28.x (stable), main (latest), all future releases
-- **OSGeo Archive:** 2.27.x and earlier (frozen, no updates)
+- **GitHub Pages:** ~2.28.x (stable),~ main (latest), all future releases
+- **OSGeo Archive:** 2.28.x, 2.27.x and earlier (frozen, no updates)
 
 **URLs remain unchanged:** `docs.geoserver.org` (CNAME to GitHub Pages `geoserver.github.io.`), `docs-archive.geoserver.org` (CNAME to OSGeo `geo-docs.osgeo.org.`)
 
@@ -94,8 +94,8 @@ Migrate documentation builds from Jenkins to GitHub Actions with the following c
 GitHub Pages has a 1 GB limit, but Git deduplicates identical files across versions. First version: 416 MB, each additional version: ~26 MB (Material theme assets, tutorial data, and 95% of HTML are shared). Can host 20+ versions (910 MB for 20 versions = 91% of limit).
 
 **Hosting plan:**
-- GitHub Pages: All versions from 2.28.x onward (2-10 versions = 442-650 MB)
-- OSGeo Archive: 2.27.x and earlier (unlimited space, frozen)
+- GitHub Pages: All versions from 3.0.x onward (2-10 versions = 442-650 MB)
+- OSGeo Archive: 2.28.x and earlier (unlimited space, frozen)
 
 ---
 
@@ -105,7 +105,7 @@ All existing URLs continue to work:
 - `docs.geoserver.org/{latest,stable,3.0}/en/user/` → GitHub Pages
 - `docs-archive.geoserver.org/2.27.x/en/user/` → OSGeo server
 
-Archive versions (2.27.x and earlier) remain on OSGeo unchanged. No broken links.
+Archive versions (2.28.x and earlier) remain on OSGeo unchanged. No broken links.
 
 ---
 
