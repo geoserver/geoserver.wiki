@@ -189,6 +189,22 @@ Community support:
 
 * Stefano Bovio: +1 Initial Motion
 
+## Progress and Planning
+
+1. Theme: March 15th  
+   The `gs3-theme` branch merge to `main` when this proposal is approved.
+   This will allow documentation to be updated and screen snaps to be taken of the new
+   form layout.
+
+2. Context: April 1st  
+   Introduce the context search, breadcrumbs, and context menu.
+   Allowing the entire page to be documented.
+ 
+3. Pages: June 15
+   Making individual pages, such as Stores and Layers, filter by context will
+   need to wait for the next release. This change will make them easier to use,
+   but not affect how they function.
+
 ## Links
 
 * [GeoServer 3 User Interface](https://docs.google.com/document/d/1T3N2FCt7xZ7NKmDrj60s5efGhb0J00ysIhqSbadzXxE/edit?usp=sharing)
