@@ -207,4 +207,6 @@ Community support:
 
 ## Links
 
+* [GSIP-238: UI / UX Refresh](https://discourse.osgeo.org/t/gsip-238-ui-ux-refresh/152656) (Discourse)
+* https://github.com/geoserver/geoserver/pull/9163
 * [GeoServer 3 User Interface](https://docs.google.com/document/d/1T3N2FCt7xZ7NKmDrj60s5efGhb0J00ysIhqSbadzXxE/edit?usp=sharing)
