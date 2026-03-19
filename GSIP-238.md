@@ -17,7 +17,7 @@ This proposal is for GeoServer 3.0.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [c] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -191,12 +191,12 @@ Community support:
 
 ## Progress and Planning
 
-1. Theme: March 15th  
+1. Theme: Mid March
    The `gs3-theme` branch merge to `main` when this proposal is approved.
    This will allow documentation to be updated and screen snaps to be taken of the new
    form layout.
 
-2. Context: April 1st  
+2. Context: Start of April
    Introduce the context search, breadcrumbs, and context menu.
    Allowing the entire page to be documented.
  
