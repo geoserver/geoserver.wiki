@@ -155,13 +155,13 @@ A: Yes, but requires manual reconfiguration and continued SSH credential managem
 
 **Project Steering Committee:**
 
-- Alessio Fabiani:
-- Andrea Aime:
+- Alessio Fabiani: +1
+- Andrea Aime: +0
 - Ian Turton:
 - Jody Garnett: +1
 - Jukka Rahkonen:
 - Kevin Smith:
-- Simone Giannecchini:
+- Simone Giannecchini: +0
 - Torben Barsballe:
 - Nuno Oliveira:
 - Peter Smythe: +1 (proposing)
