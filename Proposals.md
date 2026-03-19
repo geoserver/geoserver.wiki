@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
-* [GSIP-238 - UI / UX Refresh](GSIP-238)
 * [GSIP 239 ‐ Promote OIDC Community Module to Extension](GSIP-239)
 * [GSIP 240 ‐ GitHub Actions for Documentation Deployment](GSIP-240)
 
@@ -15,6 +14,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
+* [GSIP-238 - UI / UX Refresh](GSIP-238)
 * [GSIP-221 - MkDocs Migration](GSIP-221)
 * [GSIP-226 - GeoServer 3](GSIP-226)
 
