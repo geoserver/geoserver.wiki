@@ -8,12 +8,12 @@ Alessio Fabiani (afabiani)
 
 ### Assigned to Release
 
-This proposal was initially for GeoServer 3.0.0, it has been updated to allow for public testing and will resume for 3.0.1 release.
+This proposal was initially for GeoServer 3.0, it has been updated to allow for public testing during 3.0-RC.
 
 ### State
 
 * [x] Under Discussion
-* [x] In Progress (released as pending for community feedback, resume for 3.0.1 release)
+* [x] In Progress (collecting feedback during 3.0-RC, timed for 3.0.0 release)
 * [ ] Completed 
 * [ ] Rejected
 * [ ] Deferred
@@ -174,7 +174,7 @@ Key differences from the previous implementation:
   This module has been available for use in 2.28.x series, so there may very well be production use to report.
   There is also the option of marking the plugin as "pending", which publishes the plugin alongside GeoServer 3.
   
-  A: The module has been marked as "pending" and is available for download in 3.0-RC. When it has more real-world experience this can be resumed for 3.0.1 release.
+  A: The module has been marked as "pending" for public feedback during 3.0-RC, we would like it included in 3.0.0 release.
   
 
 ## Voting
