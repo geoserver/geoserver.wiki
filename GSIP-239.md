@@ -14,7 +14,7 @@ This proposal was initially for GeoServer 3.0, it has been updated to allow for 
 
 * [x] Under Discussion
 * [x] In Progress (collecting feedback during 3.0-RC, timed for 3.0.0 release)
-* [ ] Completed 
+* [x] Completed 
 * [ ] Rejected
 * [ ] Deferred
 
@@ -186,7 +186,7 @@ Project Steering Committee:
 * Ian Turton: +1
 * Jody Garnett: -0
 * Jukka Rahkonen: +1
-* Kevin Smith:
+* Kevin Smith: +1
 * Simone Giannecchini:
 * Torben Barsballe: +1
 * Nuno Oliveira: +1
