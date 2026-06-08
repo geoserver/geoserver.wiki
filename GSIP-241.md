@@ -22,7 +22,7 @@ TBD
 
 ### Motivation
 
-GeoWebCache caches tiles by layer, zoom level, and tile coordinates. This works correctly for public data, but breaks when GeoServer's security system applies per-user content restrictions — specifically when a `ResourceAccessManager` injects CQL filters, geometry masks, or attribute limitations.
+GeoWebCache caches tiles by layer, zoom level, and tile coordinates. This works correctly for public data, but breaks when GeoServer's security system applies per-user content restrictions — in particular when a `ResourceAccessManager` injects CQL filters, geometry masks, or attribute limitations.
 
 In that scenario two users with different access rules request the same tile. GWC serves both from the same cached tile, potentially delivering restricted content to the wrong user. This is a data leak. The existing ["Enable Data Security"](https://docs.geoserver.org/main/en/user/geowebcache/webadmin/defaults/#enable-data-security) option does not address it: today that option only prevents access to layers the user cannot see at all; it does nothing for layers whose content is partially restricted per user.
 
@@ -34,9 +34,9 @@ The fingerprint captures what users can actually see, not who they are: the cach
 
 RAMs can also set `securityTags` on `AccessLimits` — string identifiers for the security entities (GeoFence rule IDs, company names, roles...) that determined the restrictions. This enables targeted invalidation: when a rule changes, only tiles tagged with that rule ID are dropped, not the entire security-keyed cache for the layer. When tags are set at role or group granularity, cache sharing is unaffected; finer granularity (e.g. per-user) further partitions cache entries — an intentional trade-off for precise invalidation.
 
-When "Enable Data Security" is on, the feature automatically activates on all tile layers. It handles all restriction types: CQL filters, geometry masks, attribute restrictions, and coverage parameters. Layer groups are supported by iterating constituent layers and composing their restrictions into a single fingerprint. Unknown restriction types cause a request failure with a descriptive error rather than a silently wrong cache key; a plugin mechanism lets third-party implementations contribute serializers for custom types.
+When "Enable Data Security" is on, the feature automatically activates on all tile layers. It handles all restriction types: CQL filters, geometry masks, attribute restrictions, and coverage parameters. Layer groups are supported by iterating constituent layers and composing their restrictions into a single fingerprint. Unknown restriction types cause a request failure with a descriptive error rather than a silently wrong cache key; a plugin mechanism allows third-party implementations to contribute serializers for custom types.
 
-The system should always be coupled with disk quota to purge stale tilesets (see reasoning later).
+**The system must always be coupled with disk quota** to purge stale tilesets (see reasoning later).
 
 ### Request flow
 
@@ -66,7 +66,7 @@ sequenceDiagram
 
 ### Security key composition
 
-`AccessLimitsKeyBuilder` will serialize the `AccessLimits` returned by the ResourceAccessManager into a compact JSON string used as the `ACCESS_LIMITS_KEY` value. The builder will walk the class hierarchy most-specific-first and include only semantically significant fields (those covered by `equals()`):
+`AccessLimitsKeyBuilder` serializes the `AccessLimits` returned by the ResourceAccessManager into a compact JSON string used as the `ACCESS_LIMITS_KEY` value. The builder walks the class hierarchy most-specific-first, including only the fields covered by `equals()`:
 
 | `AccessLimits` type | Fields included in `ACCESS_LIMITS_KEY` |
 |---|---|
@@ -87,11 +87,11 @@ Filters will be normalized before serialization to reduce cache fragmentation: c
 
 ### From key string to parameter filters ID
 
-GWC uses `ParametersUtils.getId(parameterMap)` to derive a `parametersId` (SHA-1 of the full parameter map, URL-encoded). `SecurityParameterFilter` will register `ACCESS_LIMITS_KEY` as a valid tile dimension, so GWC will include it in this hash alongside any other parameter filters (e.g. `STYLES`, `ELEVATION`).
+GWC uses `ParametersUtils.getId(parameterMap)` to derive a `parametersId` (SHA-1 of the full parameter map, URL-encoded). `SecurityParameterFilter` registers both `ACCESS_LIMITS_KEY` and `SECURITY_TAGS_KEY` as valid tile dimensions so GWC includes them in this hash alongside any other parameter filters (e.g. `STYLES`, `ELEVATION`).
 
-The raw `ACCESS_LIMITS_KEY` value will be stored in `parameters-<id>.properties` next to the tile data for human inspection. To read it: copy the value, unescape `\n` and `\=` (Java Properties encoding), paste into a JSON formatter.
+The raw `ACCESS_LIMITS_KEY` value is stored in `parameters-<id>.properties` next to the tile data for human inspection. To read it: copy the value, unescape `\n` and `\=` (Java Properties encoding), paste into a JSON formatter.
 
-Tiles cached without `ACCESS_LIMITS_KEY` (unrestricted access) will use the same `parametersId` path as today — no migration needed.
+Tiles cached without `ACCESS_LIMITS_KEY` (unrestricted access) use the same `parametersId` path as today — no migration needed.
 
 ### Extensibility
 
@@ -111,7 +111,7 @@ Any unrecognised `GeneralParameterValue` type that is not explicitly marked as i
 
 - Tile seeding runs under administrator credentials, which typically have no restrictions. No `ACCESS_LIMITS_KEY` is injected, seeded tiles land in the unrestricted cache, and restricted users always get cache misses. Pre-warming the cache for restricted access configurations is not possible.
 - Cache invalidation requires scanning all `parameters-<id>.properties` files for the affected layer — one file read or object GET per distinct cached parameter combination. For deployments with many users and per-user geometry restrictions this scan can be slow. The cost is paid only on security configuration changes, not on tile requests; a shorter disk quota TTL limits accumulation.
-- When two users have identical effective restrictions but different `securityTags` they receive separate cache entries. This is a low-probability scenario requiring a RAM that assigns distinct tags to users whose restrictions happen to be identical (e.g. duplicate GeoFence rules with the same filter content). Tiles are always correct; only cache efficiency is affected. RAMs can mitigate by tagging at the right granularity — role name rather than rule ID for role-scoped rules.
+- When two users have identical effective restrictions but different `securityTags` they receive separate cache entries. It is to be noted that this is a low-probability scenario, requiring a RAM that assigns distinct tags to users whose restrictions happen to be identical (e.g. duplicate GeoFence rules with the same filter content). Tiles are always correct; only cache efficiency is affected. RAMs can mitigate by tagging at the right granularity — role name rather than rule ID for role-scoped rules.
 - When security rules change, stale tile sets accumulate until evicted by disk quota. RAMs that populate `securityTags` on `AccessLimits` and implement `SecurityCacheInvalidationSource` can drive targeted invalidation — dropping only tiles shaped by the changed rule or entity — without a full cache flush. RAMs that do not implement this remain dependent on disk quota for cleanup.
 
 ---
@@ -153,7 +153,7 @@ In these scenarios disk quota remains the sole cleanup mechanism, making explici
 
 ### Backwards Compatibility
 
-When "Enable Data Security" is turned on, existing tile caches built without `ACCESS_LIMITS_KEY` stay in place and keep working for unrestricted users. Users with content-affecting restrictions will see cache misses until their restricted tile sets warm up — operators may want to truncate existing caches before enabling on production to start fresh.
+When "Enable Data Security" is turned on, existing tile caches built without `ACCESS_LIMITS_KEY` stay in place and keep working for unrestricted users. Users with content-affecting restrictions will see cache misses until their restricted tile sets warm up. It is to be noted that operators may want to truncate existing caches before enabling on production to avoid a prolonged cold-cache period.
 
 Existing `ResourceAccessManager` implementations need no changes, unless they want to participate in proactive cache invalidation.
 
