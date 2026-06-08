@@ -7,7 +7,7 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
 * [GSIP 240 ‐ GitHub Actions for Documentation Deployment](GSIP-240)
-
+* [GSIP-241 - bCache Security-Aware Tile Caching](GSIP-241)
 
 Active Proposals
 ================
