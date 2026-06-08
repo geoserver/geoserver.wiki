@@ -29,13 +29,13 @@ GeoServer 3.00
 
 * [GSIP-233 - Community Pending Profile](GSIP-233)
 * [GSIP-236 - Lightening up the Core for GeoServer 3](GSIP-236)
+* [GSIP 239 ‐ Promote OIDC Community Module to Extension](GSIP-239)
 
 GeoServer 2.28
 
 * [GSIP-234 Advertise and Enforce Attribute Restrictions](GSIP-234)
 * [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
 * [GSIP 235 User Profile Properties in UI](GSIP-235)
-* [GSIP 239 ‐ Promote OIDC Community Module to Extension](GSIP-239)
 
 GeoServer 2.27
 
