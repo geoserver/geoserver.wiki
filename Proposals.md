@@ -16,7 +16,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP-238 - UI / UX Refresh](GSIP-238)
 * [GSIP-221 - MkDocs Migration](GSIP-221)
 * [GSIP-226 - GeoServer 3](GSIP-226)
-* [GSIP 239 ‐ Promote OIDC Community Module to Extension](GSIP-239)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -36,6 +35,7 @@ GeoServer 2.28
 * [GSIP-234 Advertise and Enforce Attribute Restrictions](GSIP-234)
 * [GSIP-232 Upgrade GeoServer and GeoWebCache Build to Java 17](GSIP-232)
 * [GSIP 235 User Profile Properties in UI](GSIP-235)
+* [GSIP 239 ‐ Promote OIDC Community Module to Extension](GSIP-239)
 
 GeoServer 2.27
 
