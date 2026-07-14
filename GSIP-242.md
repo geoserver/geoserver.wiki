@@ -2,7 +2,7 @@
 
 ## Overview
 
-AI usage for code writing, issue reporting, and discussion is rising; this proposal aims to set up a minimum of guardrails to control its usage and avoid 
+AI usage for code writing, issue reporting, and discussion is rising; this proposal aims to set up a minimum of guardrails to control its usage and avoid friction.
 
 ## Proposed By
 
