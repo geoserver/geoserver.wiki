@@ -5,8 +5,8 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
-* [GSIP-241 - GeoWebCache Security-Aware Tile Caching](GSIP-241)
 
 Active Proposals
 ================
@@ -23,7 +23,11 @@ Completed Proposals
 These proposals have been completed, and have been made available in a
 public release.
 
-GeoServer 3.00
+GeoServer 3.0.1
+
+* [GSIP-241 - GeoWebCache Security-Aware Tile Caching](GSIP-241)
+
+GeoServer 3.0.0
 
 * [GSIP-221 - MkDocs Migration](GSIP-221)
 * [GSIP-226 - GeoServer 3](GSIP-226)
