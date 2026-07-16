@@ -40,14 +40,25 @@ All contributions must meet the following requirements, regardless of how they a
 
 ### Community & Human Communication
 
-To prevent spam and maintain high-quality interactions, **fully AI-generated text is prohibited** in channels meant for human-to-human communication. This includes:
+The following guidelines apply to human communication channels.
 
-* Discourse forum posts and replies  
-* Issue tracker (Jira/GitHub) tickets and comments  
-* Pull Request titles, descriptions, and review comments
+The main general rule is to keep messages short and to the point; few will have the time and inclination to read long, detailed prose:
+* State your point clearly in the first sentence (this is where the reader decides if it's worth checking the whole message)
+* Be respectful of the reader's time, keep the whole message to about one screen; if it's genuinely longer, add details in a follow-up section that can be skipped without losing the major points. 
+* One concern/topic per message.
+* Not all participants will be native English speakers; keep the conversation simple and use common wording.
 
-We understand that non-native English speakers can benefit from AI in their communication, but it should be limited to the review and amendment of an original message written by a human.
+The general rules apply to all channels (Discourse included). What follows are quick additional indications for specific channels.
 
+For communications in pull requests:
+* Feedback on code goes primarily inline on the diff line it concerns.
+* A top-level comment is for things that don't anchor to a line (overall approach, missing tests, scope).
+* When referring to code/documentation not contained in the PR, add a link to it.
+
+For issues in the issue tracker:
+* Title names the observed symptom, not your diagnosis of the cause
+* Description: expected vs. actual behavior, repro steps as a list only when steps are genuinely sequential
+* Add small data samples, configuration, and requests to reproduce the issue on somebody else's machine
 
 ## Feedback
 
