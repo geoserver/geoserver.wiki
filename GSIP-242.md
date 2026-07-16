@@ -64,7 +64,6 @@ For issues in the issue tracker:
 
 * Add a checkbox to the PR template stating "I have read the AI policy", with a link to the policy
 * Update the GeoServer "Community" menu with a direct link to the AI policy
-*  
 
 ## Voting
 
