@@ -47,6 +47,7 @@ The main general rule is to keep messages short and to the point; few will have 
 * Be respectful of the reader's time, keep the whole message to about one screen; if it's genuinely longer, add details in a follow-up section that can be skipped without losing the major points. 
 * One concern/topic per message.
 * Not all participants will be native English speakers; keep the conversation simple and use common wording.
+* Avoid heavy AI-style formatting (headers, bold key terms, exhaustive bullet nesting) even for short messages; if it looks like [AI slop](https://en.wikipedia.org/wiki/AI_slop), readers will discount the message before engaging with its content.
 
 The general rules apply to all channels (Discourse included). What follows are quick additional indications for specific channels.
 
