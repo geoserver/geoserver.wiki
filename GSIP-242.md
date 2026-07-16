@@ -1,4 +1,4 @@
-# GSIP 243 - GeoServer AI usage Policy
+# GSIP 242 - GeoServer AI usage Policy
 
 ## Overview
 
