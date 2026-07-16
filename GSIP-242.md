@@ -60,7 +60,11 @@ For issues in the issue tracker:
 * Description: expected vs. actual behavior, repro steps as a list only when steps are genuinely sequential
 * Add small data samples, configuration, and requests to reproduce the issue on somebody else's machine
 
-## Feedback
+## Actions besides the policy itself
+
+* Add a checkbox to the PR template stating "I have read the AI policy", with a link to the policy
+* Update the GeoServer "Community" menu with a direct link to the AI policy
+*  
 
 ## Voting
 
