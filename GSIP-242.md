@@ -1,4 +1,4 @@
-# GSIP 242 - GeoServer AI usage Policy
+# GSIP 242 - GeoServer AI Usage Policy
 
 ## Overview
 
@@ -73,7 +73,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
@@ -83,6 +83,5 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion]()
-* [Pull Request]()
+* [Discourse Discussion](https://discourse.osgeo.org/t/gsip-242-geoserver-ai-usage-policy/154524)
 
