@@ -38,6 +38,11 @@ All contributions must meet the following requirements, regardless of how they a
 4. **Feasibility**: Contributions must not exceed what the contributor could have produced independently, with reasonable research and peer discussion. AI tools accelerate work; they do not substitute for the expertise required to do it.  
 5. **Maintainability**: Contributions must be maintainable by the contributor and other project members over time. Unnecessary complexity and verboseness, either in code or documentation, are a long-term liability and should be avoided.
 
+
+### Security reports
+
+AI tools may be used to help find and write up a vulnerability report, but the reporter is responsible for verifying the issue is real and reproducible before submitting. Reports must include a working reproduction (code, request, or config) against a supported GeoServer series,  not just a plausible-sounding description. Reports that turn out to be hallucinated or unverifiable will be closed without further engagement.
+
 ### Community & Human Communication
 
 The following guidelines apply to human communication channels.
@@ -65,6 +70,10 @@ For issues in the issue tracker:
 
 * Add a checkbox to the PR template stating "I have read the AI policy", with a link to the policy
 * Update the GeoServer "Community" menu with a direct link to the AI policy
+* Update [CONTRIBUTING.md](https://github.com/geoserver/geoserver/blob/main/CONTRIBUTING.md) (even just to link to this policy), "
+Contributions made with AI assistance are your responsibility, and subject to project AI Policy."
+* Update Discourse [user](https://discourse.osgeo.org/t/welcome-to-geoserver-user-forum/31009) and [developer](https://discourse.osgeo.org/t/about-the-geoserver-developer-category/85608) category “before you post” instructions. "Forum is intended to support and encourage fellow humans, see project AI Policy."
+* Update [SECURITY.md](https://github.com/geoserver/geoserver/blob/main/SECURITY.md) to link to policy.
 
 ## Voting
 
