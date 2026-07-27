@@ -79,14 +79,14 @@ Contributions made with AI assistance are your responsibility, and subject to pr
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +1
+* Andrea Aime: +1 initial motion
 * Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
-* Torben Barsballe:
+* Simone Giannecchini: +1
+* Torben Barsballe: +1
 * Nuno Oliveira: +1
 * Peter Smythe:
 
