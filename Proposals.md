@@ -1,4 +1,4 @@
-Use the [template](https://github.com/geoserver/geoserver/blob/main/doc/en/developer/source/policies/gsip_template.txt) to create proposal page, see [developer manual](https://docs.geoserver.org/latest/en/developer/policies/gsip.html) for details.
+Use the [template](https://docs.geoserver.org/latest/en/developer/policies/gsip_template.txt) to create proposal page, see [developer manual](https://docs.geoserver.org/latest/en/developer/policies/gsip.html) for details.
 
 Design and Discussion
 =====================
