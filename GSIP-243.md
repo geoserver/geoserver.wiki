@@ -1,4 +1,4 @@
-# GSIP 2423 - GeoServer Membership Program
+# GSIP 243 - GeoServer Membership Program
 
 ## Overview
 
