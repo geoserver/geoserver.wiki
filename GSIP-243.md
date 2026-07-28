@@ -25,7 +25,7 @@ This proposal is for GeoServer 3.1.
 Our present recognition of organizations is geared towards service providers at the exclusion of other organizations.
 This proposal introduces the idea of member organizations that support the project both financially with an annual membership, along with those contributing in-kind.
 
-This also serves as a reset on the established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification. Feedback indicates it is much easier to fund a specific deliverable activity. It is also noted that OSGeo being both located in the USA, and unable to support tax-deductible corporate donations.
+This also serves as a reset on the established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification. Feedback indicates it is much easier to fund a specific deliverable activity. It is also a challenge is unable to support tax-deductible corporate donations.
 
 Setting up an annual membership program is presented as an alternative to sponsorship. By including in-kind contributors it allows us to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
 
