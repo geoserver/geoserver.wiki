@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 2423 - GeoServer Membership Program](GSIP-243)
 * [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
 
