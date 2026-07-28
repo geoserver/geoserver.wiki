@@ -25,14 +25,13 @@ This proposal is for GeoServer 3.1.
 Our present recognition of organizations is geared towards service providers at the exclusion of other organizations.
 This proposal introduces the idea of member organizations that support the project both financially with an annual membership, along with those contributing in-kind.
 
-This serves as a reset on the established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification. Feedback indicates it is much easier to fund a specific deliverable activity. It is also a challenge is unable to support tax-deductible corporate donations. With these limitations on sponsorship in mind, setting up an annual membership program serves as a replacement for existing sponsorship levels. 
+The established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification and has not contributed a sustained source of funding for PSC activities. When asked organizations indicate that it is much easier for organizations fund a specific deliverable activity, and the drawback of OSGeo not supporting tax-deductible corporate donations. With these limitations on sponsorship in mind, setting up an annual membership program serves as a replacement for existing sponsorship levels. 
 
-
-By including in-kind contributors it allows us to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
+To avoid alienating in-kind contributors they are recognized alongside those supporting the project financially. This also provides an opportunity to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
 
 ## Proposal
 
-1. Establish membership levels:
+1. Establish membership levels (in-line with QGIS precident):
    
    * `large member` €9000: Provincial and federal government, companies over 50 employees
    * `medium member` €3000: Cities, Universities, or companies up to 50 employees
@@ -67,6 +66,22 @@ By including in-kind contributors it allows us to recognize core-contributors su
 
    * OSGeo now has a non-profit European legal entity
    * OSGeo intends a [restructure around paid memberships](https://docs.google.com/document/d/1KRdCKB8HvI9FctF1Ulg6UfoCImjEYKaQkgg9l1HueZs/edit?tab=t.0#heading=h.hp7ouwjbh2qk) allowing organizations can direct which projects and initiatives funds are to be directed.
+
+5. Project financials: As an OSGeo project GeoServer PSC reports on finances each year: including funds raised through sponsorship and membership.
+   
+   The project has published roadmap goals each year as sponsorship opportunities, identifying issues such as spring-framework migration and supporting the geoserver-security team. OSGeo also has provided a small operational budget to support PSC activities, and more importantly provided significant funds when the project has been faced with an urgent challenge.
+   
+   By establishing sustainable funding for GeoServer we which to allow the PSC to be proactive in leading the project:
+   
+   * Supporting the geoserver-security team is vitally important.
+   * Address roadmap challenges using established request-for-proposal workflow.
+   * Support pending community modules graduate to extension status.
+   * Meet regulatory requirements as being established in Europe and North America
+   
+   With sufficient funding we can explore a grant program similar to QGIS.
+  
+
+      
 
 ### Backwards Compatibility
 
