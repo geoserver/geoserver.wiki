@@ -25,9 +25,10 @@ This proposal is for GeoServer 3.1.
 Our present recognition of organizations is geared towards service providers at the exclusion of other organizations.
 This proposal introduces the idea of member organizations that support the project both financially with an annual membership, along with those contributing in-kind.
 
-This also serves as a reset on the established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification. Feedback indicates it is much easier to fund a specific deliverable activity. It is also a challenge is unable to support tax-deductible corporate donations.
+This serves as a reset on the established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification. Feedback indicates it is much easier to fund a specific deliverable activity. It is also a challenge is unable to support tax-deductible corporate donations. With these limitations on sponsorship in mind, setting up an annual membership program serves as a replacement for existing sponsorship levels. 
 
-Setting up an annual membership program is presented as an alternative to sponsorship. By including in-kind contributors it allows us to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
+
+By including in-kind contributors it allows us to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
 
 ## Proposal
 
@@ -35,15 +36,15 @@ Setting up an annual membership program is presented as an alternative to sponso
    
    * `large member` €9000: Provincial and federal government, companies over 50 employees
    * `medium member` €3000: Cities, Universities, or companies up to 50 employees
-   * Small €500: Towns, or companies up to 10 employees
+   * `small` €500: Towns, or companies up to 10 employees
    
    Membership level is not mandated, members self-select appropriate level.
    
    In-kind recognition alongside membership:
 
-   * `core-contributor` recognized as Large, taking responsibility for the project as a whole.
-   * `experienced provider` recognized as Medium, taking ongoing responsibility for an extension or module.
-   * Tagging system established in developers guide with criteria for `core`, `committer`, `support`, etc...
+   * `large member`: `core-contributor` taking responsibility for the project as a whole.
+   * `medium member`: `experienced provider` taking ongoing responsibility for an extension or module.
+   * maintain tagging system established for service providers with criteria for `core`, `committer`, `support`, etc...
 
 2. Benefits
 
