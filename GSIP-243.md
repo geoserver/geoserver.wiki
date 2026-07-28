@@ -43,7 +43,8 @@ To avoid alienating in-kind contributors they are recognized alongside those sup
 
    * `large member`: `core-contributor` taking responsibility for the project as a whole.
    * `medium member`: `experienced provider` taking ongoing responsibility for an extension or module.
-   * maintain tagging system established for service providers with criteria for `core`, `committer`, `support`, etc...
+   
+   Recognition will maintain the tagging system established for service providers with criteria for `core`, `committer`, `support`, etc...
 
 2. Benefits
 
