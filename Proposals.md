@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 243 - GeoServer Membership Program](GSIP-243)
-* [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
 
 Active Proposals
@@ -14,7 +13,7 @@ Active Proposals
 
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* No proposals presently in progress
+* [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
