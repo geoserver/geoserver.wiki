@@ -53,10 +53,10 @@ To avoid alienating in-kind contributors they are recognized alongside those sup
      * Large (Paragraph)
      * Medium (Sentence)
      * Small (Company tagline)
-  * GeoServer Member logo provided
-  * Highlighted in major release announcements
+   * GeoServer Member logo provided
+   * Highlighted in major release announcements
   
-  The real benifit is contributing to the on going sustainability of GeoServer.
+   The real benifit is contributing to the on going sustainability of GeoServer.
 
 3. Maintain sponsorship and donations for targeted activities
    
@@ -72,7 +72,7 @@ To avoid alienating in-kind contributors they are recognized alongside those sup
    
    The project has published roadmap goals each year as sponsorship opportunities, identifying issues such as spring-framework migration and supporting the geoserver-security team. OSGeo also has provided a small operational budget to support PSC activities, and more importantly provided significant funds when the project has been faced with an urgent challenge.
    
-   By establishing sustainable funding for GeoServer we which to allow the PSC to be proactive in leading the project:
+   Sustainable funding will enable the PSC to be proactive in leading the project:
    
    * Supporting the geoserver-security team is vitally important.
    * Address roadmap challenges using established request-for-proposal workflow.
@@ -80,9 +80,6 @@ To avoid alienating in-kind contributors they are recognized alongside those sup
    * Meet regulatory requirements as being established in Europe and North America
    
    With sufficient funding we can explore a grant program similar to QGIS.
-  
-
-      
 
 ### Backwards Compatibility
 
@@ -90,7 +87,7 @@ This proposal replaces the existing sponsorship model, the 2026 sponsors be reco
 
 ## Feedback
 
-
+* Care to recognize in-kind contributions alongside members providing annual support.
 
 ## Voting
 
