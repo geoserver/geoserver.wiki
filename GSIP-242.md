@@ -94,4 +94,5 @@ Project Steering Committee:
 
 * [Discourse Discussion](https://discourse.osgeo.org/t/gsip-242-geoserver-ai-usage-policy/154524)
 * https://osgeo-org.atlassian.net/browse/GEOS-12164
+* https://responsibleai.guide/managing-ai-contributions/
 
