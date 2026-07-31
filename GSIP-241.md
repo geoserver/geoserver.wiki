@@ -176,6 +176,5 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion]()
-* [Pull Request]()
+* [Discussion](https://discourse.osgeo.org/t/gsip-241-geowebcache-security-aware-tiling/154006)
 
