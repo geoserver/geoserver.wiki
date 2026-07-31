@@ -163,16 +163,16 @@ Existing `ResourceAccessManager` implementations need no changes, unless they wa
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett:
 * Jukka Rahkonen:
-* Kevin Smith:
-* Simone Giannecchini:
-* Torben Barsballe:
-* Nuno Oliveira:
-* Peter Smythe:
+* Kevin Smith: +1
+* Simone Giannecchini: +1
+* Torben Barsballe: +1
+* Nuno Oliveira: +1
+* Peter Smythe: +1
 
 ## Links
 
