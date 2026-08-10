@@ -18,7 +18,7 @@ This proposal is for GeoServer 3.1.
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [ ] Deferred
+* [x] Deferred
 
 ### Motivation
 
