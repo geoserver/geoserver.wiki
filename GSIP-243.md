@@ -10,7 +10,7 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is for GeoServer 3.1.
+This proposal is intended for foss4g 2026 presentation.
 
 ### State
 
@@ -18,7 +18,7 @@ This proposal is for GeoServer 3.1.
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [x] Deferred
+* [ ] Deferred
 
 ### Motivation
 
@@ -83,11 +83,32 @@ To avoid alienating in-kind contributors they are recognized alongside those sup
 
 ### Backwards Compatibility
 
-This proposal replaces the existing sponsorship model, the 2026 sponsors be recognized as members for the remainder of the calendar year.
+This transitions the 2026 sponsors be recognized as members for the remainder of the 2026 calendar year.
+Good to start with a non-empty list of members.
 
 ## Feedback
 
 * Care to recognize in-kind contributions alongside members providing annual support.
+
+* Q: How does it work with OSGeo Membership?  
+  
+  A: The same way it does with OSGeo sponsorship, they are the legal entity collecting funds,
+  which are allocated to the PSC for use.
+  
+  Member organizations choose a how much (percentage?) is provided to the foundation,
+  and how much to provide to GeoServer Project.
+
+  Aside: GeoServer makes considerable use of OSGeo facilities and resources and they
+  have paid for both legal council and urgent response activities previously.
+  
+  I personally expect our use to increase as we establish CRA Reporting workflows, consider OSGeo
+  operating as a CVE Numbering Authority and (and whatever else new horizon grant sets up).
+
+* Q: Can we recognize National Land Survey of Finland as a core contributor?
+  
+  A: Jukka will ask, it is possible as they have been able to join the QGIS project as a member.
+  
+  Aside: This is one of the goals of the proposal.
 
 ## Voting
 
