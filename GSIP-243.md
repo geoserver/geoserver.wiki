@@ -10,7 +10,7 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is intended for foss4g 2026 presentation.
+This proposal is intended for foss4g 2026 presentation, however it appears somewhat stalled on [OSGeo Establishing Membership](https://docs.google.com/document/d/1KRdCKB8HvI9FctF1Ulg6UfoCImjEYKaQkgg9l1HueZs/edit?tab=t.0#heading=h.hp7ouwjbh2qk) program.
 
 ### State
 
@@ -25,7 +25,7 @@ This proposal is intended for foss4g 2026 presentation.
 Our present recognition of organizations is geared towards service providers at the exclusion of other organizations.
 This proposal introduces the idea of member organizations that support the project both financially with an annual membership, along with those contributing in-kind.
 
-The established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification and has not contributed a sustained source of funding for PSC activities. When asked organizations indicate that it is much easier for organizations fund a specific deliverable activity, and the drawback of OSGeo not supporting tax-deductible corporate donations. With these limitations on sponsorship in mind, setting up an annual membership program serves as a replacement for existing sponsorship levels. 
+The established [sponsorship model](https://geoserver.org/sponsor/) does better when sponsoring specific activities such as code sprints, or OSGeo certification and has not contributed a sustained source of funding for PSC activities. When asked organizations indicate that it is much easier for organizations fund a **specific deliverable activity**, and the drawback of **OSGeo not supporting tax-deductible** corporate donations. With these limitations on sponsorship in mind, setting up an annual membership program serves as a replacement for existing sponsorship levels. 
 
 To avoid alienating in-kind contributors they are recognized alongside those supporting the project financially. This also provides an opportunity to recognize core-contributors such as public institutions such as National Land Survey of Finland and Planet Federal that do not operate as service providers. 
 
