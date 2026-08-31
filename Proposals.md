@@ -13,7 +13,6 @@ Active Proposals
 
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -26,6 +25,7 @@ public release.
 GeoServer 3.0.1
 
 * [GSIP-241 - GeoWebCache Security-Aware Tile Caching](GSIP-241)
+* [GSIP-242 - GeoServer AI usage policy](GSIP-242)
 
 GeoServer 3.0.0
 
