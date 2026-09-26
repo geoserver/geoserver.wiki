@@ -38,7 +38,7 @@ Bug reports are welcome and stay in the issue tracker indefinitely. Be aware tha
 
 The two main forms of "resources" are time and money, your own or shared with other users.
 
-If you can neither develop nor fully fund the change yourself, discuss it in public anyway. You might find that the same result can be achieved by simpler or existing means, or by a change that is easier to code or fund. You might also find other users who need the same thing and are willing to share the cost. Money can be donated to GeoServer through OSGeo, with a note saying what it should be used for: you can organize funding collection for an activity you care for.
+If you can neither develop nor fully fund the change yourself, discuss it in public anyway. You might find that the same result can be achieved by simpler or existing means, or by a change that is easier to code or fund. You might also find other users who need the same thing and are willing to share the cost. Money can be donated to GeoServer through OSGeo, with a note saying what it should be used for.
 
 Pooled money only helps if it turns into a concrete plan. Before collecting funds, get a quote from a developer or a support provider, agree on the scope, and make sure the total covers the full cost. The 
 project will not organize this for you: someone interested in the change has to drive it, and shared funding succeeds when one person takes on that role.
