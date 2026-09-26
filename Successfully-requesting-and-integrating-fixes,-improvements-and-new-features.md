@@ -4,17 +4,15 @@ This page assumes you want to ask for a bug fix, improvement or new feature in G
 
 When considering a new feature or an improvement to an existing functionality there are two critical items to consider:
 
-* Making sure the request is accepted by the community in terms of the functionality it provides, its interaction with the existing functional bits, the eventual protocol/GUI developments, and internal development
+* Making sure the request is accepted by the community in terms of the functionality it provides, its interaction with the existing functional bits, any protocol or GUI changes, and internal development
 
 * Putting enough developer resources behind the idea to make it happen
 
-Bug fixing-wise, normally only the second item applies, even though sometimes what looks like a bug some is an intended feature for others, so a bit of discussion never hurts.
-
-That said, let's have a look at the two necessary steps, discussion, and resourcing.
+Bug fixing-wise, normally only the second item applies, even though sometimes what looks like a bug to some is an intended feature for others, so a bit of discussion never hurts.
 
 ### Discussion
 
-Get on a forum or mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+Get on a forum or mailing list and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
 
 Which forum or mailing list works best depends on your background:
 
@@ -25,36 +23,38 @@ Which forum or mailing list works best depends on your background:
 
 * If you are not going to develop the change yourself, best to stick on the users mailing list/forum instead
   
-  [GeoServer User Forum](https://discourse.osgeo.org/c/geoserver/developer/63),
+  [GeoServer User Forum](https://discourse.osgeo.org/c/geoserver/user/51),
   [geotools-gt2-users](https://lists.sourceforge.net/lists/listinfo/geotools-gt2-users), ...
 
 ### Resourcing
 
-Finding development resources is up to you and the other people interested in the fix/improvement/feature. 
-Sharing an idea or a problem, hoping that someone will implement/solve it, in their spare time, within any useful deadline for your consumption, is often a recipe for disappointment and failure.
+Most GeoServer development is funded by commercial companies, which give their work back to the project. That work follows what their customers pay for: as Paul Ramsey once put it, in open source "everyone is getting what everybody else paid for". The rest is done by contributors in their spare time, and like anyone else at the weekend, they choose what they want to work on.
 
-In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand. These tickets are also systematically closed after one year of inactivity.
-Bug reports are instead welcomed and are kept indefinitely in the issue tracker, just be aware that there is no expected deadline to get a fix for them, once reported.
+So finding development resources is up to you and the other people interested in the fix/improvement/feature.
+Sharing an idea or a problem, hoping that someone will implement/solve it, for free, within a deadline that is useful to you, usually ends in disappointment.
 
-The two main forms of "resources" are your own time, and money.
+For this reason, please do not open "feature request" and "improvement" tickets unless the idea has been discussed and resourced beforehand. Tickets of this kind are closed after one year of inactivity.
+Bug reports are welcome and stay in the issue tracker indefinitely. Be aware that there is no expected date for a fix: a bug gets fixed when someone has the time, or the funding, to work on it.
+
+The two main forms of "resources" are time and money, your own or shared with other users.
 
 If you have developer skills and want to contribute to the project directly, you can just do the coding yourself (following the contribution rules, see below), make a pull request, follow up with the reviews and get it merged. It's normally a good idea to ask for directions: while you cannot demand it, core developers are often happy to give you pointers to the classes that will need to be modified. Discussing a bit your implementation plans in advance might avoid surprises during pull request review.
 
-If instead you have no developer skills but can fund the new feature on your own, you can go directly to the [commercial support providers](http://geoserver.org/support/) and ask for a quote: in case of successful negotiation they can help you develop the idea, socialize it in the community, and get it implemented for a fixed deadline.
+If instead you have no developer skills but can fund the new feature on your own, you can go directly to the [commercial support providers](https://geoserver.org/support/) and ask for a quote: in case of successful negotiation they can help you develop the idea, discuss it with the community, and get it implemented for a fixed deadline.
 
-In case you cannot develop nor fully fund the change yourself, it's still a good idea to discuss the feature in public: you might discover the same result can be achieved by simpler/existing means, by an easier to code/fund modification, or try to rally other users to fund the development together.
+In case you cannot develop nor fully fund the change yourself, it's still a good idea to discuss the feature in public: you might discover the same result can be achieved by simpler/existing means, by an easier to code/fund modification, or find other users willing to fund the development together.
 
 ## Contribution administrivia
 
 Depending on the size and type of contribution different levels of discussion might be needed.
 
-For fixes, small improvements, and isolated new features, you can normally just get away with a mailing list discussion, making sure people are happy with the direction things are going, and in particular, in case of changes to a single module, it's important to make sure the module maintainer is ok with it.
+For fixes, small improvements, and isolated new features, you can normally just get away with a forum discussion, making sure people are happy with the direction things are going, and in particular, in case of changes to a single module, it's important to make sure the module maintainer is ok with it.
 
-A feature could be its own plugin module, in that case, you can just ask to create such a module and code your way in without much red tape (you will be the maintainer of that module).
+A feature could be its own plugin module. In that case, you can ask to create a [community module](https://docs.geoserver.org/main/en/developer/policies/community-modules/) and code your way in without much red tape (you will be the maintainer of that module). A community module can later become an official extension once it meets the requirements for it.
 
-For large changes involving core modules, and anything that has backward compatibility implications, a formal [proposal](https://github.com/geoserver/geoserver/wiki/Proposals) will need to be written, discussed, and finally voted by the Project Steering Committee (GeoTools has a similar mechanism).
+For large changes involving core modules, and anything that has backward compatibility implications, a formal [proposal](https://github.com/geoserver/geoserver/wiki/Proposals) will need to be written, discussed, and finally voted by the Project Steering Committee (GeoTools has a similar [mechanism](https://github.com/geotools/geotools/wiki/Proposals)).
 
 ## Coding it
 
-In case you are coding the new feature/improvement make sure you are following the coding guidelines, testing, and contribution agreement requirements as detailed in the [contribution guide](https://github.com/geoserver/geoserver/blob/master/CONTRIBUTING.md). GeoTools also has [proposals](https://github.com/geotools/geotools/wiki/Proposals).
-In case of doubt, hop on the developer list and ask for directions.
+In case you are coding the new feature/improvement make sure you are following the coding guidelines, testing, and contribution agreement requirements as detailed in the [contribution guide](https://github.com/geoserver/geoserver/blob/master/CONTRIBUTING.md).
+In case of doubt, ask on the developer forum for directions.
