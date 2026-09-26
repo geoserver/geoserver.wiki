@@ -18,13 +18,13 @@ Which forum or mailing list works best depends on your background:
 
 * If you are a developer and will implement the change, probably go directly to the developer list/forum
   
-  [GeoServer Developer Forum](https://discourse.osgeo.org/c/geoserver/developer/63),
-  [geotools-devel](https://lists.sourceforge.net/lists/listinfo/geotools-devel), ...
+  - [GeoServer Developer Forum](https://discourse.osgeo.org/c/geoserver/developer/63),
+  - [geotools-devel](https://lists.sourceforge.net/lists/listinfo/geotools-devel)
 
 * If you are not going to develop the change yourself, best to stick on the users mailing list/forum instead
   
-  [GeoServer User Forum](https://discourse.osgeo.org/c/geoserver/user/51),
-  [geotools-gt2-users](https://lists.sourceforge.net/lists/listinfo/geotools-gt2-users), ...
+  - [GeoServer User Forum](https://discourse.osgeo.org/c/geoserver/user/51)
+  - [geotools-gt2-users](https://lists.sourceforge.net/lists/listinfo/geotools-gt2-users)
 
 ### Resourcing
 
