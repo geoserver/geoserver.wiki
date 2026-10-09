@@ -4,7 +4,8 @@ This page is a time table for future releases (see [geoserver community process]
 
 GeoServer | GeoWebCache | GeoTools | Stable  | Maint.  | EOL\*     | Java\*\* | Tomcat\*\*\*      
 ----------|-------------|----------|---------|---------|-----------|----------|-------------
-3.0.x     | 2.0.x       | 35.x     | 2026-03 | 2026-10 | 2027-04   | 17,21    | 11
+3.1.x     | 2.1.x       | 36.x     | 2027-03 | 2027-10 | 2028-04   | 17,21    | 11
+3.0.x     | 2.0.x       | 35.x     | 2026-03 | 2027-04 | 2027-09   | 17,21    | 11
 2.28.x    | 1.28.x      | 34.x     | 2025-09 | 2026-04 | 2026-09   | 17,21    | 9
 2.27.x    | 1.27.x      | 33.x     | 2025-03 | 2025-10 | 2026-04   | 11,17    | 9
 2.26.x    | 1.26.x      | 32.x     | 2024-09 | 2025-04 | 2025-09   | 11,17    | 8.5, 9
@@ -32,6 +33,11 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
+*2027-03-15* | new 3.1.0 series | 36.0           | 2.1.0         |                            | new stable series
+2026-12-07 | all 3 series below|               |               | \<volunteer needed\>       | 
+2026-10-19 | 3.0.2            | 35.2           | 2.0.2         | Peter, Jody                | stable release
+2026-10-19 | 2.28.6           | 34.6           | 1.28.6        | Peter, Jody                | maintenance release
+2026-10-19 | 2.27.7           | 33.7           | 1.27.6        | Peter, Jody                | maintenance release
 2026-08-15 | 3.0.1            | 35.1           | 2.0.1         | Jody                       | stable release
 2026-08-15 | 2.28.5           | 34.5           | 1.28.5        | Jody                       | maintenance release
 2026-08-15 | 2.27.6           | 33.6           | 1.27.5        | Jody                       | security release
