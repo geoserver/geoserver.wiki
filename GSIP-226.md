@@ -161,6 +161,7 @@ Project Steering Committee:
 
 ## Links
 
+* https://osgeo-org.atlassian.net/browse/GEOS-12257
 * [[GeoSever 3]] (development)
   * [Project Plan](https://docs.google.com/document/d/1EmI1kDsqeoxB9GANiiaZy56RY0pWbl6GqD4fq8EJ4oo/edit?tab=t.0#heading=h.u9va0zovek8y)
 * [GeoServer 3 Crowdfunding](https://geoserver.org/sponsor/gs3-crowdfunding) (Includes FAQ)
