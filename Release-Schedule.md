@@ -29,15 +29,22 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 # Volunteer Coordination
 
-## 2026
+## 2027
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
 *2027-03-15* | new 3.1.0 series | 36.0           | 2.1.0         |                            | new stable series
-2026-12-07 | all 3 series below|               |               | \<volunteer needed\>       | 
+
+## 2026
+
+Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
+-----------|------------------|----------------|---------------|----------------------------|-------------
+2026-12-14 | 3.0.3            | 35.3           | 2.0.3         | Gabe, Jody                 | stable release
+2026-12-14 | 2.28.7           | 34.7           | 1.28.7        | Gabe, Jody                 | maintenance release
+2026-12-14 | 2.27.8           | 33.8           | 1.27.7        | Peter, Jody                | archive release
 2026-10-19 | 3.0.2            | 35.2           | 2.0.2         | Peter, Jody                | stable release
 2026-10-19 | 2.28.6           | 34.6           | 1.28.6        | Peter, Jody                | maintenance release
-2026-10-19 | 2.27.7           | 33.7           | 1.27.6        | Peter, Jody                | maintenance release
+2026-10-19 | 2.27.7           | 33.7           | 1.27.6        | Peter, Jody                | archive release
 2026-08-15 | 3.0.1            | 35.1           | 2.0.1         | Jody                       | stable release
 2026-08-15 | 2.28.5           | 34.5           | 1.28.5        | Jody                       | maintenance release
 2026-08-15 | 2.27.6           | 33.6           | 1.27.5        | Jody                       | security release
