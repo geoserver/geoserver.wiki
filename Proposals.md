@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 244 - Number of decimals by unit or crs](GSIP-244)
 * [GSIP 243 - GeoServer Membership Program](GSIP-243)
 * [GSIP-237 - Update OpenAPI (Swagger) specs](GSIP-237)
 
