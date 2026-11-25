@@ -1,0 +1,123 @@
+# GSIP 244 - Number of decimals by unit or crs
+
+## Overview
+
+Define output number of decimals by unit or CRS.
+
+### Proposed By
+
+Jody Garnett (GeoCat)
+
+### Assigned to Release
+
+This proposal is for GeoServer 3.1.0.
+
+### State
+
+- [x] Under Discussion
+- [ ] In Progress
+- [ ] Completed
+- [ ] Rejected
+- [ ] Deferred
+
+### Motivation
+
+Sharing the number of decimals output setting is inappropriate when a value defined for a CRS in meters is used for CRS84 degrees.
+
+| Decimals | degrees (CRS:84) | meters (EPSG:28992) |
+|----------|------------------|---------------------|
+| 2        | ~1 km            | 1 cm                |
+| 4        | ~11 m            | 0.1 mm              |
+| 8        | ~1 mm            | 10 nm               |
+
+This has become painful with OGC API Features, where items default to CRS:84 (unless the client requests a `crs`).
+
+## Proposal
+
+Change **Number of decimals** to a heading in global settings, workspace settings, and layer configuration:
+
+- **Default** (the previous number of decimals field)
+- **Per Unit** (text area or table)
+
+```
+degree=8
+m=4
+28992=2
+CRS84=8
+IAU:49900=6
+```
+
+<img width="347" height="271" alt="image" src="https://github.com/user-attachments/assets/d64ad15a-abd3-4b8c-a3c8-af34900437f2" />
+
+### Backwards Compatibility
+
+Per unit is empty by default, preserving backwards compatibility and precedence:
+
+- Global: Number of decimals
+- Workspace: Number of decimals (overrides above)
+- Layer: Maximum number of decimals (overrides above)
+
+Per unit is stored as an addition to the metadata map (in the global, workspace, and feature type configuration) for backwards compatibility.
+
+Notes:
+
+* I double checked, when a request includes several layers the largest number of decimals is used.
+* This proposal address Layer `Maximum number of decimals` label which is inconsistent and perhaps misleading.
+* Gotcha: We may wish to resolve output format geometry/attribute inconsistency separately (see GeoTools feedback below)
+
+## Feedback
+
+### Keys
+
+- Unit of measure of the output CRS, using GeoTools unit labels: `m`, `km`, `degree`, `ft`, `Foot_US`
+- CRS code, taking precedence over unit: `28992` (EPSG assumed), `CRS84`, `IAU:49900`
+
+### Output formats
+
+- WFS GML and GeoJSON output
+- OGC API Features items, and collection extent
+- CSV output (float attribute values, ignoring layer setting)
+- MapML
+- WPS GeoJSON PPIO
+
+### GeoTools
+
+Output formats handle coordinates and numeric outputs inconsistently:
+
+| Format | Geometry | Numeric Attribute |
+| ------ | -------- | ----------------- |
+| GeoJSON, OGC API Features            | Rounded `GeoJSONBuilder.roundedValue` | Not rounded, normalized      | 
+| GML, MapML        | Rounded | not rounded |
+| CSV               | Not rounded, wkt full precision | Rounded, global setting only |
+
+This can be resolved with GeoTools issue:
+
+- Output formats take the number of decimals as a parameter, or allow `Hints` to be passed in.
+- With Geometry respecting Hint, and Attribute value (if it does not have a unit) picking up the default.
+
+### Alternatives Considered
+
+- `user_projections/num_decimals.properties`: other files there define CRS and coordinate operations rather than output settings, cannot be overridden per workspace, require escaping `EPSG\:28992`, and are not managed by web administration or REST API.
+- Request parameter: rejected in GEOS-6615, as precision is a service setting rather than a vendor parameter.
+
+## Voting
+
+Project Steering Committee:
+
+- Alessio Fabiani:
+- Andrea Aime:
+- Ian Turton:
+- Jody Garnett:
+- Jukka Rahkonen:
+- Kevin Smith:
+- Simone Giannecchini:
+- Torben Barsballe:
+- Nuno Oliveira:
+- Peter Smythe:
+
+## Links
+
+- [GEOS-6615](https://osgeo-org.atlassian.net/browse/GEOS-6615) Configuration of 'Number of Decimals' on a per-unit basis
+- [GEOT-7016](https://osgeo-org.atlassian.net/browse/GEOT-7016) 'Zero' for "Number of decimals (GML and GeoJSON output)" in Global settings truncates floats in CSV WFS output to integers
+- Email discussion:
+- Pull Request:
