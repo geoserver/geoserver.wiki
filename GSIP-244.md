@@ -91,12 +91,15 @@ Yes - added to screen snap.
 Q: Should attribute value rounding be separate from the geometry coordinate rounding (as they have a different impact on data)?
 Presently only CSV text format pay attention to rounding settings.
 
-A: I would like rounding setting to be configurable for attribute values also and I think this provides the opportunity. The default value is picked up for CSV (and others in GeoTools over time), and the Per Unity allows control over geometry coordinates.
+I would like rounding setting to be configurable for attribute values and I think the user interface proposed is clear as is:
+The **Default** value is picked up for CSV output, and the **Per Unit** allows control over geometry coordinates, and is also available for attributes with a `uom`:
 
-We could rename those two fields to be clear.
+* app-schema has `gml:MeasureType` providing a `uom` attribute:  
+  ``<app:area uom="m2">1234.5</app:area>.``
 
-<img width="651" height="289" alt="image" src="https://github.com/user-attachments/assets/7389df51-85a7-4ca7-8390-c6677aa1a0e1" />
+We could rename these fields to **Default** and **Override** (allowing `EPSG=8` to match any geometry).
 
+<img width="618" height="278" alt="image" src="https://github.com/user-attachments/assets/46384fd4-5c0f-4f26-bab1-f4dec0c7582d" />
 
 ### GeoTools
 
