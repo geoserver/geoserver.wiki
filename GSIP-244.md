@@ -47,7 +47,7 @@ CRS84=8
 IAU:49900=6
 ```
 
-<img width="347" height="271" alt="image" src="https://github.com/user-attachments/assets/d64ad15a-abd3-4b8c-a3c8-af34900437f2" />
+<img width="652" height="235" alt="image" src="https://github.com/user-attachments/assets/302a7cc8-6359-482d-b3c7-5308b6ab8ef0" />
 
 ### Backwards Compatibility
 
@@ -67,6 +67,12 @@ Notes:
 
 ## Feedback
 
+### Clarification
+
+Clarify that this specifically concerns the number of factional decimals (not total number of decimals of a given number)
+
+Yes - added to screen snap.
+
 ### Keys
 
 - Unit of measure of the output CRS, using GeoTools unit labels: `m`, `km`, `degree`, `ft`, `Foot_US`
@@ -79,6 +85,18 @@ Notes:
 - CSV output (float attribute values, ignoring layer setting)
 - MapML
 - WPS GeoJSON PPIO
+
+### Attribute value rounding 
+
+Q: Should attribute value rounding be separate from the geometry coordinate rounding (as they have a different impact on data)?
+Presently only CSV text format pay attention to rounding settings.
+
+A: I would like rounding setting to be configurable for attribute values also and I think this provides the opportunity. The default value is picked up for CSV (and others in GeoTools over time), and the Per Unity allows control over geometry coordinates.
+
+We could rename those two fields to be clear.
+
+<img width="651" height="289" alt="image" src="https://github.com/user-attachments/assets/7389df51-85a7-4ca7-8390-c6677aa1a0e1" />
+
 
 ### GeoTools
 
