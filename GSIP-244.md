@@ -138,7 +138,9 @@ Project Steering Committee:
 
 ## Links
 
+- [Discourse: GSIP-244: Number of decimals by unit or crs](https://discourse.osgeo.org/t/gsip-244-number-of-decimals-by-unit-or-crs/156194)
 - [GEOS-6615](https://osgeo-org.atlassian.net/browse/GEOS-6615) Configuration of 'Number of Decimals' on a per-unit basis
 - [GEOT-7016](https://osgeo-org.atlassian.net/browse/GEOT-7016) 'Zero' for "Number of decimals (GML and GeoJSON output)" in Global settings truncates floats in CSV WFS output to integers
-- Email discussion:
-- Pull Request:
+- [GEOS-12308](https://osgeo-org.atlassian.net/browse/GEOS-12308) CSV write geometry WKT respecting number of decimals
+- [GEOT-8039](https://osgeo-org.atlassian.net/browse/GEOT-8039) Attribute descriptor user data uom for unit of measure, encoded as GML uom
+- [GEOS-12307](https://osgeo-org.atlassian.net/browse/GEOS-12307) GeoJSON output support for attribute unit of measure
