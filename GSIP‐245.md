@@ -185,7 +185,9 @@ Project Steering Committee:
 
 ## Links
 
-
 * [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) - AdminRequestCallback not loaded due to spring bean name conflict
-* [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) - Add catalog-permission-aware read-only REST metadata endpoints
+- [GEOS-8275](https://osgeo-org.atlassian.net/browse/GEOS-8275) Migrate from Reslet to Spring-MVC
+  - [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) AdminRequestCallback not loaded due to spring bean name conflict
+  - [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) Add catalog-permission-aware read-only REST metadata endpoints
 * [Email Discussion](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236)
+  * [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) - Add catalog-permission-aware read-only REST metadata endpoints
