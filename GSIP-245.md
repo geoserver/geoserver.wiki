@@ -1,8 +1,8 @@
-# GSIP 245 - Anonymous access to REST API catalog summary
+# GSIP 245 - Non-admin access to REST API catalog summary
 
 ## Overview
 
-Restore anonymous access to read-only users to REST API to list workspace and layers, limited to catalog summary: name, title, abstract and links.
+Restore non-admin access to read-only users to REST API to list workspace and layers, limited to catalog summary: name, title, abstract and links.
 
 ### Proposed By
 
@@ -22,11 +22,13 @@ This proposal is for GeoServer 3.1.0.
 
 ### Motivation
 
-[GSIP 74 - Finer Grained Admin Security](GSIP-74) (GeoServer 2.2) introduced workspace administrators: REST requests are marked as an `AdminRequest`, so the secured catalog only shows workspaces, and the resources in them, that the caller can administer.
+Anonymous access to REST API was previously available:
+
+* [GSIP 74 - Finer Grained Admin Security](GSIP-74) (GeoServer 2.2) introduced workspace administrators: REST requests are marked as an `AdminRequest`, so the secured catalog only shows workspaces, and the resources in them, that the caller can administer.
 
 * When REST API [moved from Restlet to Spring MVC](REST-API-Refresh) `AdminRequestCallback` bean shared name with the Wicket `adminRequestCallback` bean, and was silently replaced. For eight years REST GET requests were filtered by catalog read access instead.
 
- Deployments came to rely on this, using `rest.properties` to allow anonymous listing of workspaces:
+  Deployments came to rely on this, using `rest.properties` to allow non-admin authenticated or anonymous users to list workspaces:
 
   ```
   /rest/workspaces.*;GET=IS_AUTHENTICATED_ANONYMOUSLY
@@ -42,9 +44,9 @@ This proposal is for GeoServer 3.1.0.
   | 2.12 - 2.25.5, 2.26.2 | readable workspaces listed |
   | 2.25.6, 2.26.3, 2.27.0 onward | `{"workspaces":""}`, or 404 for a single workspace |
 
-  Only `mode=CHALLENGE` presently lists workspaces, because the secured catalog falls back to showing metadata.
+  Presently only `mode=CHALLENGE`lists workspaces, because the secured catalog falls back to showing metadata.
 
-**Regression?** This was reported as a regression on the user forum ([151833](https://discourse.osgeo.org/t/anon-get-to-rest-workspaces-json-for-instance-returns-empty-collections-from-2-27/151833), [153288](https://discourse.osgeo.org/t/rest-api-returns-404-for-non-admin-users-on-workspace-layer-endpoints-since-2-25-6/153288)), discussed on the [developer forum](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236), and prompted an additional `/rest/metadata` API in [geoserver#10189](https://github.com/geoserver/geoserver/pull/10189) ([GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310)).
+  This was reported as a regression on the user forum ([151833](https://discourse.osgeo.org/t/anon-get-to-rest-workspaces-json-for-instance-returns-empty-collections-from-2-27/151833), [153288](https://discourse.osgeo.org/t/rest-api-returns-404-for-non-admin-users-on-workspace-layer-endpoints-since-2-25-6/153288)), discussed on the [developer forum](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236), and prompted an additional `/rest/metadata` API in [geoserver#10189](https://github.com/geoserver/geoserver/pull/10189) ([GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310)).
 
 Rather than restore the accidental behaviour, providing full configuration to anyone allowed a GET, this proposal defines what read-only access to REST should show.
 
