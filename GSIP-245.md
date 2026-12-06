@@ -132,7 +132,6 @@ Layers and layergroups for authenticated users
 /rest/workspaces/*/layers.*;GET,HEAD=ROLE_AUTHENTICATED
 /rest/workspaces/*/layergroups;GET,HEAD=ROLE_AUTHENTICATED
 /rest/workspaces/*/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
-
 ```
 
 Fallback to Administrator access required non-catalog administration:
