@@ -92,6 +92,7 @@ Example `/rest/workspaces/sf/layers.json` for an anonymous user:
 The `styles` resource may be considered (only `name` is available). Stores, resources (feature types, coverages), and all other REST endpoints remain configuration, and are unchanged.
 
 #### Configuration
+
 A caller who can administer the workspace receives the full configuration from the same endpoints, as today.
 
 ### Implementation
@@ -104,35 +105,37 @@ Approach:
 
 ### Security configuration
 
-`rest.properties` continues to control who may call each endpoint. To allow anonymous users access to the catalog summary:
+`rest.properties` continues to control who may call each endpoint:
+
+To allow anonymous users access to the catalog summary:
 
 ```
-/rest;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest;GET,HEAD=ROLE_ANONYMOUS
+/rest.*;GET,HEAD=ROLE_ANONYMOUS
 ```
 
 Workspace access for anonymous users:
 ```
-/rest/workspaces;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest/workspaces;GET,HEAD=ROLE_ANONYMOUS
+/rest/workspaces.*;GET,HEAD=ROLE_ANONYMOUS
+/rest/workspaces/*;GET,HEAD=ROLE_ANONYMOUS
+/rest/workspaces/*.*;GET,HEAD=ROLE_ANONYMOUS
 ```
 
 Layers and layergroups for authenticated users
 ```
-/rest/workspaces/*/layers;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/workspaces/*/layers.*;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/workspaces/*/layergroups;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/workspaces/*/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/layers;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/layers.*;GET,HEAD=IS_AUTHENTICATED_ROLE
-/rest/layergroupss;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/layers;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layers.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layergroups;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces/*/layers;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces/*/layers.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces/*/layergroups;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces/*/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
 
 ```
 
-Fallback:
+Fallback to Administrator access required non-catalog administration:
 ```
 /**;GET,HEAD,OPTIONS=ROLE_ADMINISTRATOR
 /**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
@@ -146,9 +149,9 @@ A workspace administrator can now navigated from `/rest` to `/rest/workspaces` t
 
 ## Backwards Compatibility
 
-* The default `rest.properties` is unchanged: REST remains administrator only.
-* Deployments relying on 2.12 - 2.25.5 behaviour regain workspace and layer listing, limited to the summary.  Clients that read store or resource configuration as a non-admin user will continue to receive 404, as they have since 2.25.6.
-* Administrators and workspace administrators see no change.
+* The default `rest.properties` is unchanged: REST remains administrator only
+* Deployments relying on 2.12 - 2.25.5 behaviour regain workspace and layer listing, limited to the summary.
+* Clients that read store or resource configuration as a non-admin user will continue to receive 404, as they have since 2.25.6.
 
 Gotcha:
 
