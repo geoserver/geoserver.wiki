@@ -59,7 +59,7 @@ Split REST catalog access into two levels:
 | Summary | `name`, `title`, `abstract`, `href` | catalog read access (layer security) |
 | Configuration | full catalog object, and all `POST`, `PUT`, `DELETE` | workspace admin access (GSIP 74) |
 
-### Summary
+#### Summary
 
 `GET` and `HEAD` only:
 
@@ -71,8 +71,6 @@ Split REST catalog access into two levels:
 | `/rest/layers`, `/rest/workspaces/{ws}/layers` | `name`, `title`, `abstract`, `href` |
 | `/rest/layergroups`, `/rest/workspaces/{ws}/layergroups` | `name`, `title`, `abstract`, `href` |
 | `/rest/styles` | `name` (tentative not sure if this fits) |
-
-A caller who can administer the workspace receives the full configuration from the same endpoints, as today.
 
 Example `/rest/workspaces/sf/layers.json` for an anonymous user:
 
@@ -93,44 +91,44 @@ Example `/rest/workspaces/sf/layers.json` for an anonymous user:
 
 The `styles` resource may be considered (only `name` is available). Stores, resources (feature types, coverages), and all other REST endpoints remain configuration, and are unchanged.
 
+#### Configuration
+A caller who can administer the workspace receives the full configuration from the same endpoints, as today.
+
 ### Implementation
 
-* `AdminRequestCallback` does not start an `AdminRequest` for `GET` and `HEAD` requests to the summary endpoints.
-* Summary is encoded with `XStream`, as `RestListWrapper` does today, so XML, JSON and HTML output follow REST API conventions.
-* Callers without workspace admin access receive the summary representation; callers with admin access receive the full representation.
+Approach:
+
+1. Summary endpoint `AdminRequestCallback` does not start an `AdminRequest` for `GET` and `HEAD` requests.
+2. Summary is encoded with `XStream`, as `RestListWrapper` does today, so XML, JSON and HTML output follow REST API conventions.
+3. Callers without workspace admin access receive the summary representation; callers with admin access receive the full representation.
 
 ### Security configuration
 
-`rest.properties` continues to control who may call each endpoint. To allow anonymous access to the catalog summary:
+`rest.properties` continues to control who may call each endpoint. To allow anonymous users access to the catalog summary:
 
 ```
 /rest;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
 /rest.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
 ```
 
-Note `rest/index` may be an accident of the srping migration:
-```
-/rest/index;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/index.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-```
-
-Workspace:
+Workspace access for anonymous users:
 ```
 /rest/workspaces;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
 /rest/workspaces.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
 /rest/workspaces/*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*/layers;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*/layers.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*/layergroups;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/workspaces/*/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest/workspaces/*.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
 ```
 
-Layers and layergroups:
+Layers and layergroups for authenticated users
 ```
-/rest/layers;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/layers.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest/workspaces/*/layers;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/workspaces/*/layers.*;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/workspaces/*/layergroups;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/workspaces/*/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/layers;GET,HEAD=IS_AUTHENTICATED_ROLE
+/rest/layers.*;GET,HEAD=IS_AUTHENTICATED_ROLE
 /rest/layergroupss;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest/layergroupss.*;GET,HEAD=IS_AUTHENTICATED_ROLE
 
 ```
 
@@ -140,7 +138,7 @@ Fallback:
 /**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
 ```
 
-The catalog summary shows the same workspaces and layers as WMS and WFS GetCapabilities for that user, respecting `HIDE`, `MIXED` and `CHALLENGE` catalog modes.
+The catalog summary shows the same workspaces, layers and layergroups as WMS and WFS GetCapabilities for that user (respecting `HIDE`, `MIXED` and `CHALLENGE` catalog modes).
 
 ### Workspace administrators
 
@@ -152,10 +150,18 @@ A workspace administrator can now navigated from `/rest` to `/rest/workspaces` t
 * Deployments relying on 2.12 - 2.25.5 behaviour regain workspace and layer listing, limited to the summary.  Clients that read store or resource configuration as a non-admin user will continue to receive 404, as they have since 2.25.6.
 * Administrators and workspace administrators see no change.
 
+Gotcha:
+
+It appears `rest/index` may be an accident of the spring migration - can we drop this?
+```
+/rest/index;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+/rest/index.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
+```
+
 ## Security Considerations
 
 * Summary reveals no more than WMS and WFS GetCapabilities: names, titles and abstracts of layers the caller can read.
-* By coopying into a CatalogSummary object, no connection parameters, file paths, SQL views or security settings are included.
+* By copying into a `CatalogSummary` object, no connection parameters, file paths, SQL views or security settings are included.
 * Access is opt-in through `rest.properties`.
 
 ## Alternatives Considered
