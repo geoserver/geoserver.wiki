@@ -29,10 +29,10 @@ Aside: Non-admin read access to the REST catalog has existed twice, first by des
 ## Proposal
 
 * Phase 1: (`a` workspace administrators)  
-  Sees full configuration of their workspaces, filtered by workspace admin access (GSIP 74), as today.
+  Sees full configuration of their workspaces, filtered by workspace `a` admin access (GSIP 74), as today.
 
 * Phase 2: (`r` read-only users)  
-  Catalog summary of data catalog contents, filtered by catalog read acess, advertised and enabled.
+  Catalog summary of data catalog contents, filtered by catalog `r` read access, advertised and enabled.
   
 Access remains opt-in through `rest.properties`.
 
