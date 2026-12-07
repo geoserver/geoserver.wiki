@@ -4,6 +4,8 @@
 
 Allow `rest.properties` to be configured for workspace administrators to navigate the REST API to the workspaces they manage (phase 1). Optionally, allow read-only users to list workspaces, layers and layer groups, limited to a catalog summary (phase 2).
 
+* https://github.com/geoserver/geoserver/pull/10346
+
 ### Proposed By
 
 Jody Garnett (GeoCat)
