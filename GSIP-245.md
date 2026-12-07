@@ -2,7 +2,7 @@
 
 ## Overview
 
-Restore non-admin access to read-only users to REST API to list workspace and layers, limited to catalog summary: name, title, abstract and links.
+Allow `rest.properties` to be configured for workspace administrators to navigate the REST API to the workspaces they manage (phase 1). Optionally, allow read-only users to list workspaces, layers and layer groups, limited to a catalog summary (phase 2).
 
 ### Proposed By
 
@@ -22,161 +22,165 @@ This proposal is for GeoServer 3.1.0.
 
 ### Motivation
 
-Anonymous access to REST API was previously available:
+Allow workspace administrators to navigate to their workspace through the REST API (presently `/rest` and `/rest/workspaces` are administrator only). This helps establish workspace administrators as useful for automation, no longer needing full administrator access.
 
-* [GSIP 74 - Finer Grained Admin Security](GSIP-74) (GeoServer 2.2) introduced workspace administrators: REST requests are marked as an `AdminRequest`, so the secured catalog only shows workspaces, and the resources in them, that the caller can administer.
-
-* When REST API [moved from Restlet to Spring MVC](REST-API-Refresh) `AdminRequestCallback` bean shared name with the Wicket `adminRequestCallback` bean, and was silently replaced. For eight years REST GET requests were filtered by catalog read access instead.
-
-  Deployments came to rely on this, using `rest.properties` to allow non-admin authenticated or anonymous users to list workspaces:
-
-  ```
-  /rest/workspaces.*;GET=IS_AUTHENTICATED_ANONYMOUSLY
-  /**;GET,HEAD,OPTIONS=ROLE_ADMINISTRATOR
-  /**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
-  ```
-
-* [GEOS-11696](https://osgeo-org.atlassian.net/jira/browse/GEOS-11696) fixed the bean name conflict, restoring GSIP 74 behaviour:
-
-  | Release | `/rest/workspaces.json` (anonymous, `mode=HIDE`, `*.*.r=*`) |
-  |---------|-------------------------------------------------------------|
-  | 2.2 - 2.11 (Restlet) | `{"workspaces":""}` |
-  | 2.12 - 2.25.5, 2.26.2 | readable workspaces listed |
-  | 2.25.6, 2.26.3, 2.27.0 onward | `{"workspaces":""}`, or 404 for a single workspace |
-
-  Presently only `mode=CHALLENGE`lists workspaces, because the secured catalog falls back to showing metadata.
-
-  This was reported as a regression on the user forum ([151833](https://discourse.osgeo.org/t/anon-get-to-rest-workspaces-json-for-instance-returns-empty-collections-from-2-27/151833), [153288](https://discourse.osgeo.org/t/rest-api-returns-404-for-non-admin-users-on-workspace-layer-endpoints-since-2-25-6/153288)), discussed on the [developer forum](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236), and prompted an additional `/rest/metadata` API in [geoserver#10189](https://github.com/geoserver/geoserver/pull/10189) ([GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310)).
-
-Rather than restore the accidental behaviour, providing full configuration to anyone allowed a GET, this proposal defines what read-only access to REST should show.
+Aside: Non-admin read access to the REST catalog has existed twice, first by design and then by accident (see [Timeline heading](#timeline) below). Users relying on the accident report it as a regression ([GEOS-12321](https://osgeo-org.atlassian.net/browse/GEOS-12321)), and [geoserver#10189](https://github.com/geoserver/geoserver/pull/10189) proposes a parallel `/rest/metadata` API. The accident exposed full configuration, including store connection parameters, to anyone allowed a GET. This proposal instead defines what non-admin REST access shows.
 
 ## Proposal
 
-Split REST catalog access into two levels:
+* Phase 1: (`a` workspace administrators)  
+  Sees full configuration of their workspaces, filtered by workspace admin access (GSIP 74), as today.
 
-| Level | Content | Filtered by |
-|-------|---------|-------------|
-| Summary | `name`, `title`, `abstract`, `href` | catalog read access (layer security) |
-| Configuration | full catalog object, and all `POST`, `PUT`, `DELETE` | workspace admin access (GSIP 74) |
+* Phase 2: (`r` read-only users)  
+  Catalog summary of data catalog contents, filtered by catalog read acess, advertised and enabled.
+  
+Access remains opt-in through `rest.properties`.
 
-#### Summary
+### Phase 1: Workspace administrators
 
-`GET` and `HEAD` only:
+GSIP 74 already limits REST to the workspaces the caller can administer. Phase 1 documents the `rest.properties` rules that let logged-in users reach `/rest` and `/rest/workspaces`, and changes `/rest` to list only endpoints the caller may `GET`.
 
-| Endpoint | Summary |
-|----------|---------|
-| `/rest` | links to the endpoints the caller may GET, according to `rest.properties` |
-| `/rest/workspaces` | `name`, `title`, `abstract`, `href` |
-| `/rest/workspaces/{ws}` | `name`, `href`, links to `layers` and `layergroups` |
-| `/rest/layers`, `/rest/workspaces/{ws}/layers` | `name`, `title`, `abstract`, `href` |
-| `/rest/layergroups`, `/rest/workspaces/{ws}/layergroups` | `name`, `title`, `abstract`, `href` |
-| `/rest/styles` | `name` (tentative not sure if this fits) |
+| Endpoint | Workspace administrator | Other logged-in users |
+|----------|-------------------------|-----------------------|
+| `/rest` | links to endpoints the caller may `GET` | same |
+| `/rest/workspaces` | workspaces they administer | empty |
+| `/rest/workspaces/{ws}/**` | full configuration, `POST`, `PUT`, `DELETE` | 404 |
 
-Example `/rest/workspaces/sf/layers.json` for an anonymous user:
+Example using the release data directory.
 
-```json
-{
-  "layers": {
-    "layer": [
-      {
-        "name": "sf:roads",
-        "title": "Spearfish roads",
-        "abstract": "Sample data from GRASS, line layer representing roads",
-        "href": "http://localhost:8080/geoserver/rest/workspaces/sf/layers/roads.json"
-      }
-    ]
-  }
-}
-```
-
-The `styles` resource may be considered (only `name` is available). Stores, resources (feature types, coverages), and all other REST endpoints remain configuration, and are unchanged.
-
-#### Configuration
-
-A caller who can administer the workspace receives the full configuration from the same endpoints, as today.
-
-### Implementation
-
-Approach:
-
-1. Summary endpoint `AdminRequestCallback` does not start an `AdminRequest` for `GET` and `HEAD` requests.
-2. Summary is encoded with `XStream`, as `RestListWrapper` does today, so XML, JSON and HTML output follow REST API conventions.
-3. Callers without workspace admin access receive the summary representation; callers with admin access receive the full representation.
-
-### Security configuration
-
-`rest.properties` continues to control who may call each endpoint:
-
-To allow anonymous users access to the catalog summary:
+`rest.properties` (first match wins):
 
 ```
-/rest;GET,HEAD=ROLE_ANONYMOUS
-/rest.*;GET,HEAD=ROLE_ANONYMOUS
-```
-
-Workspace access for anonymous users:
-```
-/rest/workspaces;GET,HEAD=ROLE_ANONYMOUS
-/rest/workspaces.*;GET,HEAD=ROLE_ANONYMOUS
-/rest/workspaces/*;GET,HEAD=ROLE_ANONYMOUS
-/rest/workspaces/*.*;GET,HEAD=ROLE_ANONYMOUS
-```
-
-Layers and layergroups for authenticated users
-```
-/rest/layers;GET,HEAD=ROLE_AUTHENTICATED
-/rest/layers.*;GET,HEAD=ROLE_AUTHENTICATED
-/rest/layergroups;GET,HEAD=ROLE_AUTHENTICATED
-/rest/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
-/rest/workspaces/*/layers;GET,HEAD=ROLE_AUTHENTICATED
-/rest/workspaces/*/layers.*;GET,HEAD=ROLE_AUTHENTICATED
-/rest/workspaces/*/layergroups;GET,HEAD=ROLE_AUTHENTICATED
-/rest/workspaces/*/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
-```
-
-Fallback to Administrator access required non-catalog administration:
-```
+/rest;GET,HEAD=ROLE_AUTHENTICATED
+/rest.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/workspaces/**;GET,HEAD,POST,PUT,DELETE=ROLE_AUTHENTICATED
 /**;GET,HEAD,OPTIONS=ROLE_ADMINISTRATOR
 /**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
 ```
 
-The catalog summary shows the same workspaces, layers and layergroups as WMS and WFS GetCapabilities for that user (respecting `HIDE`, `MIXED` and `CHALLENGE` catalog modes).
+Data security, `layers.properties`:
 
-### Workspace administrators
+```
+*.*.r=*
+*.*.w=ADMIN,GROUP_ADMIN
+tiger.*.r=TIGER_READER
+sf.*.a=SF_ADMIN
+mode=HIDE
+```
 
-A workspace administrator can now navigated from `/rest` to `/rest/workspaces` to their workspace. They can then access the full configuration of their workspaces, and can manage stores, resources and layers there. Other workspaces show only the summary.
+Workspace administrator `sfadmin`, with role `SF_ADMIN`:
+
+* `/rest/workspaces`: `sf` only
+* `/rest/workspaces/sf`: full configuration
+* `/rest/workspaces/topp`: 404
+
+Logged-in user `reader`, with no roles:
+
+* `/rest/workspaces`: empty
+* `/rest/workspaces/sf`: 404
+
+### Phase 2: Catalog read summary
+
+Read-only users receive a summary of what they can read. Workspace administrators continue to receive full configuration for their workspaces, checked per object.
+
+| Endpoint | Summary |
+|----------|---------|
+| `/rest/workspaces`, `/rest/workspaces/{ws}` | `name`, `href`, links to `layers` and `layergroups` |
+| `/rest/layers`, `/rest/workspaces/{ws}/layers` | `name`, `href` |
+| `/rest/layers/{layer}`, `/rest/workspaces/{ws}/layers/{layer}` | `name`, `title`, `abstract` |
+| `/rest/layergroups`, `/rest/workspaces/{ws}/layergroups` | `name`, `href` |
+| `/rest/layergroups/{lg}`, `/rest/workspaces/{ws}/layergroups/{lg}` | `name`, `title`, `abstract` |
+
+* Summary is `GET` and `HEAD` only.
+* Layers and layer groups that are not advertised, or not enabled, are listed only for workspace administrators.
+* Summary is built using a placeholder `rest` service request. Request driven security checks (GeoFence and ACL) see service `rest`, and will require rules be defined to allow summary access.
+
+Example, adding to the phase 1 rules.
+
+`rest.properties`:
+
+```
+/rest/layers;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layers.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layers/*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layergroups;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layergroups.*;GET,HEAD=ROLE_AUTHENTICATED
+/rest/layergroups/*;GET,HEAD=ROLE_AUTHENTICATED
+```
+
+Built-in: data security `layers.properties`, as in phase 1.
+
+Logged-in user `reader`, with no roles:
+
+* `/rest`: links to `layergroups`, `layers` and `workspaces`
+* `/rest/workspaces`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
+* `/rest/layers`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
+* `/rest/layergroups`: `spearfish`, `tasmania` and `tiger-ny`, as in WMS GetCapabilities for `reader`
+* `/rest/workspaces/ne/layergroups`: `world`
+* `/rest/workspaces/sf/datastores`: 404
+
+Workspace administrator `sfadmin`:
+
+* `/rest/workspaces/topp`: summary only
+* `/rest/workspaces/topp/datastores`: 404
+
+Extension: GeoFence rules for the `rest` service, in place of `layers.properties`:
+
+| Priority | Role | Service | Request | Workspace | Layer | Access |
+|----------|------|---------|---------|-----------|-------|--------|
+| 1 | `TIGER_READER` | `rest` | `*` | `tiger` | `*` | `ALLOW` |
+| 2 | `*` | `rest` | `*` | `tiger` | `*` | `DENY` |
+| 3 | `*` | `rest` | `*` | `*` | `*` | `ALLOW` |
+
+GeoFence admin rule for the workspace administrator:
+
+| Priority | Role | Workspace | Access |
+|----------|------|-----------|--------|
+| 1 | `SF_ADMIN` | `sf` | `ADMIN` |
+
+### Implementation
+
+Phase 1:
+
+* `/rest` lists only endpoints the caller may `GET`, according to `rest.properties`.
+* Documentation of the workspace administrator `rest.properties` example.
+
+Phase 2:
+
+* `AdminRequestCallback` does not start an `AdminRequest` for `GET` and `HEAD` on data catalog endpoints.
+* Summary is built under a placeholder `Request` with service `rest`, so access managers and `DisabledResourceFilter` apply.
+* Summary is copied into a `CatalogSummary` and encoded with XStream, giving XML, JSON and HTML.
 
 ## Backwards Compatibility
 
-* The default `rest.properties` is unchanged: REST remains administrator only
-* Deployments relying on 2.12 - 2.25.5 behaviour regain workspace and layer listing, limited to the summary.
-* Clients that read store or resource configuration as a non-admin user will continue to receive 404, as they have since 2.25.6.
-
-Gotcha:
-
-It appears `rest/index` may be an accident of the spring migration - can we drop this?
-```
-/rest/index;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-/rest/index.*;GET,HEAD=IS_AUTHENTICATED_ANONYMOUSLY
-```
+* Default `rest.properties` is unchanged: REST remains administrator only.
+* Non-admin requests for store or resource configuration continue to return 404, as since 2.25.6.
+* The undocumented `/rest/index` alias, an unintended side effect of the Spring MVC migration, is removed.
 
 ## Security Considerations
 
-* Summary reveals no more than WMS and WFS GetCapabilities: names, titles and abstracts of layers the caller can read.
-* By copying into a `CatalogSummary` object, no connection parameters, file paths, SQL views or security settings are included.
-* Access is opt-in through `rest.properties`.
+Phase 1 adds no new access: GSIP 74 already limits REST to administered workspaces, and `/rest` lists only endpoints the caller may access.
+
+Phase 2 has two checks:
+
+* REST API access: `rest.properties` controls access to each endpoint.
+* Catalog read access: `layers.properties` or the configured access manager controls the content.
+  * Catalog summary copies `name`, `title`, `abstract` and links, and does not return raw objects. No connection parameters, file paths, SQL views or security settings are included.
+
+Note: Service security for OGC services (WMS, WFS, OGC API) is **not** applied: the number of services installed can change over time. Request based security checks (like GeoFence and ACL) are provided a `rest` placeholder, allowing rules to be explicitly provided for limited access to automation.
 
 ## Alternatives Considered
 
-* **Restore 2.12 - 2.25.5 behaviour**, filtering all REST GET requests by read access: this approach exposes store connection parameters and SQL views to read-only users.
-* **New `/rest/metadata` API** ([geoserver#10189](https://github.com/geoserver/geoserver/pull/10189)). Duplicates existing endpoints with different rules.
-* **OGC API Records or CSW** for discovery: A good idea that can still be explored, allows discovery of workspaces links to their services. 
-* **`mode=CHALLENGE`**. Works today, but changes as a side effect OGC service list protected layers the public cannot access.
-
-## Questions
-
-* Should the default `rest.properties` include the anonymous summary rules for new data directories?
-* Should styles be included in the summary?
+* **Restore 2.12 - 2.25.5 behaviour**:  
+  exposes store connection parameters and SQL views.
+* **`/rest/metadata` API** ([geoserver#10189](https://github.com/geoserver/geoserver/pull/10189)):  
+  duplicates existing endpoints with different rules.
+* **OGC API Records or CSW**:  
+  better for public workspace discovery and can be explored separately, but does not let workspace administrators navigate REST.
+* **`mode=CHALLENGE`**:  
+  lists every workspace whether readable or not, and protected layers appear in OGC capabilities.
 
 ## Voting
 
@@ -195,9 +199,26 @@ Project Steering Committee:
 
 ## Links
 
-* [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) - AdminRequestCallback not loaded due to spring bean name conflict
-- [GEOS-8275](https://osgeo-org.atlassian.net/browse/GEOS-8275) Migrate from Reslet to Spring-MVC
-  - [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) AdminRequestCallback not loaded due to spring bean name conflict
-  - [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) Add catalog-permission-aware read-only REST metadata endpoints
-* [Email Discussion](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236)
-  * [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) - Add catalog-permission-aware read-only REST metadata endpoints
+* [GEOS-3698](https://osgeo-org.atlassian.net/browse/GEOS-3698) REST security, `rest.properties` (2.0.1)
+* [GEOS-8275](https://osgeo-org.atlassian.net/browse/GEOS-8275) Migrate from Restlet to Spring-MVC
+* [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) AdminRequestCallback not loaded due to spring bean name conflict
+* [GEOS-12310](https://osgeo-org.atlassian.net/browse/GEOS-12310) Add catalog-permission-aware read-only REST metadata endpoints
+* [GEOS-12321](https://osgeo-org.atlassian.net/browse/GEOS-12321) regression report
+* [Developer forum](https://discourse.osgeo.org/t/should-read-only-users-be-able-to-discover-layers-through-the-existing-rest-api/156236)
+* User forum: [151833](https://discourse.osgeo.org/t/anon-get-to-rest-workspaces-json-for-instance-returns-empty-collections-from-2-27/151833), [153288](https://discourse.osgeo.org/t/rest-api-returns-404-for-non-admin-users-on-workspace-layer-endpoints-since-2-25-6/153288)
+
+## Timeline
+
+Timeline of security changes to `rest` api, provided by Andrea Aime:
+
+* 2.0.1: [GEOS-3698](https://osgeo-org.atlassian.net/browse/GEOS-3698) closed open REST GET access, which exposed store connection parameters, and introduced `rest.properties`. A GET rule for a non-admin role listed the workspaces and layers it could read, filtered by layer security as in OGC services.
+* 2.2: [GSIP 74](GSIP-74) introduced workspace administrators. REST requests became an `AdminRequest`, so the secured catalog shows only what the caller can administer. The [upgrade notes](https://github.com/geoserver/geoserver/commit/37f3bfd0283) said non-admin REST access stopped working on purpose; they were [removed](https://github.com/geoserver/geoserver/commit/e47148cbf5a) in a 2015 documentation reorganization.
+* 2.12: the [move to Spring MVC](REST-API-Refresh) gave the REST `AdminRequestCallback` bean the same name as the Wicket one, which silently replaced it, opening REST GET to read access again.
+* 2.25.6, 2.26.3, 2.27.0: [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) fixed the bean name conflict, restoring GSIP 74 behaviour.
+
+| Release | Non-admin REST read access |
+|---------|----------------------------|
+| 2.0.1 - 2.1.x | by design, but rule reordering made it unreliable |
+| 2.2 - 2.11 (Restlet) | blocked on purpose |
+| 2.12 - 2.25.5, 2.26.2 | open again by accident |
+| 2.25.6, 2.26.3, 2.27.0 onward | accident fixed |
