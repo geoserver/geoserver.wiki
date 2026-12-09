@@ -33,15 +33,16 @@ As a server project GeoServer upgrade plans focus on stable long-term-support re
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
-*2027-03-15* | new 3.1.0 series | 36.0           | 2.1.0         |                            | new stable series
+*2027-03-15* | new 3.1.0 series | 36.0         | 2.1.0         |                            | new stable series
+2026-12-14 | 3.0.4            | 35.4           | 2.0.4         |                            | stable release
+2026-12-14 | 2.28.7           | 34.7           | 1.28.7        |                            | maintenance release
+2026-12-14 | 2.27.8           | 33.8           | 1.27.7        |                            | archive release
 
 ## 2026
 
 Date       | GeoServer        | GeoTools       | GWC           | Responsible                | Notes
 -----------|------------------|----------------|---------------|----------------------------|-------------
 2026-12-14 | 3.0.3            | 35.3           | 2.0.3         | Gabe, Jody                 | stable release
-2026-12-14 | 2.28.7           | 34.7           | 1.28.7        | Gabe, Jody                 | maintenance release
-2026-12-14 | 2.27.8           | 33.8           | 1.27.7        | Peter, Jody                | archive release
 2026-10-19 | 3.0.2            | 35.2           | 2.0.2         | Peter, Jody                | stable release
 2026-10-19 | 2.28.6           | 34.6           | 1.28.6        | Peter, Jody                | maintenance release
 2026-10-19 | 2.27.7           | 33.7           | 1.27.6        | Peter, Jody                | archive release
