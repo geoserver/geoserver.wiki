@@ -203,6 +203,8 @@ Project Steering Committee:
 
 ## Links
 
+* [[GEOS-11421] Match webui workspace admin functionality in the REST API - #7803
+](https://github.com/geoserver/geoserver/pull/7803)
 * [GEOS-3698](https://osgeo-org.atlassian.net/browse/GEOS-3698) REST security, `rest.properties` (2.0.1)
 * [GEOS-8275](https://osgeo-org.atlassian.net/browse/GEOS-8275) Migrate from Restlet to Spring-MVC
 * [GEOS-11696](https://osgeo-org.atlassian.net/browse/GEOS-11696) AdminRequestCallback not loaded due to spring bean name conflict
@@ -226,3 +228,8 @@ Timeline of security changes to `rest` api, provided by Andrea Aime:
 | 2.2 - 2.11 (Restlet) | blocked on purpose |
 | 2.12 - 2.25.5, 2.26.2 | open again by accident |
 | 2.25.6, 2.26.3, 2.27.0 onward | accident fixed |
+
+
+There is also a stalled PR from Gabriel Roldan:
+
+* https://github.com/geoserver/geoserver/pull/7803
