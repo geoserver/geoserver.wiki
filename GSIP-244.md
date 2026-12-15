@@ -139,7 +139,7 @@ Project Steering Committee:
 - Alessio Fabiani:
 - Andrea Aime:
 - Ian Turton:
-- Jody Garnett:
+- Jody Garnett: +1 initial motion
 - Jukka Rahkonen:
 - Kevin Smith:
 - Simone Giannecchini:
