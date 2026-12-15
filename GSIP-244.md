@@ -159,3 +159,4 @@ Project Steering Committee:
 - [GEOS-12308](https://osgeo-org.atlassian.net/browse/GEOS-12308) CSV write geometry WKT respecting number of decimals
 - [GEOT-8039](https://osgeo-org.atlassian.net/browse/GEOT-8039) Attribute descriptor user data uom for unit of measure, encoded as GML uom
 - [GEOS-12307](https://osgeo-org.atlassian.net/browse/GEOS-12307) GeoJSON output support for attribute unit of measure
+- PR: [#10394](https://github.com/geoserver/geoserver/pull/10394)
