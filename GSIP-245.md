@@ -96,7 +96,7 @@ Notes:
 * `/rest*` matches `/rest`, `/rest.html`, `/rest.json` and `/rest.xml` (see [Format extensions](#format-extensions))
 * The default `rest.properties` rules (`/**` for `ROLE_ADMINISTRATOR`) match every URL with or without an extension, and are unaffected.
 * Existing rules for `/rest/index` no longer apply, as the alias returns 404. The alias was added as a test convenience during the 2.12 Spring MVC migration and was never intended as an endpoint, or documented in the user guide or the REST API reference.
-* When upgrading users manually added the rules above before the `/**` rules if they wish to make use of this feature.
+* When upgrading, add the rules above before the `/**` rules to use this feature; existing `rest.properties` files are not changed.
 
 **Example**
 
@@ -357,9 +357,15 @@ Including individual styles, three rules:
 /rest/styles/*=ROLE_WORKSPACE_ADMIN
 ```
 
-Combined into one:
+Combined into two:
 ```
-/rest/styles*/*=ROLE_WORKSPACE_ADMIN
+/rest/styles*=ROLE_WORKSPACE_ADMIN
+/rest/styles/*=ROLE_WORKSPACE_ADMIN
+```
+
+Or even one (as `**` can match empty path, and also any deeper paths):
+```
+/rest/styles*/**=ROLE_WORKSPACE_ADMIN
 ```
 
 Gotcha: Take care that a prefix does not match another endpoint: `/rest/layer*` also matches `/rest/layergroups`
