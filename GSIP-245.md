@@ -58,97 +58,25 @@ As with `ROLE_ADMINISTRATOR` and `ROLE_GROUP_ADMIN`, a user is given the system 
 
 `rest.properties` grants REST endpoints to `ROLE_WORKSPACE_ADMIN`, and catalog security (GSIP 74) limits content to the workspaces they administer.
 
-| Endpoint | Workspace administrator |
-|----------|-------------------------|
-| `/rest` | links to endpoints the caller may `GET` |
-| `/rest/workspaces`, `/rest/namespaces` | workspaces they administer |
-| `/rest/workspaces/{ws}` | read and `PUT`; rename, delete and changing the default are administrator only |
-| `/rest/workspaces/{ws}/**` | full configuration, `POST`, `PUT`, `DELETE` |
-| `/rest/layers/**` | layers in workspaces they administer |
-| `/rest/styles/**` | read only |
-| `/rest/resource/workspaces/{ws}/**` | read and write, limited to workspaces they administer |
-| `/rest/services/*/workspaces/{ws}/**` | read and write |
-| `/rest/services/*/settings` | administrator only |
-| `/rest/fonts/**`, `/rest/crs/**` | read only |
+Changes for workspace administrators, regardless of the `rest.properties` rules:
 
+* The `/rest` index and the welcome page list only endpoints the caller may `GET`.
+* Workspace rename, delete and changing the default workspace are administrator only.
+* `/rest/resource/workspaces/{ws}/**` is limited to workspaces they administer.
+* Per-workspace service settings return 404 for a workspace they cannot administer.
 
-Here is a `rest.properties` example for `ROLE_WORKSPACE_ADMIN`.  First matching rule applies, so each rule also lists `ROLE_ADMINISTRATOR`:
+The undocumented `/rest/index` alias is removed, as it returns the same page as `/rest`. It was added as a test convenience during the 2.12 Spring MVC migration and was never intended as an endpoint, or documented in the user guide or the REST API reference.
 
-```
-/rest*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/workspaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/workspaces/*;GET,HEAD,PUT=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/workspaces/*/*/**;GET,HEAD,POST,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/namespaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/namespaces/*;GET,HEAD,PUT=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/layers*/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/styles*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/resource/workspaces/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/services/*/workspaces/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/fonts*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/rest/crs*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-/**;GET,HEAD,OPTIONS=ROLE_ADMINISTRATOR
-/**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
-```
-
-Notes:
-
-* `/rest*` matches `/rest`, `/rest.html`, `/rest.json` and `/rest.xml` (see [Format extensions](#format-extensions))
-* The default `rest.properties` rules (`/**` for `ROLE_ADMINISTRATOR`) match every URL with or without an extension, and are unaffected.
-* Existing rules for `/rest/index` no longer apply, as the alias returns 404. The alias was added as a test convenience during the 2.12 Spring MVC migration and was never intended as an endpoint, or documented in the user guide or the REST API reference.
-* When upgrading, add the rules above before the `/**` rules to use this feature; existing `rest.properties` files are not changed.
-
-**Example**
-
-Using the release data directory, data security `layers.properties`:
-
-```
-*.*.r=*
-*.*.w=ADMIN,GROUP_ADMIN
-tiger.*.r=TIGER_READER
-sf.*.a=SF_ADMIN
-mode=HIDE
-```
-
-Workspace administrator `sfadmin`, with role `SF_ADMIN` (`WORKSPACE_ADMIN` inferred from `a` access to `sf`):
-
-* `/rest/workspaces`: `sf` only
-* `/rest/workspaces/sf`: full configuration
-* `/rest/workspaces/topp`: 404
-* `POST /rest/workspaces`: 403
-
-Logged-in user `reader`, with no roles:
-
-* `/rest`: 403, as today
+See [Examples](#examples) for `rest.properties` rules.
 
 ### Phase 2: Workspace creation
 
 Users with a role extending `WORKSPACE_ADMIN` may create workspaces. The new workspace is administered by that role, using the existing role hierarchy.
 
-Example role service:
-
-| Role | Parent |
-|------|--------|
-| `WORKSPACE_ADMIN` | |
-| `TEAM_A` | `WORKSPACE_ADMIN` |
-| `TEAM_B` | `WORKSPACE_ADMIN` |
-
-Adding to the phase 1 `rest.properties`:
-
-```
-/rest/workspaces;POST=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
-```
-
-User `alice`, with role `TEAM_A`:
-
-* `POST /rest/workspaces` with `<workspace><name>sf2</name></workspace>`: 201
-* Data security rule `sf2.*.a=TEAM_A` is added
-* Other members of `TEAM_A` administer `sf2`; members of `TEAM_B` do not
-
 Setting up a workspace administrator is now a user administration task: create a role extending `WORKSPACE_ADMIN` and assign it. No empty workspace is required.
 
 * A user with `WORKSPACE_ADMIN` directly, and no role extending it, cannot create workspaces (403).
-* A GSIP 74 workspace administrator, with no role extending `WORKSPACE_ADMIN`, uses an inferred role that grants them `a` access: `sfadmin` creating `sf2` adds `sf2.*.a=SF_ADMIN`.
+* A GSIP 74 workspace administrator, with no role extending `WORKSPACE_ADMIN`, uses an inferred role that grants them `a` access.
 * A user with several such roles chooses one with `?adminRole=TEAM_A`.
 * Built-in roles (`ADMIN`, `GROUP_ADMIN`, `WORKSPACE_ADMIN`, and the system roles `ROLE_AUTHENTICATED` and `ROLE_ANONYMOUS`) are never granted `a` access.
 * Deleting or renaming a workspace already updates its data security rules (`SecuredResourceNameChangeListener`).
@@ -174,57 +102,7 @@ Read-only users receive a summary of what they can read. Workspace administrator
 * Layers and layer groups that are not advertised, or not enabled, are listed only for workspace administrators.
 * Summary is built using a placeholder `rest` service request. Request driven security checks (GeoFence and ACL) see service `rest`, and will require rules be defined to allow summary access.
 
-Example using a `CATALOG_READER` role for users allowed the catalog summary, such as a cataloguing or monitoring service.
-
-`rest.properties`, adding before the phase 1 rules. The first matching rule applies, so each rule also lists `ROLE_ADMINISTRATOR` and `ROLE_WORKSPACE_ADMIN`:
-
-```
-/rest*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces/*/layers*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces/*/layers/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces/*/layergroups*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/workspaces/*/layergroups/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/layers*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/layers/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/layergroups*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-/rest/layergroups/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
-```
-
-Built-in: data security `layers.properties`, as in phase 1.
-
-User `reader`, with role `CATALOG_READER`:
-
-* `/rest`: links to `layergroups`, `layers` and `workspaces`
-* `/rest/workspaces`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
-* `/rest/layers`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
-* `/rest/layergroups`: `spearfish`, `tasmania` and `tiger-ny`, as in WMS GetCapabilities for `reader`
-* `/rest/workspaces/ne/layergroups`: `world`
-* `/rest/workspaces/sf/datastores`: 404
-
-Logged-in user without `CATALOG_READER`:
-
-* `/rest`: 403, as today
-
-Workspace administrator `sfadmin`:
-
-* `/rest/workspaces/topp`: summary only
-* `/rest/workspaces/topp/datastores`: 404
-
-Extension: GeoFence rules for the `rest` service, in place of `layers.properties`:
-
-| Priority | Role | Service | Request | Workspace | Layer | Access |
-|----------|------|---------|---------|-----------|-------|--------|
-| 1 | `TIGER_READER` | `rest` | `*` | `tiger` | `*` | `ALLOW` |
-| 2 | `*` | `rest` | `*` | `tiger` | `*` | `DENY` |
-| 3 | `*` | `rest` | `*` | `*` | `*` | `ALLOW` |
-
-GeoFence admin rule for the workspace administrator:
-
-| Priority | Role | Workspace | Access |
-|----------|------|-----------|--------|
-| 1 | `SF_ADMIN` | `sf` | `ADMIN` |
+See [Examples](#examples) for `rest.properties` and GeoFence rules.
 
 ### Implementation
 
@@ -283,6 +161,146 @@ Phase 3 has two checks:
   * Catalog summary copies `name`, `title`, `abstract` and links, and does not return raw objects. No connection parameters, file paths, SQL views or security settings are included.
 
 Note: Service security for OGC services (WMS, WFS, OGC API) is **not** applied: the number of services installed can change over time. Request based security checks (like GeoFence and ACL) are provided a `rest` placeholder, allowing rules to be explicitly provided for limited access to automation.
+
+## Examples
+
+Using the release data directory, data security `layers.properties`:
+
+```
+*.*.r=*
+*.*.w=ADMIN,GROUP_ADMIN
+tiger.*.r=TIGER_READER
+sf.*.a=SF_ADMIN
+mode=HIDE
+```
+
+### Phase 1 example
+
+`rest.properties`, with `ROLE_ADMINISTRATOR` listed on each rule as the first matching rule applies:
+
+```
+/rest*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/workspaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/workspaces/*;GET,HEAD,PUT=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/workspaces/*/*/**;GET,HEAD,POST,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/namespaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/namespaces/*;GET,HEAD,PUT=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/layers*/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/styles*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/resource/workspaces/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/services/*/workspaces/**;GET,HEAD,PUT,DELETE=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/fonts*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/rest/crs*/**;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+/**;GET,HEAD,OPTIONS=ROLE_ADMINISTRATOR
+/**;POST,DELETE,PUT=ROLE_ADMINISTRATOR
+```
+
+`/rest*` matches `/rest`, `/rest.html`, `/rest.json` and `/rest.xml` (see [Format extensions](#format-extensions)).
+
+Results for workspace administrators:
+
+| Endpoint | Workspace administrator |
+|----------|-------------------------|
+| `/rest` | links to endpoints the caller may `GET` |
+| `/rest/workspaces`, `/rest/namespaces` | workspaces they administer |
+| `/rest/workspaces/{ws}` | read and `PUT`; rename, delete and changing the default are administrator only |
+| `/rest/workspaces/{ws}/**` | full configuration, `POST`, `PUT`, `DELETE` |
+| `/rest/layers/**` | layers in workspaces they administer |
+| `/rest/styles/**` | read only |
+| `/rest/resource/workspaces/{ws}/**` | read and write, limited to workspaces they administer |
+| `/rest/services/*/workspaces/{ws}/**` | read and write |
+| `/rest/services/*/settings` | administrator only |
+| `/rest/fonts/**`, `/rest/crs/**` | read only |
+
+Workspace administrator `sfadmin`, with role `SF_ADMIN` (`WORKSPACE_ADMIN` inferred from `a` access to `sf`):
+
+* `/rest/workspaces`: `sf` only
+* `/rest/workspaces/sf`: full configuration
+* `/rest/workspaces/topp`: 404
+* `POST /rest/workspaces`: 403
+
+Logged-in user `reader`, with no roles:
+
+* `/rest`: 403, as today
+
+### Phase 2 example
+
+Role service:
+
+| Role | Parent |
+|------|--------|
+| `WORKSPACE_ADMIN` | |
+| `TEAM_A` | `WORKSPACE_ADMIN` |
+| `TEAM_B` | `WORKSPACE_ADMIN` |
+
+Adding to the phase 1 `rest.properties`:
+
+```
+/rest/workspaces;POST=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN
+```
+
+User `alice`, with role `TEAM_A`:
+
+* `POST /rest/workspaces` with `<workspace><name>sf2</name></workspace>`: 201
+* Data security rule `sf2.*.a=TEAM_A` is added
+* Other members of `TEAM_A` administer `sf2`; members of `TEAM_B` do not
+
+Workspace administrator `sfadmin`, with no role extending `WORKSPACE_ADMIN`:
+
+* `POST /rest/workspaces` with `<workspace><name>sf2</name></workspace>`: 201
+* Data security rule `sf2.*.a=SF_ADMIN` is added
+
+### Phase 3 example
+
+Using a `CATALOG_READER` role for users allowed the catalog summary, such as a cataloguing or monitoring service.
+
+`rest.properties`, adding before the phase 1 rules, with `ROLE_ADMINISTRATOR` and `ROLE_WORKSPACE_ADMIN` listed on each rule:
+
+```
+/rest*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces/*/layers*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces/*/layers/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces/*/layergroups*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/workspaces/*/layergroups/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/layers*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/layers/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/layergroups*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+/rest/layergroups/*;GET,HEAD=ROLE_ADMINISTRATOR,ROLE_WORKSPACE_ADMIN,CATALOG_READER
+```
+
+User `reader`, with role `CATALOG_READER`:
+
+* `/rest`: links to `layergroups`, `layers` and `workspaces`
+* `/rest/workspaces`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
+* `/rest/layers`: `ne`, `nurc`, `sf` and `topp` (but not `tiger`)
+* `/rest/layergroups`: `spearfish`, `tasmania` and `tiger-ny`, as in WMS GetCapabilities for `reader`
+* `/rest/workspaces/ne/layergroups`: `world`
+* `/rest/workspaces/sf/datastores`: 404
+
+Logged-in user without `CATALOG_READER`:
+
+* `/rest`: 403, as today
+
+Workspace administrator `sfadmin`:
+
+* `/rest/workspaces/topp`: summary only
+* `/rest/workspaces/topp/datastores`: 404
+
+GeoFence rules for the `rest` service, in place of `layers.properties`:
+
+| Priority | Role | Service | Request | Workspace | Layer | Access |
+|----------|------|---------|---------|-----------|-------|--------|
+| 1 | `TIGER_READER` | `rest` | `*` | `tiger` | `*` | `ALLOW` |
+| 2 | `*` | `rest` | `*` | `tiger` | `*` | `DENY` |
+| 3 | `*` | `rest` | `*` | `*` | `*` | `ALLOW` |
+
+GeoFence admin rule for the workspace administrator:
+
+| Priority | Role | Workspace | Access |
+|----------|------|-----------|--------|
+| 1 | `SF_ADMIN` | `sf` | `ADMIN` |
 
 ## Alternatives Considered
 
