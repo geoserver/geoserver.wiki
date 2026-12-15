@@ -110,10 +110,6 @@ The **Default** value is picked up for CSV output, and the **Override** allows c
 * app-schema has `gml:MeasureType` providing a `uom` attribute:  
   ``<app:area uom="m2">1234.5</app:area>.``
 
-Renamed **Per Unit** to **Override** (allowing `EPSG=8` to match any EPSG CRS). Original mock:
-
-<img width="652" height="235" alt="image" src="https://github.com/user-attachments/assets/302a7cc8-6359-482d-b3c7-5308b6ab8ef0" />
-
 ### GeoTools
 
 Output formats handle coordinates and numeric outputs inconsistently:
