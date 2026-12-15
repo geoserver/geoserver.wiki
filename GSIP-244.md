@@ -37,27 +37,37 @@ This has become painful with OGC API Features, where items default to CRS:84 (un
 Change **Number of decimals** to a heading in global settings, workspace settings, and layer configuration:
 
 - **Default** (the previous number of decimals field)
-- **Per Unit** (text area or table)
+- **Override** (text area, by CRS code, authority or unit of measure)
 
 ```
 degree=8
 m=4
 28992=2
+EPSG=8
 CRS84=8
 IAU:49900=6
 ```
 
-<img width="652" height="235" alt="image" src="https://github.com/user-attachments/assets/302a7cc8-6359-482d-b3c7-5308b6ab8ef0" />
+<img width="618" height="278" alt="image" src="https://github.com/user-attachments/assets/46384fd4-5c0f-4f26-bab1-f4dec0c7582d" />
+
+Resolution order, the first value found is used:
+
+1. Layer override
+2. Workspace or global override
+3. Layer default
+4. Workspace or global default
+
+Overrides are more specific than defaults, so they are checked first.
 
 ### Backwards Compatibility
 
-Per unit is empty by default, preserving backwards compatibility and precedence:
+Override is empty by default, preserving backwards compatibility and precedence:
 
 - Global: Number of decimals
 - Workspace: Number of decimals (overrides above)
 - Layer: Maximum number of decimals (overrides above)
 
-Per unit is stored as an addition to the metadata map (in the global, workspace, and feature type configuration) for backwards compatibility.
+Override is stored as an addition to the metadata map (in the global, workspace, and feature type configuration) for backwards compatibility.
 
 Notes:
 
@@ -75,8 +85,11 @@ Yes - added to screen snap.
 
 ### Keys
 
+- CRS code: `28992` (EPSG assumed), `CRS84` (also `OGC:CRS84` or `CRS:84`), `IAU:49900`
+- Authority, matching any CRS code from that authority: `EPSG`
 - Unit of measure of the output CRS, using GeoTools unit labels: `m`, `km`, `degree`, `ft`, `Foot_US`
-- CRS code, taking precedence over unit: `28992` (EPSG assumed), `CRS84`, `IAU:49900`
+
+A CRS code takes precedence over an authority, which takes precedence over a unit of measure.
 
 ### Output formats
 
@@ -92,14 +105,14 @@ Q: Should attribute value rounding be separate from the geometry coordinate roun
 Presently only CSV text format pay attention to rounding settings.
 
 I would like rounding setting to be configurable for attribute values and I think the user interface proposed is clear as is:
-The **Default** value is picked up for CSV output, and the **Per Unit** allows control over geometry coordinates, and is also available for attributes with a `uom`:
+The **Default** value is picked up for CSV output, and the **Override** allows control over geometry coordinates, and is also available for attributes with a `uom`:
 
 * app-schema has `gml:MeasureType` providing a `uom` attribute:  
   ``<app:area uom="m2">1234.5</app:area>.``
 
-We could rename these fields to **Default** and **Override** (allowing `EPSG=8` to match any geometry).
+Renamed **Per Unit** to **Override** (allowing `EPSG=8` to match any EPSG CRS). Original mock:
 
-<img width="618" height="278" alt="image" src="https://github.com/user-attachments/assets/46384fd4-5c0f-4f26-bab1-f4dec0c7582d" />
+<img width="652" height="235" alt="image" src="https://github.com/user-attachments/assets/302a7cc8-6359-482d-b3c7-5308b6ab8ef0" />
 
 ### GeoTools
 
@@ -111,7 +124,9 @@ Output formats handle coordinates and numeric outputs inconsistently:
 | GML, MapML        | Rounded | not rounded |
 | CSV               | Not rounded, wkt full precision | Rounded, global setting only |
 
-This can be resolved with GeoTools issue:
+No GeoTools change is required for this proposal: GeoServer resolves the number of decimals for the output CRS before calling each encoder.
+
+The attribute inconsistency can be resolved with a GeoTools issue:
 
 - Output formats take the number of decimals as a parameter, or allow `Hints` to be passed in.
 - With Geometry respecting Hint, and Attribute value (if it does not have a unit) picking up the default.
