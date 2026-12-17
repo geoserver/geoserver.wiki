@@ -1,4 +1,4 @@
-# GSIP 245 - Non-admin access to REST API catalog summary
+# GSIP 245 - Non-admin access to REST API catalog
 
 ## Overview
 
